@@ -1,0 +1,107 @@
+---
+title: "Does Personalization Actually Work? Reproducing a Meta-Analysis"
+subtitle: "Capstone (CEP) work for the Tarkington Business Futures Institute: auditing and reproducing a 2026 Journal of Marketing meta-analysis"
+description: "An interactive companion that explains, audits and reproduces Eisend et al. (2026), a Journal of Marketing meta-analysis of personalization in marketing communication, as part of an AI-assisted meta-analysis capstone."
+date: 2026-12-03
+categories: [Meta-analysis, Reproducibility, R, Capstone]
+image: ../../../images/thumbs/cep.png
+image-alt: "Meta-analysis results summary graphic"
+toc: true
+toc-location: left
+toc-title: "On this page"
+---
+
+::: {.facts}
+::: {.fact}
+##### Role
+AO4 lead: evidence update & decision dashboard
+:::
+::: {.fact}
+##### Tools
+R · metafor · Python · Quarto
+:::
+::: {.fact}
+##### Data
+Authors' Harvard Dataverse packet
+:::
+::: {.fact}
+##### Audience
+TBFI, marketing researchers, CMOs
+:::
+:::
+
+## Context
+
+My MSDM capstone team is working with the Tarkington Business Futures Institute (TBFI) at Cal Poly Pomona on an AI-assisted meta-analysis of personalization in marketing, using the CALIPER workflow. The anchor study is Eisend, Niewiadomska and van Noort (2026) in the *Journal of Marketing*. Before updating that evidence with AI-assisted coding, we needed to know the published results hold up. I own the fourth analysis objective (AO4): the evidence update and the decision dashboard that turns it into something a marketer can use.
+
+## What I built
+
+An [interactive companion site](https://simrank-dm.github.io/CEP-CALIPER-Meta-Analysis-/personalization-in-marketing/) that explains the paper, lets you explore every study and effect size, and reproduces the published tables from the authors' own data.
+
+::: {.grid-4}
+::: {.card-soft .stat}
+[937]{.num}
+[effect sizes on persuasion]{.lbl}
+:::
+::: {.card-soft .stat}
+[r = .231]{.num}
+[average persuasion effect]{.lbl}
+:::
+::: {.card-soft .stat}
+[120 / 120]{.num}
+[moderator coefficients reproduced]{.lbl}
+:::
+::: {.card-soft .stat}
+[6]{.num}
+[misprints found in published tables]{.lbl}
+:::
+:::
+
+::: {.flow}
+::: {.step}
+**Download**
+Fetch and checksum the Dataverse files
+:::
+::: {.step}
+**Audit**
+Data dictionary, reconciliation, coder agreement
+:::
+::: {.step}
+**Reproduce**
+Authors' R models with metafor 4.4
+:::
+::: {.step}
+**Compare**
+Published vs. reproduced, row by row
+:::
+::: {.step .out}
+**Explain**
+Explorer, results pages, applications
+:::
+:::
+
+## What the evidence says
+
+| Question | Answer | How sure |
+|---|---|---|
+| Does personalization improve persuasion? | Yes, r = .231 across 937 effect sizes | Strong: reproduced exactly |
+| Does it backfire on average? | No, r = .024 (p = .42) across 188 effect sizes | Moderate: fewer studies |
+| Which outcomes move most? | Credibility, loyalty, positive affect, perceived value | Some rest on 12–22 studies |
+
+: Headline findings, reproduced from the authors' data.
+
+## Reproducibility result
+
+Running the authors' scripts on their data reproduces Table 6 (25 of 26 rows exactly; the 26th has a transposed digit in the PDF), all 120 moderator coefficients in Table 7, Table 8 within ±.003, and Table 9. Every number on the companion site carries a provenance label (Reported, Dataverse, Reproduced, Calculated or Interpretation) so a reader always knows where it came from.
+
+## Why it matters for marketers
+
+- Personalization works on average, so the question is **how** to personalize, not whether to.
+- The "creepy" backlash is real for some people and some contexts, but it does **not** cancel the benefit on average.
+- Trust-related outcomes (credibility, loyalty) respond most, which argues for personalization that feels helpful rather than surveillant.
+
+::: {.callout-note appearance="simple"}
+Only public material is shown here: the published paper, the authors' public Dataverse packet and my own code. Team and client data from the capstone stays private until TBFI clears it.
+:::
+
+[Companion site](https://simrank-dm.github.io/CEP-CALIPER-Meta-Analysis-/personalization-in-marketing/) · [Guide to the CEP project](https://simrank-dm.github.io/CEP-CALIPER-Meta-Analysis-/understanding-cep-project/) · [Source on GitHub](https://github.com/Simrank-DM/CEP-CALIPER-Meta-Analysis-)

@@ -1,0 +1,116 @@
+---
+pagetitle: "Simran Kaur | Marketing Analyst for Fashion & Beauty Brands"
+description: "Portfolio of Simran Kaur, MS Digital Marketing & Analytics student at Cal Poly Pomona: GA4, BigQuery SQL, R econometrics and creative strategy for fashion and beauty brands."
+page-layout: full
+image: images/social-card.png
+---
+
+```{=html}
+<section class="hero">
+  <div class="arch"><img src="images/simran.jpg" alt="Portrait of Simran Kaur"></div>
+  <div>
+    <div class="kicker">Marketing analytics · Fashion &amp; beauty</div>
+    <h1>Creative thinking.<br>Analytical curiosity.</h1>
+    <p class="lede">I'm Simran, a marketer who started as a designer and now works in data. I help fashion and beauty brands decide where to spend, what to launch and what to say, using GA4, SQL and R, and I still direct the creative that comes out the other side.</p>
+    <a class="btn-berry" href="marketing-analytics.html">See my analytics work</a>
+    <a class="btn-ghost" href="resume.html">Resume</a>
+    <a class="btn-ghost" href="presentation.html">Watch the deck</a>
+  </div>
+</section>
+```
+
+::: {.grid-4}
+::: {.card-soft .stat}
+[2017]{.num}
+[freelance design since]{.lbl}
+:::
+::: {.card-soft .stat}
+[9]{.num}
+[sales channels co-run]{.lbl}
+:::
+::: {.card-soft .stat}
+[11]{.num}
+[certifications]{.lbl}
+:::
+::: {.card-soft .stat}
+[8,770]{.num}
+[products modeled in R]{.lbl}
+:::
+:::
+
+## What I'm looking for
+
+A **Marketing Analyst** role in the fashion or beauty industry, on a team that wants someone who can query the data, build the model and explain it to the creative side in their language. I'm finishing my MS in Digital Marketing & Analytics at Cal Poly Pomona.
+
+## Two sides of my work
+
+```{=html}
+<div class="grid-2">
+  <a class="card-soft card-link" href="digital-marketing.html"><h4>Digital Marketing</h4><p>Channel and budget strategy from GA4 data, AI and CGI creative direction for a beauty brand, and a nonprofit social campaign.</p><span class="more">3 projects →</span></a>
+  <a class="card-soft card-link" href="marketing-analytics.html"><h4>Marketing Analytics</h4><p>Sephora review econometrics, GA4 funnel analysis in BigQuery SQL, credit union SEM, and a reproduced <em>Journal of Marketing</em> meta-analysis.</p><span class="more">4 projects →</span></a>
+</div>
+```
+
+## Featured work
+
+```{=html}
+<div class="grid-3">
+  <a class="card-soft card-link" href="projects/ma/sephora-reviews/index.html"><img src="images/thumbs/sephora.png" alt="Chart from the Sephora review model" style="width:100%;border-radius:10px;margin-bottom:.7rem"><h4>What drives review volume at Sephora?</h4><p>Review counts peak near 4 stars, and online-only launches trail by roughly 70%.</p><span class="more">Read the report →</span></a>
+  <a class="card-soft card-link" href="projects/dm/ga4-channel-strategy/index.html"><img src="images/thumbs/ga4-channels.png" alt="GA4 channel performance chart" style="width:100%;border-radius:10px;margin-bottom:.7rem"><h4>Where should the holiday budget go?</h4><p>Paid search converted at less than half the rate of organic. Partner referrals did best.</p><span class="more">See the strategy →</span></a>
+  <a class="card-soft card-link" href="projects/ma/cep-personalization/index.html"><img src="images/thumbs/cep.png" alt="Meta-analysis summary graphic" style="width:100%;border-radius:10px;margin-bottom:.7rem"><h4>Does personalization actually work?</h4><p>I reproduced all 120 moderator coefficients of a 2026 <em>Journal of Marketing</em> meta-analysis.</p><span class="more">See the capstone →</span></a>
+</div>
+```
+
+## Education
+
+::: {.timeline}
+::: {.item}
+[2024 – present]{.when}
+
+#### M.S. Digital Marketing & Analytics
+California State Polytechnic University, Pomona. Customer analytics, market forecasting, database marketing, consumer psychology, SQL and BigQuery, survey research and SEM. Capstone with the Tarkington Business Futures Institute.
+:::
+::: {.item}
+[2016 – 2020]{.when}
+
+#### B.F.A. Graphic Design
+Iowa State University
+:::
+::: {.item}
+[2014 – 2016]{.when}
+
+#### Art and Design Training Certificate
+Art Forte
+:::
+:::
+
+## Skills
+
+::: {.grid-4}
+::: {.card-soft}
+#### Analytics
+R (tidyverse, lavaan, metafor) · BigQuery SQL · GA4 · Looker Studio · Tableau · Excel
+:::
+::: {.card-soft}
+#### Methods
+Regression & econometrics · SEM / CFA · time-series forecasting · funnel & channel analysis · meta-analysis
+:::
+::: {.card-soft}
+#### Marketing
+Performance creative · social strategy · SEO · email (HubSpot) · e-commerce operations
+:::
+::: {.card-soft}
+#### Creative
+Adobe CC · Figma · Canva · AI video (Higgsfield, Midjourney) · Quarto web publishing
+:::
+:::
+
+## Certifications
+
+::: {.chips}
+[Google Analytics (Google Digital Academy)]{} [GA4 courses (Google Digital Academy)]{} [Google Ads AI-Powered Performance Ads]{} [HubSpot Inbound Marketing]{} [HubSpot Digital Advertising]{} [HubSpot Email Marketing]{} [DataCamp Introduction to SQL]{} [DataCamp Intermediate SQL]{} [DataCamp Introduction to BigQuery]{} [LinkedIn Learning: R]{} [LinkedIn Learning: Excel PivotTables]{}
+:::
+
+## Let's talk
+
+I'm open to marketing analyst roles and projects in fashion and beauty. The fastest way to reach me is through [GitHub](https://github.com/Simrank-DM) or my creative studio site, [simrankcreative.com](https://simrankcreative.com).

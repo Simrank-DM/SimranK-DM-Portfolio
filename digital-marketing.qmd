@@ -1,0 +1,33 @@
+---
+title: "Digital Marketing"
+subtitle: "Channel strategy, creative direction and social campaigns"
+description: "Digital marketing projects by Simran Kaur: GA4 channel and budget strategy, AI and CGI creative for a D2C beauty brand, and a nonprofit social media strategy."
+listing:
+  contents: projects/dm
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  categories: true
+  fields: [image, title, description, categories]
+  image-height: 190px
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+---
+
+I work where creative meets performance. These projects show how I pick channels with data, direct creative that can be tested, and plan campaigns a small team can actually run.
+
+::: {.grid-3}
+::: {.card-soft}
+#### Channel strategy
+Which traffic deserves budget, read from raw GA4 events.
+:::
+::: {.card-soft}
+#### Creative direction
+AI and CGI launch films, ad scripts and hook testing.
+:::
+::: {.card-soft}
+#### Social & campaigns
+Platform audits, content calendars and campaign dashboards.
+:::
+:::

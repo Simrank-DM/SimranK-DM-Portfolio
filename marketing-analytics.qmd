@@ -1,0 +1,37 @@
+---
+title: "Marketing Analytics"
+subtitle: "Econometrics, SQL, survey research and evidence synthesis"
+description: "Marketing analytics projects by Simran Kaur: Sephora review econometrics in R, GA4 funnel analysis in BigQuery SQL, credit union SEM, and a reproduced Journal of Marketing meta-analysis."
+listing:
+  contents: projects/ma
+  type: grid
+  grid-columns: 2
+  sort: "date desc"
+  categories: true
+  fields: [image, title, description, categories]
+  image-height: 220px
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+---
+
+Every project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so anyone can rerun the numbers.
+
+::: {.grid-4}
+::: {.card-soft .stat}
+[R]{.num}
+[regression · SEM · meta-analysis]{.lbl}
+:::
+::: {.card-soft .stat}
+[SQL]{.num}
+[BigQuery · GA4 export]{.lbl}
+:::
+::: {.card-soft .stat}
+[8,770]{.num}
+[products modeled]{.lbl}
+:::
+::: {.card-soft .stat}
+[937]{.num}
+[effect sizes reproduced]{.lbl}
+:::
+:::

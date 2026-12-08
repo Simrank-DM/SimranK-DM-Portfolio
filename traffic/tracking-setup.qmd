@@ -1,0 +1,62 @@
+---
+title: "How the Tracking Works"
+subtitle: "From a page view on this site to a chart on the traffic report"
+description: "The analytics pipeline behind Simran Kaur's portfolio: GA4 tag in Quarto, Search Console, BigQuery export, SQL, R and Looker Studio."
+---
+
+## The pipeline
+
+::: {.flow}
+::: {.step}
+**GA4 tag**
+Added once in `_quarto.yml`, so every page is tracked
+:::
+::: {.step}
+**Search Console**
+Verify, submit sitemap, link to GA4
+:::
+::: {.step}
+**BigQuery export**
+Daily raw-event export from GA4
+:::
+::: {.step}
+**SQL**
+Sessions, channels, pages and key events
+:::
+::: {.step}
+**R & Looker**
+Charts on the report, live dashboard
+:::
+::: {.step .out}
+**Decide**
+Reorder projects, fix weak pages
+:::
+:::
+
+## One line of config
+
+Quarto adds the GA4 tag to every page from the site config:
+
+```{.yaml filename="_quarto.yml"}
+website:
+  google-analytics: "G-XXXXXXXXXX"   # this site's Measurement ID
+  site-url: "https://simrank-dm.github.io/SimranK-DM-Portfolio/"
+```
+
+## What counts as a key event
+
+| Key event | How GA4 sees it | Why it matters |
+|---|---|---|
+| Resume download | `file_download` (enhanced measurement) | Strongest signal of hiring interest |
+| GitHub / LinkedIn click | `click` with `link_domain` | Visitor wants to see more of my work |
+| Deck opened full screen | `page_view` on the deck URL | Engagement with the showcase piece |
+| Engaged session | `session_engaged = 1` | 10+ seconds, 2+ pages, or a key event |
+
+## Privacy
+
+GA4 collects anonymous usage data only: no names, emails or form inputs. GA4 does not log or store IP addresses.
+
+## Rebuilding the report
+
+1. Export `daily.csv`, `channels.csv`, `pages.csv` and `key_events.csv` from BigQuery (queries are on the [traffic report](traffic-report.qmd) page) into `data/ga4-site/`.
+2. Run `quarto render` and push. The report replaces its placeholders with charts and numbers on its own.

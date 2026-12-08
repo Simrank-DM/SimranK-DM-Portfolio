@@ -1,0 +1,89 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - robots.txt
+    - resume/Simran-Kaur-Resume.pdf
+    - data/sephora_website_dataset.csv
+
+execute:
+  freeze: auto
+  echo: false
+  warning: false
+  message: false
+
+website:
+  title: "Simran Kaur"
+  description: "Simran Kaur is a marketing analyst for fashion and beauty brands: GA4, BigQuery SQL, R, econometrics and creative strategy. MS Digital Marketing & Analytics, Cal Poly Pomona."
+  site-url: "https://simrank-dm.github.io/SimranK-DM-Portfolio/"
+  repo-url: "https://github.com/Simrank-DM/SimranK-DM-Portfolio"
+  favicon: images/favicon.svg
+  image: images/social-card.png
+  open-graph:
+    locale: en_US
+    site-name: "Simran Kaur | Marketing Analytics Portfolio"
+  twitter-card:
+    card-style: summary_large_image
+  # GA4: paste your Measurement ID here, re-render, and push.
+  # google-analytics: "G-XXXXXXXXXX"
+  page-navigation: true
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    title: "✦ Simran Kaur"
+    background: "#340963"
+    foreground: "#FCF9FD"
+    collapse-below: lg
+    left:
+      - href: index.qmd
+        text: Home
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: marketing-analytics.qmd
+        text: Marketing Analytics
+      - href: resume.qmd
+        text: Resume
+      - href: presentation.qmd
+        text: "Beauty Reviews Deck"
+      - text: "Site Analytics"
+        menu:
+          - href: traffic/traffic-report.qmd
+            text: "Traffic Report (GA4)"
+          - href: traffic/search-seo.qmd
+            text: "Search & SEO"
+          - href: traffic/tracking-setup.qmd
+            text: "How the Tracking Works"
+    right:
+      # Add your LinkedIn here:
+      # - icon: linkedin
+      #   href: "https://www.linkedin.com/in/YOUR-HANDLE/"
+      #   aria-label: LinkedIn
+      - icon: github
+        href: "https://github.com/Simrank-DM"
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Simran Kaur · Built with Quarto, R and a lot of lavender"
+    right:
+      - text: "Portfolio repo"
+        href: "https://github.com/Simrank-DM/SimranK-DM-Portfolio"
+      - text: "simrankcreative.com"
+        href: "https://simrankcreative.com"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    page-layout: article
+    grid:
+      body-width: 1040px
+      sidebar-width: 220px
+      margin-width: 200px
+    code-fold: true
+    code-summary: "Show code"
+    code-tools: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    fig-align: center
+    fig-dpi: 160

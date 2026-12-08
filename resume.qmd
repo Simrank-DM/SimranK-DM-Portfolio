@@ -1,0 +1,96 @@
+---
+title: "Resume"
+subtitle: "Simran Kaur · Marketing Analyst, Fashion & Beauty"
+description: "Resume of Simran Kaur: MS Digital Marketing & Analytics (Cal Poly Pomona), BFA Graphic Design (Iowa State). Experience in performance creative, social media strategy, e-commerce and analytics."
+---
+
+```{=html}
+<p><a class="btn-berry" href="resume/Simran-Kaur-Resume.pdf" download>Download PDF</a> <a class="btn-ghost" href="https://github.com/Simrank-DM">GitHub</a> <a class="btn-ghost" href="https://simrankcreative.com">simrankcreative.com</a></p>
+```
+
+## Summary
+
+Marketing analyst with a design background. I use GA4, BigQuery SQL and R to answer channel, product and customer questions, and I direct the creative that acts on the answers. Nine years of freelance design, five years co-running e-commerce stores across nine platforms, and graduate training in econometrics, forecasting and survey research.
+
+## Experience
+
+::: {.timeline}
+::: {.item}
+[Freelance · via GetSeamless.ai]{.when}
+
+#### Creative Production & Performance Marketing · Just Herbs (D2C Ayurvedic beauty)
+- Directed AI-generated CGI launch films for the Diva fragrance line and a lipstick collection, from storyboard and shot design to image-to-video generation
+- Write performance creative for skincare products: ad scripts, hook sets and video concept decks, including Hinglish copy
+- Built a repeatable AI video workflow (ChatGPT, Claude, Higgsfield) that keeps generated shots visually consistent
+:::
+::: {.item}
+[Aug 2025 – Dec 2025]{.when}
+
+#### Social Media Marketing Strategy · Trauma Resource Institute (client project)
+- Audited Instagram, Facebook and LinkedIn performance to find which formats and topics drive engagement
+- Built social performance and Giving Tuesday campaign dashboards; delivered SWOT reports on the digital strategy
+- Designed a data-informed content calendar to improve posting cadence and channel consistency
+:::
+::: {.item}
+[Mar 2021 – present]{.when}
+
+#### Co-owner · Three online stores
+- Sell custom apparel, shoes, illustrations, jewelry and handmade products across Etsy, Shopify, TikTok Shop, Amazon, eBay, Poshmark, OfferUp, Facebook Marketplace and Wix
+- Handle listings, product photography, demand planning and customer communication
+:::
+::: {.item}
+[2017 – present]{.when}
+
+#### Freelance Graphic Designer, Illustrator & AI Creative Producer · Fiverr, Upwork
+- Brand identities, packaging, social and ad creative, product photography and illustration; Upwork "Upcoming Talent" badge
+- Selected clients: Dulce Bestia, The Curature, Amber Living, Slimzz BBQ, The Charcuterri Fella
+:::
+::: {.item}
+[Mar 2019 – Jul 2019]{.when}
+
+#### Graphic Designer · Iowa State University, Division of Student Affairs
+- Designed editorial layouts, infographics, presentations and brochures for print and web
+- Managed the division's Instagram presence
+:::
+:::
+
+## Education
+
+::: {.timeline}
+::: {.item}
+[2024 – present]{.when}
+
+#### M.S. Digital Marketing & Analytics · California State Polytechnic University, Pomona
+Customer analytics, market forecasting (ARIMA/SARIMA, fpp3), database marketing, online consumer psychology, SQL and BigQuery, survey research and SEM. Capstone: AI-assisted meta-analysis of personalization for the Tarkington Business Futures Institute.
+:::
+::: {.item}
+[2016 – 2020]{.when}
+
+#### B.F.A. Graphic Design · Iowa State University
+:::
+::: {.item}
+[2014 – 2016]{.when}
+
+#### Art and Design Training Certificate · Art Forte
+:::
+:::
+
+## Selected projects
+
+- **Sephora review drivers:** log-linear regression on 8,770 products in R with robust SEs; review volume peaks near 4 stars, online-only launches trail by about 70%. [Report](projects/ma/sephora-reviews/index.qmd) · [Deck](presentation.qmd)
+- **GA4 channel strategy:** sessionized GA4 export data in BigQuery; paid search converted at 0.84% vs 2.03% organic. [Project](projects/dm/ga4-channel-strategy/index.qmd)
+- **Meta-analysis reproduction:** reproduced Eisend et al. (2026, *Journal of Marketing*) from the authors' Dataverse packet, including all 120 moderator coefficients. [Project](projects/ma/cep-personalization/index.qmd)
+- **Credit union SEM:** two-step SEM in lavaan; employee proficiency was the strongest correlate of member satisfaction (β = .52). [Project](projects/ma/case31-sem/index.qmd)
+
+## Skills
+
+| Area | Tools and methods |
+|---|---|
+| Analytics | R (tidyverse, lavaan, metafor, fpp3), BigQuery SQL, GA4, Looker Studio, Tableau, Excel |
+| Methods | Regression and econometrics, SEM/CFA, time-series forecasting, funnel and channel analysis, meta-analysis |
+| Marketing | Performance creative, social media strategy, SEO, email marketing, e-commerce operations |
+| Creative | Adobe Illustrator, Photoshop, InDesign, Premiere Pro, After Effects, Figma, Canva, Midjourney, Higgsfield |
+
+## Certifications
+
+Google Analytics and GA4 courses (Google Digital Academy) · Google Ads AI-Powered Performance Ads · HubSpot Inbound Marketing, Digital Advertising and Email Marketing · DataCamp Introduction to SQL, Intermediate SQL and Introduction to BigQuery · LinkedIn Learning: R, Excel PivotTables

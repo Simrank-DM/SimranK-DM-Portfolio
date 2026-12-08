@@ -1,0 +1,240 @@
+---
+title: "Who Visits This Portfolio?"
+subtitle: "GA4 traffic and engagement report for this website"
+description: "Traffic analytics for Simran Kaur's portfolio: GA4 data exported to BigQuery, analyzed in SQL and R, with a Looker Studio dashboard."
+toc: true
+toc-location: left
+toc-title: "On this page"
+---
+
+```{r}
+#| label: setup
+#| include: false
+here_path <- function(p) file.path(Sys.getenv("QUARTO_PROJECT_DIR", ".."), p)
+source(here_path("R/theme_sim.R"))
+ga <- function(f) here_path(file.path("data/ga4-site", f))
+has <- function(f) file.exists(ga(f))
+read_ga <- function(f) readr::read_csv(ga(f), show_col_types = FALSE)
+placeholder <- function(what, how) {
+  knitr::asis_output(sprintf('<div class="placeholder"><b>Coming soon: %s</b><br>%s</div>', what, how))
+}
+daily <- if (has("daily.csv")) read_ga("daily.csv") else NULL
+```
+
+::: {.facts}
+::: {.fact}
+##### Property
+This site (GA4)
+:::
+::: {.fact}
+##### Pipeline
+GA4 → BigQuery → R / Looker Studio
+:::
+::: {.fact}
+##### Period
+`r if (is.null(daily)) "Collection starting" else paste(format(min(daily$date), "%b %d"), "–", format(max(daily$date), "%b %d, %Y"))`
+:::
+::: {.fact}
+##### Audience
+Me, and anyone reviewing my work
+:::
+:::
+
+## Why track a portfolio?
+
+A portfolio only helps if the right people find it and reach the resume or the projects. This page treats the site like a small product: where do visitors come from, which projects do they open, and how many reach a key action like downloading my resume or clicking through to GitHub.
+
+**Questions this report answers**
+
+- Q1. How much traffic does the site get, and how engaged is it?
+- Q2. Which channels bring visitors: direct links from applications, search, LinkedIn or referrals?
+- Q3. Which pages and projects get the most attention?
+- Q4. What share of sessions reaches a key event (resume download, outbound click to GitHub or LinkedIn)?
+
+## Headline numbers
+
+```{r}
+#| label: kpis
+#| results: asis
+if (is.null(daily)) {
+  placeholder("KPI tiles (users, sessions, engagement rate, key-event rate)",
+              "These fill in automatically once <code>data/ga4-site/daily.csv</code> is exported from BigQuery and the page is re-rendered.")
+} else {
+  k <- daily |> summarise(users = sum(users), sessions = sum(sessions),
+                          eng = sum(engaged_sessions) / sum(sessions), pv = sum(page_views))
+  cat(sprintf('<div class="grid-4">
+<div class="card-soft stat"><span class="num">%s</span><span class="lbl">users</span></div>
+<div class="card-soft stat"><span class="num">%s</span><span class="lbl">sessions</span></div>
+<div class="card-soft stat"><span class="num">%s</span><span class="lbl">engagement rate</span></div>
+<div class="card-soft stat"><span class="num">%s</span><span class="lbl">page views</span></div></div>',
+    comma(k$users), comma(k$sessions), percent(k$eng, accuracy = 1), comma(k$pv)))
+}
+```
+
+## Traffic over time
+
+```{r}
+#| label: fig-daily
+#| fig-width: 10
+#| fig-height: 4
+#| results: asis
+if (is.null(daily)) {
+  placeholder("Daily sessions and engaged sessions",
+              "A line chart of sessions per day, with application and presentation dates marked so spikes can be traced to what caused them.")
+} else {
+  daily |> pivot_longer(c(sessions, engaged_sessions)) |>
+    ggplot(aes(date, value, colour = name)) + geom_line(linewidth = 1.1) +
+    scale_colour_manual(values = c(sessions = sim_pal[["lav"]], engaged_sessions = sim_pal[["purple"]]),
+                        labels = c("Engaged sessions", "Sessions")) +
+    labs(x = NULL, y = "Per day") + theme_sim()
+}
+```
+
+## Where visitors come from
+
+```{r}
+#| label: fig-channels
+#| fig-width: 10
+#| fig-height: 4.5
+#| results: asis
+if (!has("channels.csv")) {
+  placeholder("Sessions and engagement by source / medium",
+              "Bars for each channel (direct, LinkedIn, Google organic, GitHub, referrals) with engagement rate labels.")
+} else {
+  read_ga("channels.csv") |>
+    mutate(channel = fct_reorder(paste(source, "/", medium), sessions),
+           rate = engaged_sessions / sessions) |>
+    ggplot(aes(sessions, channel)) + geom_col(fill = sim_pal["purple"], width = .7) +
+    geom_text(aes(label = percent(rate, accuracy = 1)), hjust = -.2, fontface = "bold", colour = sim_pal["berry"]) +
+    scale_x_continuous(expand = expansion(mult = c(0, .15))) +
+    labs(x = "Sessions", y = NULL, subtitle = "Label = engagement rate") + theme_sim()
+}
+```
+
+## Most-viewed pages
+
+```{r}
+#| label: tbl-pages
+#| results: asis
+if (!has("pages.csv")) {
+  placeholder("Top pages table",
+              "Views, users and average engagement time for each page, so I can see which projects hold attention and which get skipped.")
+} else {
+  read_ga("pages.csv") |> arrange(desc(views)) |> head(12) |>
+    mutate(avg_engagement_sec = round(avg_engagement_sec)) |>
+    rename(Page = page_path, Views = views, Users = users, `Avg. engaged sec` = avg_engagement_sec) |>
+    knitr::kable() |> print()
+}
+```
+
+## Key events
+
+```{r}
+#| label: tbl-events
+#| results: asis
+if (!has("key_events.csv")) {
+  placeholder("Key-event conversion",
+              "Resume PDF downloads (<code>file_download</code>), outbound clicks to GitHub and LinkedIn (<code>click</code>), and deck opens, as a share of sessions.")
+} else {
+  read_ga("key_events.csv") |> knitr::kable() |> print()
+}
+```
+
+## Looker Studio dashboard
+
+```{=html}
+<!-- Paste your Looker Studio embed URL into src, then delete the placeholder div below. -->
+<!-- <div class="deck-frame" style="aspect-ratio:4/3"><iframe src="https://lookerstudio.google.com/embed/reporting/REPORT-ID/page/PAGE-ID" title="Portfolio traffic dashboard" allowfullscreen></iframe></div> -->
+<div class="placeholder"><b>Coming soon: interactive Looker Studio dashboard</b><br>Traffic, channels and key events with a date filter, connected straight to the BigQuery export.</div>
+```
+
+## Insights and next steps
+
+::: {.callout-note appearance="simple"}
+Written once enough data has built up. With a new personal site, traffic will be small, so I'll keep this descriptive and won't read much into day-to-day swings.
+:::
+
+## How the data is pulled
+
+The SQL below runs on the GA4 BigQuery export for this site and writes the CSVs this page reads. Replace `PROJECT.analytics_XXXXXXX` with the export dataset.
+
+::: {.callout-tip collapse="true" appearance="simple"}
+## daily.csv: users, sessions, engagement by day
+
+```sql
+WITH ev AS (
+  SELECT
+    PARSE_DATE('%Y%m%d', event_date) AS date,
+    user_pseudo_id,
+    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)
+                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,
+    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged,
+    event_name
+  FROM `PROJECT.analytics_XXXXXXX.events_*`
+)
+SELECT
+  date,
+  COUNT(DISTINCT user_pseudo_id)                        AS users,
+  COUNT(DISTINCT session_key)                           AS sessions,
+  COUNT(DISTINCT IF(engaged = '1', session_key, NULL))  AS engaged_sessions,
+  COUNTIF(event_name = 'page_view')                     AS page_views
+FROM ev
+GROUP BY date
+ORDER BY date;
+```
+:::
+
+::: {.callout-tip collapse="true" appearance="simple"}
+## channels.csv: sessions by first source / medium
+
+```sql
+WITH ev AS (
+  SELECT
+    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)
+                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,
+    event_timestamp,
+    collected_traffic_source.manual_source AS src,
+    collected_traffic_source.manual_medium AS med,
+    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged
+  FROM `PROJECT.analytics_XXXXXXX.events_*`
+),
+sessions AS (
+  SELECT session_key,
+    ARRAY_AGG(STRUCT(src, med) IGNORE NULLS ORDER BY event_timestamp LIMIT 1)[SAFE_OFFSET(0)] AS t,
+    LOGICAL_OR(engaged = '1') AS is_engaged
+  FROM ev GROUP BY session_key
+)
+SELECT IFNULL(t.src, '(direct)') AS source, IFNULL(t.med, '(none)') AS medium,
+       COUNT(*) AS sessions, COUNTIF(is_engaged) AS engaged_sessions
+FROM sessions GROUP BY 1, 2 ORDER BY sessions DESC;
+```
+:::
+
+::: {.callout-tip collapse="true" appearance="simple"}
+## pages.csv and key_events.csv
+
+```sql
+-- pages.csv
+SELECT
+  REGEXP_EXTRACT((SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location'),
+                 r'github\.io(/[^?#]*)') AS page_path,
+  COUNTIF(event_name = 'page_view') AS views,
+  COUNT(DISTINCT user_pseudo_id) AS users,
+  SAFE_DIVIDE(SUM((SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'engagement_time_msec')) / 1000,
+              COUNT(DISTINCT user_pseudo_id)) AS avg_engagement_sec
+FROM `PROJECT.analytics_XXXXXXX.events_*`
+GROUP BY page_path ORDER BY views DESC;
+
+-- key_events.csv
+SELECT
+  CASE
+    WHEN event_name = 'file_download' THEN 'Resume download'
+    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%github%' THEN 'GitHub click'
+    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%linkedin%' THEN 'LinkedIn click'
+  END AS key_event,
+  COUNT(*) AS events, COUNT(DISTINCT user_pseudo_id) AS users
+FROM `PROJECT.analytics_XXXXXXX.events_*`
+WHERE event_name IN ('file_download', 'click')
+GROUP BY key_event HAVING key_event IS NOT NULL;
+```
+:::

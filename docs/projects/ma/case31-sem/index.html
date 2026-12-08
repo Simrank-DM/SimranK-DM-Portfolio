@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.40">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-11-28">
+<meta name="description" content="Two-step SEM in R/lavaan on a credit union member survey: measurement model, structural paths, indirect effects and what they mean for management.">
+
+<title>Do Great Employees Drive Member Satisfaction? – Simran Kaur</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<link href="../../../images/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../../../site_libs/quarto-html/quarto.js"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-549806ee2085284f45b00abea8c6df48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-e5790bd322a68e0391f868f203d767d3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="Do Great Employees Drive Member Satisfaction? – Simran Kaur">
+<meta property="og:description" content="Two-step SEM in R/lavaan on a credit union member survey: measurement model, structural paths, indirect effects and what they mean for management.">
+<meta property="og:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/images/thumbs/case31.png">
+<meta property="og:site_name" content="Simran Kaur | Marketing Analytics Portfolio">
+<meta property="og:locale" content="en_US">
+<meta property="og:image:height" content="750">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:alt" content="Structural model path diagram">
+<meta name="twitter:title" content="Do Great Employees Drive Member Satisfaction? – Simran Kaur">
+<meta name="twitter:description" content="Two-step SEM in R/lavaan on a credit union member survey: measurement model, structural paths, indirect effects and what they mean for management.">
+<meta name="twitter:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/images/thumbs/case31.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image-height" content="750">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:image:alt" content="Structural model path diagram">
+</head>
+
+<body class="floating nav-fixed">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">✦ Simran Kaur</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../digital-marketing.html"> 
+<span class="menu-text">Digital Marketing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../marketing-analytics.html"> 
+<span class="menu-text">Marketing Analytics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../resume.html"> 
+<span class="menu-text">Resume</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../presentation.html"> 
+<span class="menu-text">Beauty Reviews Deck</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-site-analytics" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Site Analytics</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-site-analytics">    
+        <li>
+    <a class="dropdown-item" href="../../../traffic/traffic-report.html">
+ <span class="dropdown-text">Traffic Report (GA4)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../traffic/search-seo.html">
+ <span class="dropdown-text">Search &amp; SEO</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../traffic/tracking-setup.html">
+ <span class="dropdown-text">How the Tracking Works</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/Simrank-DM"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-question" id="toc-the-question" class="nav-link active" data-scroll-target="#the-question">The question</a></li>
+  <li><a href="#two-step-approach" id="toc-two-step-approach" class="nav-link" data-scroll-target="#two-step-approach">Two-step approach</a></li>
+  <li><a href="#the-model" id="toc-the-model" class="nav-link" data-scroll-target="#the-model">The model</a></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
+  <li><a href="#what-id-tell-management" id="toc-what-id-tell-management" class="nav-link" data-scroll-target="#what-id-tell-management">What I’d tell management</a></li>
+  <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Do Great Employees Drive Member Satisfaction?</h1>
+<p class="subtitle lead">Survey research and structural equation modeling for a credit union (Case 31)</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">R</div>
+    <div class="quarto-category">SEM</div>
+    <div class="quarto-category">lavaan</div>
+    <div class="quarto-category">Survey research</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Two-step SEM in R/lavaan on a credit union member survey: measurement model, structural paths, indirect effects and what they mean for management.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">November 28, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="facts">
+<section id="role" class="level5 fact">
+<h5 class="anchored" data-anchor-id="role">Role</h5>
+<p>Analyst</p>
+</section>
+<section id="tools" class="level5 fact">
+<h5 class="anchored" data-anchor-id="tools">Tools</h5>
+<p>R · lavaan · psych</p>
+</section>
+<section id="data" class="level5 fact">
+<h5 class="anchored" data-anchor-id="data">Data</h5>
+<p>Member opinion survey, N = 128</p>
+</section>
+<section id="audience" class="level5 fact">
+<h5 class="anchored" data-anchor-id="audience">Audience</h5>
+<p>Credit union management</p>
+</section>
+</div>
+<section id="the-question" class="level2">
+<h2 class="anchored" data-anchor-id="the-question">The question</h2>
+<p>Case 31 surveys members of the Employees Federal Credit Union about its staff, services and management. Management wanted to know where to put effort: training employees, or fixing operations like loan processing. My question was whether members who rate employees highly also rate operations and management highly, and whether part of that link runs <em>through</em> how they see operations.</p>
+</section>
+<section id="two-step-approach" class="level2">
+<h2 class="anchored" data-anchor-id="two-step-approach">Two-step approach</h2>
+<div class="flow">
+<div class="step">
+<p><strong>Prepare</strong> SPSS import, labels, reverse-coding, missing values</p>
+</div>
+<div class="step">
+<p><strong>Measure</strong> Reliability, EFA, then CFA (Step 1)</p>
+</div>
+<div class="step">
+<p><strong>Structure</strong> Directional paths + controls (Step 2)</p>
+</div>
+<div class="step">
+<p><strong>Test</strong> Hypotheses, bootstrap indirect effect</p>
+</div>
+<div class="step out">
+<p><strong>Advise</strong> What management should prioritize</p>
+</div>
+</div>
+<p>Following Anderson and Gerbing (1988), I validated the measurement model first: employee proficiency stayed a latent factor (four survey items), and operational effectiveness was best represented by a single item on prompt loan processing. Only then did I add the structural paths.</p>
+</section>
+<section id="the-model" class="level2">
+<h2 class="anchored" data-anchor-id="the-model">The model</h2>
+<svg viewbox="0 0 900 340" role="img" aria-label="Structural model: employee proficiency to loan promptness to overall rating" style="width:100%;max-width:860px;display:block;margin:1rem auto">
+  <defs><marker id="ar" markerwidth="10" markerheight="10" refx="9" refy="5" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#C52B83"></path></marker></defs>
+  <ellipse cx="150" cy="170" rx="128" ry="62" fill="#C8B6EA" stroke="#340963" stroke-width="2"></ellipse>
+  <text x="150" y="163" text-anchor="middle" font-family="Arial" font-weight="700" font-size="17" fill="#340963">Employee</text>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial" font-weight="700" font-size="17" fill="#340963">proficiency</text>
+  <rect x="370" y="20" width="200" height="66" rx="10" fill="#BDDDED" stroke="#340963" stroke-width="2"></rect>
+  <text x="470" y="48" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#340963">Prompt loan</text>
+  <text x="470" y="70" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#340963">processing (Q32)</text>
+  <rect x="650" y="137" width="220" height="66" rx="10" fill="#F6CDE5" stroke="#340963" stroke-width="2"></rect>
+  <text x="760" y="165" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#340963">Overall rating of</text>
+  <text x="760" y="187" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#340963">management (Q37)</text>
+  <path d="M255 128 L366 70" stroke="#C52B83" stroke-width="3" marker-end="url(#ar)" fill="none"></path>
+  <text x="285" y="85" font-family="Arial" font-weight="700" font-size="17" fill="#292332">β = .43***</text>
+  <path d="M572 70 L690 133" stroke="#C52B83" stroke-width="3" marker-end="url(#ar)" fill="none"></path>
+  <text x="640" y="85" font-family="Arial" font-weight="700" font-size="17" fill="#292332">β = .19*</text>
+  <path d="M280 172 L644 172" stroke="#C52B83" stroke-width="4" marker-end="url(#ar)" fill="none"></path>
+  <text x="462" y="162" text-anchor="middle" font-family="Arial" font-weight="700" font-size="17" fill="#292332">β = .52*** (direct)</text>
+  <text x="450" y="268" text-anchor="middle" font-family="Arial" font-size="15" fill="#5a5068">Controls: loan status, residence near HQ · R² (overall rating) = .42 · ML with FIML</text>
+  <text x="450" y="296" text-anchor="middle" font-family="Arial" font-size="15" fill="#5a5068">* p &lt; .05   *** p &lt; .001   standardized estimates</text>
+</svg>
+</section>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
+<table class="table-striped caption-top table">
+<caption>Structural model estimates (standardized, delta-method CIs).</caption>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 25%">
+<col style="width: 18%">
+<col style="width: 18%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hypothesis</th>
+<th>Path</th>
+<th style="text-align: right;">Std. β</th>
+<th>95% CI</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S1</td>
+<td>Employee proficiency → prompt loan processing</td>
+<td style="text-align: right;">0.43</td>
+<td>[0.27, 0.58]</td>
+<td>Supported</td>
+</tr>
+<tr class="even">
+<td>S2 (H5b)</td>
+<td>Prompt loan processing → overall rating</td>
+<td style="text-align: right;">0.19</td>
+<td>[0.03, 0.34]</td>
+<td>Supported</td>
+</tr>
+<tr class="odd">
+<td>S3</td>
+<td>Employee proficiency → overall rating (direct)</td>
+<td style="text-align: right;">0.52</td>
+<td>[0.37, 0.68]</td>
+<td>Supported</td>
+</tr>
+<tr class="even">
+<td>R4a</td>
+<td>Lives near HQ → employee rating</td>
+<td style="text-align: right;">0.11</td>
+<td>[−0.07, 0.29]</td>
+<td>No difference</td>
+</tr>
+<tr class="odd">
+<td>R4c</td>
+<td>Lives near HQ → overall rating</td>
+<td style="text-align: right;">−0.15</td>
+<td>[−0.29, −0.01]</td>
+<td>Groups differ</td>
+</tr>
+<tr class="even">
+<td>Control</td>
+<td>Has a loan → overall rating</td>
+<td style="text-align: right;">−0.16</td>
+<td>[−0.30, −0.01]</td>
+<td>Groups differ</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>Global fit. With 15 df and N = 128, RMSEA is unstable; most remaining misfit sits among the employee items, not the structural paths.</caption>
+<thead>
+<tr class="header">
+<th>Fit index</th>
+<th style="text-align: right;">Value</th>
+<th>Guideline</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CFI</td>
+<td style="text-align: right;">0.963</td>
+<td>≥ .95</td>
+<td>Pass</td>
+</tr>
+<tr class="even">
+<td>TLI</td>
+<td style="text-align: right;">0.933</td>
+<td>≥ .95 (≥ .90 marginal)</td>
+<td>Marginal</td>
+</tr>
+<tr class="odd">
+<td>SRMR</td>
+<td style="text-align: right;">0.041</td>
+<td>&lt; .08</td>
+<td>Pass</td>
+</tr>
+<tr class="even">
+<td>RMSEA [90% CI]</td>
+<td style="text-align: right;">0.082 [0.030, 0.128]</td>
+<td>≤ .08</td>
+<td>Just above</td>
+</tr>
+</tbody>
+</table>
+<div class="grid-3">
+<div class="insight">
+<p><strong>Employees come first</strong> Employee proficiency is the strongest correlate of how members rate management overall, even after loan processing is accounted for.</p>
+</div>
+<div class="insight">
+<p><strong>Operations matter, but less</strong> Prompt loan processing adds to the overall rating, and part of the employee effect runs through it. The indirect share is small.</p>
+</div>
+<div class="insight">
+<p><strong>Two groups to watch</strong> Members near headquarters and members with a current loan rate the CU somewhat lower overall, even with the same view of staff.</p>
+</div>
+</div>
+</section>
+<section id="what-id-tell-management" class="level2">
+<h2 class="anchored" data-anchor-id="what-id-tell-management">What I’d tell management</h2>
+<ul>
+<li><strong>Invest in staff proficiency first.</strong> It lines up with better perceptions of operations <em>and</em> of management overall.</li>
+<li><strong>Treat loan turnaround as a service promise.</strong> It’s the one operational measure with a clear link to satisfaction.</li>
+<li><strong>Follow up with HQ-area members and current borrowers.</strong> Short pulse surveys or interviews can explain why they’re less satisfied.</li>
+<li><strong>Measure operations better.</strong> Only one operations item worked well, so the next survey should add a validated multi-item scale.</li>
+</ul>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<p>These are cross-sectional survey associations consistent with the model, not causal effects. The sample is small (N = 128), and operational effectiveness rests on a single item.</p>
+<p><a href="https://simrank-dm.github.io/IBM6500-F26/M15/M15-SEM-Hypothesis-Testing-Case31-Simran-Kaur.html">Full SEM report with R code</a> · <a href="https://simrank-dm.github.io/IBM6500-F26/M13/M13-Measurement-Model-Case31-Simran-Kaur.html">Measurement model (Step 1)</a> · <a href="https://github.com/Simrank-DM/IBM6500-F26/tree/main/M15">Source on GitHub</a></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("https:\/\/simrank-dm\.github\.io\/SimranK-DM-Portfolio\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Simran Kaur · Built with Quarto, R and a lot of lavender</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/Simrank-DM/SimranK-DM-Portfolio">
+<p>Portfolio repo</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://simrankcreative.com">
+<p>simrankcreative.com</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

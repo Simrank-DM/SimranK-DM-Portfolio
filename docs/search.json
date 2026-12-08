@@ -1,0 +1,625 @@
+[
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "Why Do Some Beauty Products Get All the Reviews?",
+    "section": "",
+    "text": "Open full screen ↗ Read the full report\nClick into the deck and use the arrow keys. Press F for full screen, S for speaker notes, M for the slide menu."
+  },
+  {
+    "objectID": "presentation.html#the-story-in-one-line",
+    "href": "presentation.html#the-story-in-one-line",
+    "title": "Why Do Some Beauty Products Get All the Reviews?",
+    "section": "The story in one line",
+    "text": "The story in one line\nBeauty shoppers lean on reviews, but review volume isn’t spread evenly. It peaks near a 4-star rating, and online-only and limited-edition launches start far behind, which tells brands where review-seeding money should go."
+  },
+  {
+    "objectID": "presentation.html#who-its-for",
+    "href": "presentation.html#who-its-for",
+    "title": "Why Do Some Beauty Products Get All the Reviews?",
+    "section": "Who it’s for",
+    "text": "Who it’s for\nBrand marketing and merchandising managers selling through Sephora or a similar beauty retailer. Every slide carries one idea and ends on something they can act on."
+  },
+  {
+    "objectID": "presentation.html#how-the-deck-is-built",
+    "href": "presentation.html#how-the-deck-is-built",
+    "title": "Why Do Some Beauty Products Get All the Reviews?",
+    "section": "How the deck is built",
+    "text": "How the deck is built\n\n\nLive, reproducible charts\nEvery chart is R code that reads the raw CSV when the deck renders. The deck, the full report and its codebook share one cleaning script, so the numbers always match.\n\n\nCustom SCSS theme\ndeck-theme.scss brings the portfolio palette into Reveal.js: the ✦ heading mark, an ombré title slide via data-background-gradient, big-number tiles and berry callouts.\n\n\nReveal.js features\nFragments that build each argument step by step, a tabset that switches between chart, price view and model table, two-column layouts, speaker notes and line-by-line code highlighting.\n\n\nOne chart style everywhere\nA shared theme_sim() ggplot theme styles every chart on this site and in the deck, so the analysis looks like one body of work.\n\n\n\n\npresentation/deck-theme.scss (excerpt)\n\n$purple: #340963; $berry: #C52B83; $lav: #C8B6EA;\n\n.reveal h2::before { content: '✦ '; color: $berry; }\n.tile { background: #fff; border: 2px solid $lav; border-radius: 22px; }\n.callout-berry { border-left: 8px solid $berry; background: #F6CDE560; }\n\nDeck source on GitHub · Theme file"
+  },
+  {
+    "objectID": "traffic/search-seo.html",
+    "href": "traffic/search-seo.html",
+    "title": "Search & SEO",
+    "section": "",
+    "text": "A sitemap.xml is generated on every render from site-url, and robots.txt points crawlers to it. Every page has a clean, descriptive URL.\n\n\n\nEach page has its own &lt;title&gt; and meta description written for the search result, not just the page heading.\n\n\n\nOpen Graph and Twitter card tags, with a branded preview image, so links shared on LinkedIn or in an application show a proper card.\n\n\n\nEvery chart and photo has alt text, which helps screen readers and image search.\n\n\n\nQuarto builds plain HTML hosted on GitHub Pages: no database, quick loads, mobile-friendly layouts.\n\n\n\nProjects link to related projects, the report links to the deck, and the deck links back, so crawlers and readers find more of the site."
+  },
+  {
+    "objectID": "traffic/search-seo.html#whats-already-in-place",
+    "href": "traffic/search-seo.html#whats-already-in-place",
+    "title": "Search & SEO",
+    "section": "",
+    "text": "A sitemap.xml is generated on every render from site-url, and robots.txt points crawlers to it. Every page has a clean, descriptive URL.\n\n\n\nEach page has its own &lt;title&gt; and meta description written for the search result, not just the page heading.\n\n\n\nOpen Graph and Twitter card tags, with a branded preview image, so links shared on LinkedIn or in an application show a proper card.\n\n\n\nEvery chart and photo has alt text, which helps screen readers and image search.\n\n\n\nQuarto builds plain HTML hosted on GitHub Pages: no database, quick loads, mobile-friendly layouts.\n\n\n\nProjects link to related projects, the report links to the deck, and the deck links back, so crawlers and readers find more of the site."
+  },
+  {
+    "objectID": "traffic/search-seo.html#target-searches",
+    "href": "traffic/search-seo.html#target-searches",
+    "title": "Search & SEO",
+    "section": "Target searches",
+    "text": "Target searches\nThe site is written for people searching my name plus the role I want, so the copy repeats those terms naturally on the pages that matter.\n\n\n\n\n\n\n\nSearch intent\nPage it should land on\n\n\n\n\n“Simran Kaur marketing analyst”\nHome\n\n\n“Simran Kaur resume”\nResume\n\n\n“Sephora reviews regression” / “beauty product reviews analysis”\nSephora report and deck\n\n\n“GA4 BigQuery funnel SQL”\nGA4 funnel project\n\n\n“personalization meta-analysis reproduction”\nCapstone project"
+  },
+  {
+    "objectID": "traffic/search-seo.html#search-console",
+    "href": "traffic/search-seo.html#search-console",
+    "title": "Search & SEO",
+    "section": "Search Console",
+    "text": "Search Console\nComing soon: Search Console resultsImpressions, clicks, CTR and average position by query and by page, once Google has indexed the site and collected a few weeks of data.\nSetup checklist\n\nVerify the site in Google Search Console (HTML tag or file method on GitHub Pages)\nSubmit sitemap.xml\nLink Search Console to the GA4 property so search queries show next to traffic\nRequest indexing for the Home, Resume and Sephora pages\nAfter 2–4 weeks: compare CTR by position and rewrite descriptions for pages with impressions but few clicks"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Creative thinking.Analytical curiosity.",
+    "section": "",
+    "text": "Marketing analytics · Fashion & beauty\n    \n    I'm Simran, a marketer who started as a designer and now works in data. I help fashion and beauty brands decide where to spend, what to launch and what to say, using GA4, SQL and R, and I still direct the creative that comes out the other side.\n    See my analytics work\n    Resume\n    Watch the deck"
+  },
+  {
+    "objectID": "index.html#what-im-looking-for",
+    "href": "index.html#what-im-looking-for",
+    "title": "Creative thinking.Analytical curiosity.",
+    "section": "What I’m looking for",
+    "text": "What I’m looking for\nA Marketing Analyst role in the fashion or beauty industry, on a team that wants someone who can query the data, build the model and explain it to the creative side in their language. I’m finishing my MS in Digital Marketing & Analytics at Cal Poly Pomona."
+  },
+  {
+    "objectID": "index.html#two-sides-of-my-work",
+    "href": "index.html#two-sides-of-my-work",
+    "title": "Creative thinking.Analytical curiosity.",
+    "section": "Two sides of my work",
+    "text": "Two sides of my work\n\n  Digital MarketingChannel and budget strategy from GA4 data, AI and CGI creative direction for a beauty brand, and a nonprofit social campaign.3 projects →\n  Marketing AnalyticsSephora review econometrics, GA4 funnel analysis in BigQuery SQL, credit union SEM, and a reproduced Journal of Marketing meta-analysis.4 projects →"
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "Creative thinking.Analytical curiosity.",
+    "section": "Featured work",
+    "text": "Featured work\n\n  What drives review volume at Sephora?Review counts peak near 4 stars, and online-only launches trail by roughly 70%.Read the report →\n  Where should the holiday budget go?Paid search converted at less than half the rate of organic. Partner referrals did best.See the strategy →\n  Does personalization actually work?I reproduced all 120 moderator coefficients of a 2026 Journal of Marketing meta-analysis.See the capstone →"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Creative thinking.Analytical curiosity.",
+    "section": "Education",
+    "text": "Education\n\n\n2024 – present\n\nM.S. Digital Marketing & Analytics\nCalifornia State Polytechnic University, Pomona. Customer analytics, market forecasting, database marketing, consumer psychology, SQL and BigQuery, survey research and SEM. Capstone with the Tarkington Business Futures Institute.\n\n\n\n2016 – 2020\n\nB.F.A. Graphic Design\nIowa State University\n\n\n\n2014 – 2016\n\nArt and Design Training Certificate\nArt Forte"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Creative thinking.Analytical curiosity.",
+    "section": "Skills",
+    "text": "Skills\n\n\nAnalytics\nR (tidyverse, lavaan, metafor) · BigQuery SQL · GA4 · Looker Studio · Tableau · Excel\n\n\nMethods\nRegression & econometrics · SEM / CFA · time-series forecasting · funnel & channel analysis · meta-analysis\n\n\nMarketing\nPerformance creative · social strategy · SEO · email (HubSpot) · e-commerce operations\n\n\nCreative\nAdobe CC · Figma · Canva · AI video (Higgsfield, Midjourney) · Quarto web publishing"
+  },
+  {
+    "objectID": "index.html#certifications",
+    "href": "index.html#certifications",
+    "title": "Creative thinking.Analytical curiosity.",
+    "section": "Certifications",
+    "text": "Certifications\n\nGoogle Analytics (Google Digital Academy) GA4 courses (Google Digital Academy) Google Ads AI-Powered Performance Ads HubSpot Inbound Marketing HubSpot Digital Advertising HubSpot Email Marketing DataCamp Introduction to SQL DataCamp Intermediate SQL DataCamp Introduction to BigQuery LinkedIn Learning: R LinkedIn Learning: Excel PivotTables"
+  },
+  {
+    "objectID": "index.html#lets-talk",
+    "href": "index.html#lets-talk",
+    "title": "Creative thinking.Analytical curiosity.",
+    "section": "Let’s talk",
+    "text": "Let’s talk\nI’m open to marketing analyst roles and projects in fashion and beauty. The fastest way to reach me is through GitHub or my creative studio site, simrankcreative.com."
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download PDF GitHub simrankcreative.com"
+  },
+  {
+    "objectID": "resume.html#summary",
+    "href": "resume.html#summary",
+    "title": "Resume",
+    "section": "Summary",
+    "text": "Summary\nMarketing analyst with a design background. I use GA4, BigQuery SQL and R to answer channel, product and customer questions, and I direct the creative that acts on the answers. Nine years of freelance design, five years co-running e-commerce stores across nine platforms, and graduate training in econometrics, forecasting and survey research."
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\n\nFreelance · via GetSeamless.ai\n\nCreative Production & Performance Marketing · Just Herbs (D2C Ayurvedic beauty)\n\nDirected AI-generated CGI launch films for the Diva fragrance line and a lipstick collection, from storyboard and shot design to image-to-video generation\nWrite performance creative for skincare products: ad scripts, hook sets and video concept decks, including Hinglish copy\nBuilt a repeatable AI video workflow (ChatGPT, Claude, Higgsfield) that keeps generated shots visually consistent\n\n\n\n\nAug 2025 – Dec 2025\n\nSocial Media Marketing Strategy · Trauma Resource Institute (client project)\n\nAudited Instagram, Facebook and LinkedIn performance to find which formats and topics drive engagement\nBuilt social performance and Giving Tuesday campaign dashboards; delivered SWOT reports on the digital strategy\nDesigned a data-informed content calendar to improve posting cadence and channel consistency\n\n\n\n\nMar 2021 – present\n\nCo-owner · Three online stores\n\nSell custom apparel, shoes, illustrations, jewelry and handmade products across Etsy, Shopify, TikTok Shop, Amazon, eBay, Poshmark, OfferUp, Facebook Marketplace and Wix\nHandle listings, product photography, demand planning and customer communication\n\n\n\n\n2017 – present\n\nFreelance Graphic Designer, Illustrator & AI Creative Producer · Fiverr, Upwork\n\nBrand identities, packaging, social and ad creative, product photography and illustration; Upwork “Upcoming Talent” badge\nSelected clients: Dulce Bestia, The Curature, Amber Living, Slimzz BBQ, The Charcuterri Fella\n\n\n\n\nMar 2019 – Jul 2019\n\nGraphic Designer · Iowa State University, Division of Student Affairs\n\nDesigned editorial layouts, infographics, presentations and brochures for print and web\nManaged the division’s Instagram presence"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\n\n2024 – present\n\nM.S. Digital Marketing & Analytics · California State Polytechnic University, Pomona\nCustomer analytics, market forecasting (ARIMA/SARIMA, fpp3), database marketing, online consumer psychology, SQL and BigQuery, survey research and SEM. Capstone: AI-assisted meta-analysis of personalization for the Tarkington Business Futures Institute.\n\n\n\n2016 – 2020\n\nB.F.A. Graphic Design · Iowa State University\n\n\n\n2014 – 2016\n\nArt and Design Training Certificate · Art Forte"
+  },
+  {
+    "objectID": "resume.html#selected-projects",
+    "href": "resume.html#selected-projects",
+    "title": "Resume",
+    "section": "Selected projects",
+    "text": "Selected projects\n\nSephora review drivers: log-linear regression on 8,770 products in R with robust SEs; review volume peaks near 4 stars, online-only launches trail by about 70%. Report · Deck\nGA4 channel strategy: sessionized GA4 export data in BigQuery; paid search converted at 0.84% vs 2.03% organic. Project\nMeta-analysis reproduction: reproduced Eisend et al. (2026, Journal of Marketing) from the authors’ Dataverse packet, including all 120 moderator coefficients. Project\nCredit union SEM: two-step SEM in lavaan; employee proficiency was the strongest correlate of member satisfaction (β = .52). Project"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Resume",
+    "section": "Skills",
+    "text": "Skills\n\n\n\n\n\n\n\nArea\nTools and methods\n\n\n\n\nAnalytics\nR (tidyverse, lavaan, metafor, fpp3), BigQuery SQL, GA4, Looker Studio, Tableau, Excel\n\n\nMethods\nRegression and econometrics, SEM/CFA, time-series forecasting, funnel and channel analysis, meta-analysis\n\n\nMarketing\nPerformance creative, social media strategy, SEO, email marketing, e-commerce operations\n\n\nCreative\nAdobe Illustrator, Photoshop, InDesign, Premiere Pro, After Effects, Figma, Canva, Midjourney, Higgsfield"
+  },
+  {
+    "objectID": "resume.html#certifications",
+    "href": "resume.html#certifications",
+    "title": "Resume",
+    "section": "Certifications",
+    "text": "Certifications\nGoogle Analytics and GA4 courses (Google Digital Academy) · Google Ads AI-Powered Performance Ads · HubSpot Inbound Marketing, Digital Advertising and Email Marketing · DataCamp Introduction to SQL, Intermediate SQL and Introduction to BigQuery · LinkedIn Learning: R, Excel PivotTables"
+  },
+  {
+    "objectID": "projects/ma/case31-sem/index.html",
+    "href": "projects/ma/case31-sem/index.html",
+    "title": "Do Great Employees Drive Member Satisfaction?",
+    "section": "",
+    "text": "Analyst\n\n\n\nR · lavaan · psych\n\n\n\nMember opinion survey, N = 128\n\n\n\nCredit union management"
+  },
+  {
+    "objectID": "projects/ma/case31-sem/index.html#the-question",
+    "href": "projects/ma/case31-sem/index.html#the-question",
+    "title": "Do Great Employees Drive Member Satisfaction?",
+    "section": "The question",
+    "text": "The question\nCase 31 surveys members of the Employees Federal Credit Union about its staff, services and management. Management wanted to know where to put effort: training employees, or fixing operations like loan processing. My question was whether members who rate employees highly also rate operations and management highly, and whether part of that link runs through how they see operations."
+  },
+  {
+    "objectID": "projects/ma/case31-sem/index.html#two-step-approach",
+    "href": "projects/ma/case31-sem/index.html#two-step-approach",
+    "title": "Do Great Employees Drive Member Satisfaction?",
+    "section": "Two-step approach",
+    "text": "Two-step approach\n\n\nPrepare SPSS import, labels, reverse-coding, missing values\n\n\nMeasure Reliability, EFA, then CFA (Step 1)\n\n\nStructure Directional paths + controls (Step 2)\n\n\nTest Hypotheses, bootstrap indirect effect\n\n\nAdvise What management should prioritize\n\n\nFollowing Anderson and Gerbing (1988), I validated the measurement model first: employee proficiency stayed a latent factor (four survey items), and operational effectiveness was best represented by a single item on prompt loan processing. Only then did I add the structural paths."
+  },
+  {
+    "objectID": "projects/ma/case31-sem/index.html#the-model",
+    "href": "projects/ma/case31-sem/index.html#the-model",
+    "title": "Do Great Employees Drive Member Satisfaction?",
+    "section": "The model",
+    "text": "The model\n\n  \n  \n  Employee\n  proficiency\n  \n  Prompt loan\n  processing (Q32)\n  \n  Overall rating of\n  management (Q37)\n  \n  β = .43***\n  \n  β = .19*\n  \n  β = .52*** (direct)\n  Controls: loan status, residence near HQ · R² (overall rating) = .42 · ML with FIML\n  * p &lt; .05   *** p &lt; .001   standardized estimates"
+  },
+  {
+    "objectID": "projects/ma/case31-sem/index.html#results",
+    "href": "projects/ma/case31-sem/index.html#results",
+    "title": "Do Great Employees Drive Member Satisfaction?",
+    "section": "Results",
+    "text": "Results\n\nStructural model estimates (standardized, delta-method CIs).\n\n\n\n\n\n\n\n\n\nHypothesis\nPath\nStd. β\n95% CI\nDecision\n\n\n\n\nS1\nEmployee proficiency → prompt loan processing\n0.43\n[0.27, 0.58]\nSupported\n\n\nS2 (H5b)\nPrompt loan processing → overall rating\n0.19\n[0.03, 0.34]\nSupported\n\n\nS3\nEmployee proficiency → overall rating (direct)\n0.52\n[0.37, 0.68]\nSupported\n\n\nR4a\nLives near HQ → employee rating\n0.11\n[−0.07, 0.29]\nNo difference\n\n\nR4c\nLives near HQ → overall rating\n−0.15\n[−0.29, −0.01]\nGroups differ\n\n\nControl\nHas a loan → overall rating\n−0.16\n[−0.30, −0.01]\nGroups differ\n\n\n\n\nGlobal fit. With 15 df and N = 128, RMSEA is unstable; most remaining misfit sits among the employee items, not the structural paths.\n\n\nFit index\nValue\nGuideline\nVerdict\n\n\n\n\nCFI\n0.963\n≥ .95\nPass\n\n\nTLI\n0.933\n≥ .95 (≥ .90 marginal)\nMarginal\n\n\nSRMR\n0.041\n&lt; .08\nPass\n\n\nRMSEA [90% CI]\n0.082 [0.030, 0.128]\n≤ .08\nJust above\n\n\n\n\n\nEmployees come first Employee proficiency is the strongest correlate of how members rate management overall, even after loan processing is accounted for.\n\n\nOperations matter, but less Prompt loan processing adds to the overall rating, and part of the employee effect runs through it. The indirect share is small.\n\n\nTwo groups to watch Members near headquarters and members with a current loan rate the CU somewhat lower overall, even with the same view of staff."
+  },
+  {
+    "objectID": "projects/ma/case31-sem/index.html#what-id-tell-management",
+    "href": "projects/ma/case31-sem/index.html#what-id-tell-management",
+    "title": "Do Great Employees Drive Member Satisfaction?",
+    "section": "What I’d tell management",
+    "text": "What I’d tell management\n\nInvest in staff proficiency first. It lines up with better perceptions of operations and of management overall.\nTreat loan turnaround as a service promise. It’s the one operational measure with a clear link to satisfaction.\nFollow up with HQ-area members and current borrowers. Short pulse surveys or interviews can explain why they’re less satisfied.\nMeasure operations better. Only one operations item worked well, so the next survey should add a validated multi-item scale."
+  },
+  {
+    "objectID": "projects/ma/case31-sem/index.html#limitations",
+    "href": "projects/ma/case31-sem/index.html#limitations",
+    "title": "Do Great Employees Drive Member Satisfaction?",
+    "section": "Limitations",
+    "text": "Limitations\nThese are cross-sectional survey associations consistent with the model, not causal effects. The sample is small (N = 128), and operational effectiveness rests on a single item.\nFull SEM report with R code · Measurement model (Step 1) · Source on GitHub"
+  },
+  {
+    "objectID": "projects/ma/ga4-sql-funnel/index.html",
+    "href": "projects/ma/ga4-sql-funnel/index.html",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "",
+    "text": "Analyst\n\n\n\nBigQuery · GoogleSQL · R\n\n\n\nga4_obfuscated_sample_ecommerce\n\n\n\nE-commerce managers & analysts"
+  },
+  {
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#why-raw-events",
+    "href": "projects/ma/ga4-sql-funnel/index.html#why-raw-events",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "Why raw events",
+    "text": "Why raw events\nGA4 reports are summaries someone else designed. The BigQuery export has every event with its parameters packed into nested arrays, which means you can answer questions the interface can’t, like a funnel that counts people instead of events, or conversion by the page a session started on. It also means you have to know what each row represents before you trust a number."
+  },
+  {
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#where-shoppers-drop-off",
+    "href": "projects/ma/ga4-sql-funnel/index.html#where-shoppers-drop-off",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "Where shoppers drop off",
+    "text": "Where shoppers drop off\n\n\n\n\n\n\nFunnel query (multiple CTEs + window functions)\n\n\n\n\n\nWITH user_steps AS (\n  SELECT\n    user_pseudo_id,\n    MAX(IF(event_name = 'view_item', 1, 0))      AS viewed_item,\n    MAX(IF(event_name = 'add_to_cart', 1, 0))    AS added_to_cart,\n    MAX(IF(event_name = 'begin_checkout', 1, 0)) AS began_checkout,\n    MAX(IF(event_name = 'purchase', 1, 0))       AS purchased\n  FROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`\n  WHERE _TABLE_SUFFIX BETWEEN '20201201' AND '20201231'\n    AND event_name IN ('view_item', 'add_to_cart', 'begin_checkout', 'purchase')\n  GROUP BY user_pseudo_id\n),\nfunnel AS (\n  SELECT 1 AS step_order, 'view_item' AS step, SUM(viewed_item) AS users FROM user_steps\n  UNION ALL SELECT 2, 'add_to_cart',    SUM(added_to_cart)  FROM user_steps\n  UNION ALL SELECT 3, 'begin_checkout', SUM(began_checkout) FROM user_steps\n  UNION ALL SELECT 4, 'purchase',       SUM(purchased)      FROM user_steps\n)\nSELECT step_order, step, users,\n  ROUND(users / FIRST_VALUE(users) OVER (ORDER BY step_order) * 100, 1) AS pct_of_viewers,\n  ROUND(users / LAG(users) OVER (ORDER BY step_order) * 100, 1)        AS pct_of_previous_step\nFROM funnel\nORDER BY step_order;\n\n\n\n\n\n\n\n\n\n\n\nFigure 1: December 2020 purchase funnel, counted in users\n\n\n\n\n\n\nThe leak is on the product page, not at checkout Of 22,906 users who viewed an item, only 31.1% added one to the cart, so 69% leave at the first step. After that, roughly half make it through each stage, and 8.6% of viewers end up buying. Product-page fixes (imagery, sizing info, shipping clarity) would move the most revenue."
+  },
+  {
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#the-full-query-set",
+    "href": "projects/ma/ga4-sql-funnel/index.html#the-full-query-set",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "The full query set",
+    "text": "The full query set\nEach query answers one business question and shows one SQL skill. Screenshots are the BigQuery result grids.\n\nDevicesCategoriesTop pagesEngagementLanding pages\n\n\n\n\n\nDecember performance by device: desktop and mobile convert at the same rate, desktop baskets are bigger.\n\n\nGROUP BY, COUNT(DISTINCT), COUNTIF, SAFE_DIVIDE. Desktop brought 61% of revenue at $1.60 per user versus $1.45 on mobile.\n\n\n\n\n\nItem revenue by category: Apparel leads with about 40% of item revenue.\n\n\nUNNEST(items) changes the grain to one row per item per order. Several “categories” are really site sections, so the store’s tagging isn’t a clean taxonomy.\n\n\n\n\n\nTop pages, Dec 1–7: the cart page gets 3.3 views per visitor.\n\n\nScalar subquery on UNNEST(event_params) for page_location, with REGEXP_REPLACE to strip query strings. Repeated cart views point to hesitation before checkout.\n\n\n\n\n\nDaily sessions and engaged seconds: the biggest traffic day had the lightest engagement.\n\n\nA CTE builds a session key from user_pseudo_id + ga_session_id. Tuesday Dec 8 had the most sessions (7,588) and the lowest engagement (71.5 sec), consistent with a campaign push.\n\n\n\n\n\nLanding pages joined to session revenue: a viral tee page brings 10k sessions and one sale.\n\n\nLEFT JOIN across two CTEs keeps sessions that didn’t buy, so conversion uses every session as the base."
+  },
+  {
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#skills-shown",
+    "href": "projects/ma/ga4-sql-funnel/index.html#skills-shown",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "Skills shown",
+    "text": "Skills shown\n\n\n\n\n\n\n\n\nQuery\nBusiness question\nSQL skill\n\n\n\n\n1\nBiggest Black Friday–Cyber Monday orders\n_TABLE_SUFFIX scoping, filtering\n\n\n2\nDevice performance\nGROUP BY, COUNT(DISTINCT), COUNTIF\n\n\n3\nRevenue by category\nUNNEST(items)\n\n\n4\nMost-viewed pages\nUNNEST(event_params), string_value, regex\n\n\n5\nDaily sessions and engagement\nint_value, session keys, CTE\n\n\n6\nConversion by source / medium\nMulti-step CTEs, ARRAY_AGG ... LIMIT 1\n\n\n7\nPurchase funnel\nUNION ALL, FIRST_VALUE, LAG\n\n\n8\nLanding page to purchase\nLEFT JOIN across CTEs"
+  },
+  {
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#what-i-learned",
+    "href": "projects/ma/ga4-sql-funnel/index.html#what-i-learned",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "What I learned",
+    "text": "What I learned\nThe same table can answer different questions depending on what you count. Page views told me how often the cart was opened; distinct users told me how many people got there. Checking the grain of every result before interpreting it is now the first thing I do. The channel side of this data became my holiday budget strategy.\nFull SQL pack with all eight queries · SQL source on GitHub"
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html",
+    "href": "projects/dm/ai-cgi-creative/index.html",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "",
+    "text": "Creative director & producer (freelance)\n\n\n\nChatGPT · Claude · Higgsfield · Adobe CC\n\n\n\nJust Herbs, via GetSeamless.ai\n\n\n\nLaunch films, storyboards, ad scripts"
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#the-brief",
+    "href": "projects/dm/ai-cgi-creative/index.html#the-brief",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "The brief",
+    "text": "The brief\nD2C beauty brands launch often and need a lot of creative for every launch: a hero film, cut-downs for social, and a steady stream of ad variations to test. Traditional CGI is slow and expensive at that pace. My job was to direct AI-generated video that still looks premium and on-brand, and to write performance creative the media team can actually test."
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#launch-film-the-diva-fragrance-line",
+    "href": "projects/dm/ai-cgi-creative/index.html#launch-film-the-diva-fragrance-line",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "Launch film: the “Diva” fragrance line",
+    "text": "Launch film: the “Diva” fragrance line\nThe Diva line has three scents, each with its own personality: Boss Babe, Desi Girl and Drama Queen. I built the film with no human talent at all. The bottle is the only protagonist, and each scent gets its own world, lighting and camera language, so the three feel like one family with three moods.\n\n\nBoss Babe\nSharp angles, cool light, slow push-ins. The bottle moves like it owns the room.\n\n\nDesi Girl\nWarm tones, textile and floral textures, festive movement. Rooted and celebratory.\n\n\nDrama Queen\nHigh contrast, reveals and theatrical lighting. Every shot is an entrance.\n\n\nI also produced the storyboard and creative direction for a lipstick collection launch using the same approach."
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#my-production-workflow",
+    "href": "projects/dm/ai-cgi-creative/index.html#my-production-workflow",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "My production workflow",
+    "text": "My production workflow\n\n\nConcept Story, mood and shot list for each scent\n\n\nStoryboard Scene composition, framing, camera moves\n\n\nPrompt design ChatGPT for structured shot prompts\n\n\nRefine Claude to tighten story and visual consistency\n\n\nGenerate Higgsfield image-to-video per shot\n\n\nEdit & deliver Hero film plus social cut-downs\n\n\nWhat made it work: locking the visual rules before generating anything. Each shot prompt carried the same bottle description, lens, light direction and color palette, so generated clips cut together instead of looking like eight different films."
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#performance-creative",
+    "href": "projects/dm/ai-cgi-creative/index.html#performance-creative",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "Performance creative",
+    "text": "Performance creative\nAlongside the films, I write ad scripts, hooks and video concept decks for the brand’s skincare products, including Hinglish copy for the Indian market. The structure I use keeps every ad testable.\n\n\nHow I build a hook set\nFor each product I write hooks across four angles, so a test tells the team which kind of message works, not just which ad won:\n\nProblem: the skin concern, said the way customers say it\nIngredient: the Ayurvedic hero ingredient and what it does\nProof: results, reviews or before/after framing\nIdentity: who the product is for and how it feels\n\n\n\nHow I’d read the results\nHooks are judged on the first seconds, the body on what happens after:\n\nThumb-stop rate: 3-second views ÷ impressions\nHold rate: 15-second (or ThruPlay) views ÷ 3-second views\nCTR and cost per purchase for the full ad\nWinning angle → new variations in that angle next round"
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#what-i-took-away",
+    "href": "projects/dm/ai-cgi-creative/index.html#what-i-took-away",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "What I took away",
+    "text": "What I took away\n\nAI video is a direction problem more than a tool problem. The film is only as consistent as the rules you set before generating.\nWriting hooks by angle turns creative testing into learning: after two or three rounds you know what the audience responds to, not just which ad got lucky.\nWorking from campaign data and audience insight first keeps creative tied to the business goal instead of to trends."
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "Every project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so anyone can rerun the numbers.\n\n\nR regression · SEM · meta-analysis\n\n\nSQL BigQuery · GA4 export\n\n\n8,770 products modeled\n\n\n937 effect sizes reproduced\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives Review Volume at Sephora?\n\n\n\nR\n\n\nEconometrics\n\n\nBeauty retail\n\n\nReproducible report\n\n\n\nLog-linear regression on public Sephora product data: how rating, price, category and launch flags relate to the number of customer reviews a product earns.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDoes Personalization Actually Work? Reproducing a Meta-Analysis\n\n\n\nMeta-analysis\n\n\nReproducibility\n\n\nR\n\n\nCapstone\n\n\n\nAn interactive companion that explains, audits and reproduces Eisend et al. (2026), a Journal of Marketing meta-analysis of personalization in marketing communication, as…\n\n\n\n\n\n\n\n\n\n\n\n\n\nDo Great Employees Drive Member Satisfaction?\n\n\n\nR\n\n\nSEM\n\n\nlavaan\n\n\nSurvey research\n\n\n\nTwo-step SEM in R/lavaan on a credit union member survey: measurement model, structural paths, indirect effects and what they mean for management.\n\n\n\n\n\n\n\n\n\n\n\n\n\nFinding the Leak in an E-commerce Funnel with BigQuery SQL\n\n\n\nSQL\n\n\nBigQuery\n\n\nGA4\n\n\nFunnel analysis\n\n\n\nBigQuery SQL on the public GA4 e-commerce sample: purchase funnel, engagement, top pages and landing-page conversion using UNNEST, CTEs, window functions and joins.\n\n\n\n\n\n\n\nNo matching items\n\n Back to top"
+  },
+  {
+    "objectID": "projects/dm/ga4-channel-strategy/index.html",
+    "href": "projects/dm/ga4-channel-strategy/index.html",
+    "title": "Where Should the Holiday Budget Go?",
+    "section": "",
+    "text": "Analyst & strategist\n\n\n\nGA4 · BigQuery SQL · R\n\n\n\nGA4 export, Google Merchandise Store, Dec 2020\n\n\n\nE-commerce & digital marketing managers"
+  },
+  {
+    "objectID": "projects/dm/ga4-channel-strategy/index.html#the-short-version",
+    "href": "projects/dm/ga4-channel-strategy/index.html#the-short-version",
+    "title": "Where Should the Holiday Budget Go?",
+    "section": "The short version",
+    "text": "The short version\nDecember is when an e-commerce team has the most money to move and the least time to decide. I pulled a month of GA4 event data for the Google Merchandise Store, rebuilt sessions in SQL, and compared every traffic source on two things at once: how much traffic it brings and how often that traffic buys.\n\n\nPaid search underperforms google / cpc converted at 0.84%, less than half of google / organic (2.03%). Paid clicks aren’t buying at the rate free search traffic does.\n\n\nReferrals are the hidden winner Partner referrals converted at 5.27%, the best of any real channel, on just 8,260 sessions.\n\n\nTracking is leaking credit The store refers traffic to itself (19,606 sessions), and 34,360 sessions have no source at all. Both blur channel reporting."
+  },
+  {
+    "objectID": "projects/dm/ga4-channel-strategy/index.html#data-and-approach",
+    "href": "projects/dm/ga4-channel-strategy/index.html#data-and-approach",
+    "title": "Where Should the Holiday Budget Go?",
+    "section": "Data and approach",
+    "text": "Data and approach\nThe data is Google’s public GA4 sample (ga4_obfuscated_sample_ecommerce), one row per event. GA4’s interface only shows pre-built summaries, so I wrote the sessions myself in BigQuery: one CTE pulls ga_session_id, source and medium out of the nested event_params, a second rolls events up to one row per session and flags purchases, and the final step groups by source and medium. The full queries are in my GA4 SQL project.\n\n\nExtract Event params via UNNEST\n\n\nSessionize User ID + session ID key\n\n\nAttribute First source/medium in session\n\n\nCompare Volume vs. conversion\n\n\nRecommend Budget and tracking fixes"
+  },
+  {
+    "objectID": "projects/dm/ga4-channel-strategy/index.html#volume-versus-quality",
+    "href": "projects/dm/ga4-channel-strategy/index.html#volume-versus-quality",
+    "title": "Where Should the Holiday Budget Go?",
+    "section": "Volume versus quality",
+    "text": "Volume versus quality\n\n\n\n\n\n\n\n\nFigure 1: Each bubble is a source / medium. Size = converting sessions. Dashed lines = overall averages.\n\n\n\n\n\nOrganic search is the store’s workhorse: the most real sessions and a healthy rate. Partner referrals sit alone in the top-left corner, efficient but small, which is exactly where extra budget can do the most. Paid search sits low on both axes."
+  },
+  {
+    "objectID": "projects/dm/ga4-channel-strategy/index.html#devices-same-conversion-different-basket",
+    "href": "projects/dm/ga4-channel-strategy/index.html#devices-same-conversion-different-basket",
+    "title": "Where Should the Holiday Budget Go?",
+    "section": "Devices: same conversion, different basket",
+    "text": "Devices: same conversion, different basket\n\n\n\n\nTable 1: December performance by device\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDevice\nUsers\nPurchases per 100 users\nAvg. order value\nRevenue\nRevenue share\nRevenue / user\n\n\n\n\ndesktop\n61,185\n2.31\n$69\n$97,752\n61%\n1.60\n\n\nmobile\n41,791\n2.33\n$62\n$60,450\n38%\n1.45\n\n\ntablet\n2,385\n1.84\n$53\n$2,353\n1%\n0.99\n\n\n\n\n\n\n\n\nDesktop and mobile shoppers buy at almost the same rate, about 2.3 purchases per 100 users. The gap is order size: desktop baskets average around $69 versus $62 on mobile. That points to mobile cross-sell and bundle prompts, not a mobile conversion problem."
+  },
+  {
+    "objectID": "projects/dm/ga4-channel-strategy/index.html#landing-pages-traffic-that-doesnt-buy",
+    "href": "projects/dm/ga4-channel-strategy/index.html#landing-pages-traffic-that-doesnt-buy",
+    "title": "Where Should the Holiday Budget Go?",
+    "section": "Landing pages: traffic that doesn’t buy",
+    "text": "Landing pages: traffic that doesn’t buy\n\n\n\n\n\n\n\n\nFigure 2: Landing pages with 1,500+ sessions. Bar = sessions; label = conversion rate.\n\n\n\n\n\nThe Google Dino Game Tee page pulled 10,436 landing sessions and one sale. That’s a viral page bringing curious visitors with no plan to buy. Meanwhile Shop by Brand / Google converts at 5.29% on a fraction of the traffic."
+  },
+  {
+    "objectID": "projects/dm/ga4-channel-strategy/index.html#recommendations",
+    "href": "projects/dm/ga4-channel-strategy/index.html#recommendations",
+    "title": "Where Should the Holiday Budget Go?",
+    "section": "Recommendations",
+    "text": "Recommendations\n\n\n\n\n\n\n\n\n\nPriority\nAction\nWhy\nKPI to watch\n\n\n\n\n1\nAdd the store’s own domains to GA4’s unwanted referrals list\nSelf-referrals take credit from the real first source\nShare of sessions from self-referral → 0%\n\n\n2\nCap and restructure google / cpc: brand terms and high-intent product queries only\nPaid converts at 0.84% vs 2.03% organic\nPaid conversion rate, cost per purchase\n\n\n3\nGrow partner referrals with affiliate or co-marketing placements\nBest conversion of any channel at 5.27%\nReferral sessions, referral revenue\n\n\n4\nTurn the Dino Tee page into a funnel: bundles, “complete the look”, email capture\n10k sessions, almost no purchases\nLanding-page conversion, email sign-ups\n\n\n5\nSend paid traffic to Shop by Brand / Google instead of the homepage\n5.29% conversion vs 3.13%\nPaid-landing conversion rate\n\n\n6\nAdd mobile cross-sell prompts at cart\nSame buying rate, smaller baskets\nMobile average order value"
+  },
+  {
+    "objectID": "projects/dm/ga4-channel-strategy/index.html#limitations",
+    "href": "projects/dm/ga4-channel-strategy/index.html#limitations",
+    "title": "Where Should the Holiday Budget Go?",
+    "section": "Limitations",
+    "text": "Limitations\n\nRevenue in the public sample is obfuscated by Google, so dollar values show direction, not real sales.\nSource and medium come from the first event in a session that carries them. 34,360 session fragments had none, mostly sessions split across midnight or the month boundary.\nOne month, one store, last-touch-within-session logic. A real budget decision would add cost data and a multi-touch view."
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html",
+    "href": "projects/dm/tri-social-strategy/index.html",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "",
+    "text": "Marketing analyst on client team\n\n\n\nAug – Dec 2025\n\n\n\nInstagram · Facebook · LinkedIn\n\n\n\nDashboards · SWOT · campaign plan"
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html#the-challenge",
+    "href": "projects/dm/tri-social-strategy/index.html#the-challenge",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "The challenge",
+    "text": "The challenge\nThe Trauma Resource Institute (TRI) teaches trauma-informed resiliency skills. Like many nonprofits, it posts across several platforms with a small team, and it needed to know which content actually builds engagement and how to turn that into support during Giving Tuesday, the biggest giving day of the year."
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html#what-i-did",
+    "href": "projects/dm/tri-social-strategy/index.html#what-i-did",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "What I did",
+    "text": "What I did\n\n\nAudit Pulled post-level data from Instagram, Facebook and LinkedIn\n\n\nAnalyze Engagement by format, topic, timing and platform\n\n\nSWOT Strengths, gaps and opportunities in the current strategy\n\n\nPlan Content calendar and Giving Tuesday campaign\n\n\nTrack Campaign performance dashboard\n\n\n\n\nPerformance dashboards\nSocial performance dashboards that compare platforms side by side, so the team can see which formats and topics earn engagement on each one instead of posting the same thing everywhere.\n\n\nSWOT of the digital strategy\nA SWOT that tied the numbers back to strategy: what TRI already does well, where content and cadence fall short, and where audience interest is going unused.\n\n\nContent calendar\nA data-informed calendar that sets a consistent posting cadence per channel and matches each content type to the platform where it performs best.\n\n\nGiving Tuesday campaign\nA campaign plan with a countdown content sequence, platform-specific creative and a dashboard to track engagement and donations through the day."
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html#how-i-approached-the-analysis",
+    "href": "projects/dm/tri-social-strategy/index.html#how-i-approached-the-analysis",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "How I approached the analysis",
+    "text": "How I approached the analysis\n\nCompare like with like. Engagement rate per post, not raw likes, so a small LinkedIn audience and a larger Instagram audience can be compared fairly.\nTag every post by format (carousel, reel, static, link), topic and timing, so patterns show up by type rather than by individual post.\nPlatform roles, not platform copies. Each channel gets a job: LinkedIn for professional training audiences, Instagram for community and awareness, Facebook for supporters and event reach.\nDesign for a small team. Every recommendation had to be something two or three people could keep up week after week."
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html#what-i-took-away",
+    "href": "projects/dm/tri-social-strategy/index.html#what-i-took-away",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "What I took away",
+    "text": "What I took away\nNonprofit marketing has the same analytics questions as e-commerce, with tighter resources and a mission that has to come through in every post. The most useful output wasn’t a chart. It was a calendar and a dashboard the team could keep using after the project ended."
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html",
+    "href": "projects/ma/cep-personalization/index.html",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "",
+    "text": "AO4 lead: evidence update & decision dashboard\n\n\n\nR · metafor · Python · Quarto\n\n\n\nAuthors’ Harvard Dataverse packet\n\n\n\nTBFI, marketing researchers, CMOs"
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#context",
+    "href": "projects/ma/cep-personalization/index.html#context",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "Context",
+    "text": "Context\nMy MSDM capstone team is working with the Tarkington Business Futures Institute (TBFI) at Cal Poly Pomona on an AI-assisted meta-analysis of personalization in marketing, using the CALIPER workflow. The anchor study is Eisend, Niewiadomska and van Noort (2026) in the Journal of Marketing. Before updating that evidence with AI-assisted coding, we needed to know the published results hold up. I own the fourth analysis objective (AO4): the evidence update and the decision dashboard that turns it into something a marketer can use."
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#what-i-built",
+    "href": "projects/ma/cep-personalization/index.html#what-i-built",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "What I built",
+    "text": "What I built\nAn interactive companion site that explains the paper, lets you explore every study and effect size, and reproduces the published tables from the authors’ own data.\n\n\n937 effect sizes on persuasion\n\n\nr = .231 average persuasion effect\n\n\n120 / 120 moderator coefficients reproduced\n\n\n6 misprints found in published tables\n\n\n\n\nDownload Fetch and checksum the Dataverse files\n\n\nAudit Data dictionary, reconciliation, coder agreement\n\n\nReproduce Authors’ R models with metafor 4.4\n\n\nCompare Published vs. reproduced, row by row\n\n\nExplain Explorer, results pages, applications"
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#what-the-evidence-says",
+    "href": "projects/ma/cep-personalization/index.html#what-the-evidence-says",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "What the evidence says",
+    "text": "What the evidence says\n\nHeadline findings, reproduced from the authors’ data.\n\n\n\n\n\n\n\nQuestion\nAnswer\nHow sure\n\n\n\n\nDoes personalization improve persuasion?\nYes, r = .231 across 937 effect sizes\nStrong: reproduced exactly\n\n\nDoes it backfire on average?\nNo, r = .024 (p = .42) across 188 effect sizes\nModerate: fewer studies\n\n\nWhich outcomes move most?\nCredibility, loyalty, positive affect, perceived value\nSome rest on 12–22 studies"
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#reproducibility-result",
+    "href": "projects/ma/cep-personalization/index.html#reproducibility-result",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "Reproducibility result",
+    "text": "Reproducibility result\nRunning the authors’ scripts on their data reproduces Table 6 (25 of 26 rows exactly; the 26th has a transposed digit in the PDF), all 120 moderator coefficients in Table 7, Table 8 within ±.003, and Table 9. Every number on the companion site carries a provenance label (Reported, Dataverse, Reproduced, Calculated or Interpretation) so a reader always knows where it came from."
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#why-it-matters-for-marketers",
+    "href": "projects/ma/cep-personalization/index.html#why-it-matters-for-marketers",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "Why it matters for marketers",
+    "text": "Why it matters for marketers\n\nPersonalization works on average, so the question is how to personalize, not whether to.\nThe “creepy” backlash is real for some people and some contexts, but it does not cancel the benefit on average.\nTrust-related outcomes (credibility, loyalty) respond most, which argues for personalization that feels helpful rather than surveillant.\n\n\n\n\n\n\n\nOnly public material is shown here: the published paper, the authors’ public Dataverse packet and my own code. Team and client data from the capstone stays private until TBFI clears it.\n\n\n\nCompanion site · Guide to the CEP project · Source on GitHub"
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html",
+    "href": "projects/ma/sephora-reviews/index.html",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "",
+    "text": "Solo analyst\n\n\n\nR · tidyverse · lm + HC1 SEs\n\n\n\nSephora.com product listings (public, 2020)\n\n\n\nBeauty brand marketing & merch teams"
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html#executive-summary",
+    "href": "projects/ma/sephora-reviews/index.html#executive-summary",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "Executive summary",
+    "text": "Executive summary\nReviews are social proof, and on a beauty site they’re often the first thing a shopper checks. Using 8,770 Sephora listings, I modeled the log of review count on rating, price, category and how the product is launched. Three things stand out.\n\nReview volume peaks around a 4.0-star rating, not at 5.0. Perfect scores mostly belong to products with only a handful of reviews.\nHow a product is sold matters more than what it costs. Online-only listings have about 73% fewer reviews than comparable in-store products, and limited editions about 62% fewer. A 10% higher price goes with only about 2% fewer reviews.\nMakeup collects far more reviews than skincare at the same rating and price, while fragrance collects far fewer.\n\nFor a brand launching at Sephora, that points to review-seeding for online-only and limited launches, and to reading a star rating together with its review count."
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html#business-problem",
+    "href": "projects/ma/sephora-reviews/index.html#business-problem",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "Business problem",
+    "text": "Business problem\nBrands can’t control their star rating directly, but they can control launch format, price point, channel and whether they invest in review programs. The question is which of those levers line up with a product building a review base, and which ones leave it with too few reviews to convince shoppers.\nResearch questions\n\nRQ1. How does a product’s average rating relate to how many reviews it has?\nRQ2. Do higher-priced products collect fewer reviews once category is held constant?\nRQ3. How do online-only, exclusive, limited-edition and mini formats compare on review volume?"
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html#data-and-codebook",
+    "href": "projects/ma/sephora-reviews/index.html#data-and-codebook",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "Data and codebook",
+    "text": "Data and codebook\nThe data is a public scrape of every product listed on Sephora.com in 2020 (9,168 rows, 21 columns), shared on Kaggle. I kept products with at least one review and a valid rating and price, leaving N = 8,770. All variables below are built in R/sephora_prep.R.\n\n\nShow code\ncodebook &lt;- tribble(\n  ~Variable, ~Type, ~Definition, ~Role,\n  \"log_reviews\", \"numeric\", \"Natural log of number_of_reviews\", \"Outcome\",\n  \"reviews\", \"integer\", \"Count of customer reviews on the product page\", \"Outcome (raw)\",\n  \"rating\", \"numeric (1–5)\", \"Average star rating\", \"Predictor (with rating²)\",\n  \"log_price\", \"numeric\", \"Natural log of list price in USD\", \"Predictor\",\n  \"online_only\", \"binary\", \"Sold only on sephora.com\", \"Predictor\",\n  \"exclusive\", \"binary\", \"Sephora exclusive\", \"Predictor\",\n  \"limited_edition\", \"binary\", \"Flagged as limited edition\", \"Predictor\",\n  \"mini\", \"binary\", \"Mini or travel size (name/size text or travel category)\", \"Predictor\",\n  \"own_label\", \"binary\", \"Brand is SEPHORA COLLECTION\", \"Control\",\n  \"group\", \"factor (8)\", \"Broad category built from 140+ site categories; reference = Skincare\", \"Control\",\n  \"price_tier\", \"factor (4)\", \"Under $25, $25–49, $50–99, $100+\", \"Descriptive only\",\n  \"loves\", \"integer\", \"Times the product was saved to a Loves list\", \"Descriptive only\"\n)\ngt(codebook) |&gt;\n  tab_options(table.font.size = px(14), column_labels.background.color = \"#340963\",\n              table.border.top.color = \"#C8B6EA\") |&gt;\n  cols_width(Definition ~ pct(48))\n\n\n\n\nTable 1: Codebook for the analysis dataset\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nVariable\nType\nDefinition\nRole\n\n\n\n\nlog_reviews\nnumeric\nNatural log of number_of_reviews\nOutcome\n\n\nreviews\ninteger\nCount of customer reviews on the product page\nOutcome (raw)\n\n\nrating\nnumeric (1–5)\nAverage star rating\nPredictor (with rating²)\n\n\nlog_price\nnumeric\nNatural log of list price in USD\nPredictor\n\n\nonline_only\nbinary\nSold only on sephora.com\nPredictor\n\n\nexclusive\nbinary\nSephora exclusive\nPredictor\n\n\nlimited_edition\nbinary\nFlagged as limited edition\nPredictor\n\n\nmini\nbinary\nMini or travel size (name/size text or travel category)\nPredictor\n\n\nown_label\nbinary\nBrand is SEPHORA COLLECTION\nControl\n\n\ngroup\nfactor (8)\nBroad category built from 140+ site categories; reference = Skincare\nControl\n\n\nprice_tier\nfactor (4)\nUnder $25, $25–49, $50–99, $100+\nDescriptive only\n\n\nloves\ninteger\nTimes the product was saved to a Loves list\nDescriptive only\n\n\n\n\n\n\n\n\n\n\n\n\nShow code\nsephora |&gt;\n  summarise(across(c(reviews, rating, price, loves),\n                   list(Mean = mean, Median = median, SD = sd, Min = min, Max = max))) |&gt;\n  pivot_longer(everything(), names_to = c(\"Variable\", \".value\"), names_sep = \"_\") |&gt;\n  gt() |&gt; fmt_number(columns = -Variable, decimals = 2, drop_trailing_zeros = TRUE) |&gt;\n  tab_options(table.font.size = px(14), column_labels.background.color = \"#340963\")\n\n\n\n\nTable 2: Descriptive statistics\n\n\n\n\n\n\n\n\n\nVariable\nMean\nMedian\nSD\nMin\nMax\n\n\n\n\nreviews\n294.88\n53\n908.55\n1\n19,000\n\n\nrating\n4.17\n4.5\n0.55\n1\n5\n\n\nprice\n49.82\n35\n46.88\n2\n549\n\n\nloves\n16,984.27\n5,200\n43,425.24\n0\n1,300,000"
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html#what-the-data-looks-like",
+    "href": "projects/ma/sephora-reviews/index.html#what-the-data-looks-like",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "What the data looks like",
+    "text": "What the data looks like\nReview counts are extremely right-skewed: the median product has 53 reviews, while the most-reviewed has 19,000. Taking the log makes the distribution close to symmetric, so coefficients read as percentage differences.\n\n\nShow code\nlibrary(patchwork)\np1 &lt;- ggplot(sephora, aes(reviews)) + geom_histogram(bins = 60, fill = sim_pal[\"lav\"], colour = \"white\") +\n  labs(x = \"Reviews\", y = \"Products\", title = \"Raw: long right tail\") + theme_sim(12)\np2 &lt;- ggplot(sephora, aes(log_reviews)) + geom_histogram(bins = 40, fill = sim_pal[\"purple\"], colour = \"white\") +\n  labs(x = \"log(reviews)\", y = NULL, title = \"Logged: roughly symmetric\") + theme_sim(12)\np1 + p2\n\n\n\n\n\n\n\n\nFigure 1: Raw review counts (left) versus logged (right)\n\n\n\n\n\n\n\nShow code\nsephora |&gt;\n  mutate(band = cut(rating, c(0, 3, 3.5, 4, 4.5, 4.99, 5), include.lowest = TRUE,\n                    labels = c(\"≤3.0\", \"3.0–3.5\", \"3.5–4.0\", \"4.0–4.5\", \"4.5–4.99\", \"5.0\"))) |&gt;\n  group_by(band) |&gt; summarise(med = median(reviews), n = n()) |&gt;\n  ggplot(aes(band, med, fill = band == \"4.0–4.5\")) +\n  geom_col(width = .7) + geom_text(aes(label = paste0(med, \"\\n(n=\", comma(n), \")\")), vjust = -.2, size = 3.4, colour = sim_pal[\"ink\"]) +\n  scale_fill_manual(values = c(`TRUE` = sim_pal[[\"berry\"]], `FALSE` = sim_pal[[\"lav\"]]), guide = \"none\") +\n  scale_y_continuous(expand = expansion(mult = c(0, .25))) +\n  labs(x = \"Average rating\", y = \"Median reviews\") + theme_sim()\n\n\n\n\n\n\n\n\nFigure 2: Median reviews by rating band. The very top band is mostly products with few reviews."
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html#model",
+    "href": "projects/ma/sephora-reviews/index.html#model",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "Model",
+    "text": "Model\n\\[\n\\ln(\\text{reviews}_i) = \\beta_0 + \\beta_1 \\text{rating}_i + \\beta_2 \\text{rating}_i^2 + \\beta_3 \\ln(\\text{price}_i) + \\boldsymbol{\\gamma}'\\text{Flags}_i + \\boldsymbol{\\delta}'\\text{Group}_i + \\varepsilon_i\n\\]\nI estimate it with OLS and heteroskedasticity-robust (HC1) standard errors. Rating enters as a quadratic because the descriptive chart shows an inverted U. For the binary flags, the percentage difference is \\(e^{\\gamma} - 1\\).\n\n# m was fit in the setup chunk:\n# lm(log_reviews ~ rating + I(rating^2) + log_price + online_only + exclusive +\n#      limited_edition + mini + own_label + group, data = sephora)\nrob &lt;- coeftest(m, vcov = vcovHC(m, type = \"HC1\"))\nres &lt;- tidy(rob, conf.int = TRUE) |&gt;\n  mutate(term = recode(term, \"rating\" = \"Rating\", \"I(rating^2)\" = \"Rating²\", \"log_price\" = \"log(price)\",\n                       \"online_onlyTRUE\" = \"Online-only\", \"exclusiveTRUE\" = \"Sephora exclusive\",\n                       \"limited_editionTRUE\" = \"Limited edition\", \"miniTRUE\" = \"Mini / travel size\",\n                       \"own_labelTRUE\" = \"Sephora Collection brand\") |&gt; str_replace(\"^group\", \"Category: \"))\npeak &lt;- -coef(m)[[\"rating\"]] / (2 * coef(m)[[\"I(rating^2)\"]])\n\n\n\nShow code\nres |&gt;\n  mutate(`% difference` = if_else(str_detect(term, \"Online|exclusive|Limited|Mini|Collection|Category\"),\n                                  percent(exp(estimate) - 1, accuracy = 1), \"\")) |&gt;\n  select(Term = term, Estimate = estimate, `Robust SE` = std.error, `p-value` = p.value, `% difference`) |&gt;\n  gt() |&gt; fmt_number(c(Estimate, `Robust SE`), decimals = 3) |&gt;\n  fmt(`p-value`, fns = function(x) ifelse(x &lt; .001, \"&lt; .001\", sprintf(\"%.3f\", x))) |&gt;\n  tab_source_note(sprintf(\"N = %s · R² = %.3f · Adj. R² = %.3f\", comma(nobs(m)),\n                          summary(m)$r.squared, summary(m)$adj.r.squared)) |&gt;\n  tab_options(table.font.size = px(14), column_labels.background.color = \"#340963\")\n\n\n\n\nTable 3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). Reference category: Skincare.\n\n\n\n\n\n\n\n\n\nTerm\nEstimate\nRobust SE\np-value\n% difference\n\n\n\n\n(Intercept)\n−4.974\n0.619\n&lt; .001\n\n\n\nRating\n5.223\n0.311\n&lt; .001\n\n\n\nRating²\n−0.653\n0.040\n&lt; .001\n\n\n\nlog(price)\n−0.200\n0.029\n&lt; .001\n\n\n\nOnline-only\n−1.317\n0.040\n&lt; .001\n-73%\n\n\nSephora exclusive\n0.094\n0.043\n0.030\n10%\n\n\nLimited edition\n−0.973\n0.069\n&lt; .001\n-62%\n\n\nMini / travel size\n−0.552\n0.064\n&lt; .001\n-42%\n\n\nSephora Collection brand\n−0.470\n0.090\n&lt; .001\n-37%\n\n\nCategory: Bath & body\n−0.912\n0.115\n&lt; .001\n-60%\n\n\nCategory: Fragrance\n−0.774\n0.060\n&lt; .001\n-54%\n\n\nCategory: Hair\n−0.486\n0.053\n&lt; .001\n-38%\n\n\nCategory: Makeup\n0.573\n0.049\n&lt; .001\n77%\n\n\nCategory: Other\n−0.493\n0.168\n0.003\n-39%\n\n\nCategory: Tools & accessories\n−0.253\n0.177\n0.154\n-22%\n\n\nCategory: Value & gift sets\n−0.569\n0.087\n&lt; .001\n-43%\n\n\n\nN = 8,770 · R² = 0.305 · Adj. R² = 0.304"
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html#results",
+    "href": "projects/ma/sephora-reviews/index.html#results",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "Results",
+    "text": "Results\n\n\nShow code\nres |&gt; filter(!term %in% c(\"(Intercept)\", \"Rating\", \"Rating²\", \"log(price)\")) |&gt;\n  mutate(across(c(estimate, conf.low, conf.high), ~ exp(.x) - 1),\n         term = fct_reorder(term, estimate), pos = estimate &gt; 0) |&gt;\n  ggplot(aes(estimate, term, colour = pos)) +\n  geom_vline(xintercept = 0, colour = sim_pal[\"muted\"], linetype = 2) +\n  geom_pointrange(aes(xmin = conf.low, xmax = conf.high), linewidth = .9, size = .5) +\n  scale_colour_manual(values = c(`TRUE` = sim_pal[[\"berry\"]], `FALSE` = sim_pal[[\"purple\"]]), guide = \"none\") +\n  scale_x_continuous(labels = percent) + labs(x = \"Difference in reviews\", y = NULL) + theme_sim()\n\n\n\n\n\n\n\n\nFigure 3: Percentage difference in review count versus the reference group, with 95% robust confidence intervals\n\n\n\n\n\n\n\nRQ1 · Rating Predicted reviews peak at a rating of about 4 and fall on either side. Five-star averages usually mean very few reviews, so a perfect score is weak evidence on its own.\n\n\nRQ2 · Price The price elasticity is -0.2: 10% higher price, about 2.0% fewer reviews. Price is a small lever next to channel and format.\n\n\nRQ3 · Launch format Online-only (-73%), limited edition (-62%) and minis (-42%) all trail. Exclusivity itself makes little difference."
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html#recommendations",
+    "href": "projects/ma/sephora-reviews/index.html#recommendations",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "Recommendations",
+    "text": "Recommendations\n\nSeed reviews for online-only and limited launches. These listings start with a large review gap. Sampling programs or post-purchase review requests should be planned into the launch budget, not added later.\nDon’t chase a perfect 5.0. Shoppers and merchandisers should read rating and review count together. A 4.2 with 900 reviews is a stronger signal than a 5.0 with 6.\nBenchmark within category. A fragrance with 40 reviews is doing better relative to its category than a lipstick with 40. Review targets should be set per category.\nLet minis borrow reviews from the full size. Since minis collect far fewer reviews, showing the full-size product’s reviews on the mini page gives the mini more social proof."
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html#limitations",
+    "href": "projects/ma/sephora-reviews/index.html#limitations",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "Limitations",
+    "text": "Limitations\n\nTime on shelf is missing. Reviews pile up over time, and online-only and limited items are often newer or shorter-lived. Part of their gap may be exposure, not appeal.\nRating and review count affect each other. Few reviews produce extreme averages, so the rating terms describe a pattern, not a causal effect.\nOne snapshot from 2020. Prices and assortment have changed since then, and the scrape has no sales data.\nR² is 0.3. Brand awareness, advertising and launch date explain much of what’s left."
+  },
+  {
+    "objectID": "projects/ma/sephora-reviews/index.html#reproducibility",
+    "href": "projects/ma/sephora-reviews/index.html#reproducibility",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "Reproducibility",
+    "text": "Reproducibility\nEverything on this page renders from the raw CSV with quarto render. The cleaning script, this report and the slide deck share the same code, so the numbers match across all three. This analysis extends my IBM 6510 econometrics final with a broader category mapping, a quadratic rating term and robust standard errors.\n\nData: data/sephora_website_dataset.csv (public Kaggle dataset “All Products Available on Sephora Website”, 2020)\nCode: report source · cleaning script\n\n\n\nR session info\ncat(R.version.string, \"\\n\")\ncat(paste(c(\"tidyverse\", \"sandwich\", \"lmtest\", \"gt\", \"broom\"),\n          sapply(c(\"tidyverse\", \"sandwich\", \"lmtest\", \"gt\", \"broom\"), \\(p) as.character(packageVersion(p)))), sep = \"\\n\")\n\n\nR version 4.5.3 (2026-03-11) \ntidyverse 2.0.0\nsandwich 3.1.3\nlmtest 0.9.40\ngt 1.4.0\nbroom 1.0.13"
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "I work where creative meets performance. These projects show how I pick channels with data, direct creative that can be tested, and plan campaigns a small team can actually run.\n\n\nChannel strategy\nWhich traffic deserves budget, read from raw GA4 events.\n\n\nCreative direction\nAI and CGI launch films, ad scripts and hook testing.\n\n\nSocial & campaigns\nPlatform audits, content calendars and campaign dashboards.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhere Should the Holiday Budget Go?\n\n\n\nGA4\n\n\nChannel strategy\n\n\nBigQuery\n\n\nPaid vs organic\n\n\n\nA channel strategy built from GA4 BigQuery export data: which traffic sources, devices and landing pages bring sessions that convert, and where the budget should move.\n\n\n\n\n\n\n\n\n\n\n\n\n\nAI & CGI Creative for a D2C Beauty Brand\n\n\n\nCreative strategy\n\n\nAI video\n\n\nPerformance creative\n\n\nBeauty\n\n\n\nHow I direct AI-generated CGI launch films and performance ad creative for a D2C beauty brand, from storyboard and prompt design to hook testing.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSocial Media Strategy for a Nonprofit\n\n\n\nSocial media\n\n\nNonprofit\n\n\nCampaign planning\n\n\nDashboards\n\n\n\nA client social media strategy for the Trauma Resource Institute: performance audit across Instagram, Facebook and LinkedIn, SWOT, content calendar and a Giving Tuesday…\n\n\n\n\n\n\n\nNo matching items\n\n Back to top"
+  },
+  {
+    "objectID": "traffic/traffic-report.html",
+    "href": "traffic/traffic-report.html",
+    "title": "Who Visits This Portfolio?",
+    "section": "",
+    "text": "This site (GA4)\n\n\n\nGA4 → BigQuery → R / Looker Studio\n\n\n\nCollection starting\n\n\n\nMe, and anyone reviewing my work"
+  },
+  {
+    "objectID": "traffic/traffic-report.html#why-track-a-portfolio",
+    "href": "traffic/traffic-report.html#why-track-a-portfolio",
+    "title": "Who Visits This Portfolio?",
+    "section": "Why track a portfolio?",
+    "text": "Why track a portfolio?\nA portfolio only helps if the right people find it and reach the resume or the projects. This page treats the site like a small product: where do visitors come from, which projects do they open, and how many reach a key action like downloading my resume or clicking through to GitHub.\nQuestions this report answers\n\nQ1. How much traffic does the site get, and how engaged is it?\nQ2. Which channels bring visitors: direct links from applications, search, LinkedIn or referrals?\nQ3. Which pages and projects get the most attention?\nQ4. What share of sessions reaches a key event (resume download, outbound click to GitHub or LinkedIn)?"
+  },
+  {
+    "objectID": "traffic/traffic-report.html#headline-numbers",
+    "href": "traffic/traffic-report.html#headline-numbers",
+    "title": "Who Visits This Portfolio?",
+    "section": "Headline numbers",
+    "text": "Headline numbers\nComing soon: KPI tiles (users, sessions, engagement rate, key-event rate)These fill in automatically once data/ga4-site/daily.csv is exported from BigQuery and the page is re-rendered."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#traffic-over-time",
+    "href": "traffic/traffic-report.html#traffic-over-time",
+    "title": "Who Visits This Portfolio?",
+    "section": "Traffic over time",
+    "text": "Traffic over time\nComing soon: Daily sessions and engaged sessionsA line chart of sessions per day, with application and presentation dates marked so spikes can be traced to what caused them."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#where-visitors-come-from",
+    "href": "traffic/traffic-report.html#where-visitors-come-from",
+    "title": "Who Visits This Portfolio?",
+    "section": "Where visitors come from",
+    "text": "Where visitors come from\nComing soon: Sessions and engagement by source / mediumBars for each channel (direct, LinkedIn, Google organic, GitHub, referrals) with engagement rate labels."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#most-viewed-pages",
+    "href": "traffic/traffic-report.html#most-viewed-pages",
+    "title": "Who Visits This Portfolio?",
+    "section": "Most-viewed pages",
+    "text": "Most-viewed pages\n\n\n\nTable 1\n\n\nComing soon: Top pages tableViews, users and average engagement time for each page, so I can see which projects hold attention and which get skipped."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#key-events",
+    "href": "traffic/traffic-report.html#key-events",
+    "title": "Who Visits This Portfolio?",
+    "section": "Key events",
+    "text": "Key events\n\n\n\nTable 2\n\n\nComing soon: Key-event conversionResume PDF downloads (file_download), outbound clicks to GitHub and LinkedIn (click), and deck opens, as a share of sessions."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#looker-studio-dashboard",
+    "href": "traffic/traffic-report.html#looker-studio-dashboard",
+    "title": "Who Visits This Portfolio?",
+    "section": "Looker Studio dashboard",
+    "text": "Looker Studio dashboard\n\n\nComing soon: interactive Looker Studio dashboardTraffic, channels and key events with a date filter, connected straight to the BigQuery export."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#insights-and-next-steps",
+    "href": "traffic/traffic-report.html#insights-and-next-steps",
+    "title": "Who Visits This Portfolio?",
+    "section": "Insights and next steps",
+    "text": "Insights and next steps\n\n\n\n\n\n\nWritten once enough data has built up. With a new personal site, traffic will be small, so I’ll keep this descriptive and won’t read much into day-to-day swings."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#how-the-data-is-pulled",
+    "href": "traffic/traffic-report.html#how-the-data-is-pulled",
+    "title": "Who Visits This Portfolio?",
+    "section": "How the data is pulled",
+    "text": "How the data is pulled\nThe SQL below runs on the GA4 BigQuery export for this site and writes the CSVs this page reads. Replace PROJECT.analytics_XXXXXXX with the export dataset.\n\n\n\n\n\n\ndaily.csv: users, sessions, engagement by day\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    PARSE_DATE('%Y%m%d', event_date) AS date,\n    user_pseudo_id,\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged,\n    event_name\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n)\nSELECT\n  date,\n  COUNT(DISTINCT user_pseudo_id)                        AS users,\n  COUNT(DISTINCT session_key)                           AS sessions,\n  COUNT(DISTINCT IF(engaged = '1', session_key, NULL))  AS engaged_sessions,\n  COUNTIF(event_name = 'page_view')                     AS page_views\nFROM ev\nGROUP BY date\nORDER BY date;\n\n\n\n\n\n\n\n\n\nchannels.csv: sessions by first source / medium\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    event_timestamp,\n    collected_traffic_source.manual_source AS src,\n    collected_traffic_source.manual_medium AS med,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n),\nsessions AS (\n  SELECT session_key,\n    ARRAY_AGG(STRUCT(src, med) IGNORE NULLS ORDER BY event_timestamp LIMIT 1)[SAFE_OFFSET(0)] AS t,\n    LOGICAL_OR(engaged = '1') AS is_engaged\n  FROM ev GROUP BY session_key\n)\nSELECT IFNULL(t.src, '(direct)') AS source, IFNULL(t.med, '(none)') AS medium,\n       COUNT(*) AS sessions, COUNTIF(is_engaged) AS engaged_sessions\nFROM sessions GROUP BY 1, 2 ORDER BY sessions DESC;\n\n\n\n\n\n\n\n\n\npages.csv and key_events.csv\n\n\n\n\n\n-- pages.csv\nSELECT\n  REGEXP_EXTRACT((SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location'),\n                 r'github\\.io(/[^?#]*)') AS page_path,\n  COUNTIF(event_name = 'page_view') AS views,\n  COUNT(DISTINCT user_pseudo_id) AS users,\n  SAFE_DIVIDE(SUM((SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'engagement_time_msec')) / 1000,\n              COUNT(DISTINCT user_pseudo_id)) AS avg_engagement_sec\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nGROUP BY page_path ORDER BY views DESC;\n\n-- key_events.csv\nSELECT\n  CASE\n    WHEN event_name = 'file_download' THEN 'Resume download'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%github%' THEN 'GitHub click'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%linkedin%' THEN 'LinkedIn click'\n  END AS key_event,\n  COUNT(*) AS events, COUNT(DISTINCT user_pseudo_id) AS users\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nWHERE event_name IN ('file_download', 'click')\nGROUP BY key_event HAVING key_event IS NOT NULL;"
+  },
+  {
+    "objectID": "traffic/tracking-setup.html",
+    "href": "traffic/tracking-setup.html",
+    "title": "How the Tracking Works",
+    "section": "",
+    "text": "GA4 tag Added once in _quarto.yml, so every page is tracked\n\n\nSearch Console Verify, submit sitemap, link to GA4\n\n\nBigQuery export Daily raw-event export from GA4\n\n\nSQL Sessions, channels, pages and key events\n\n\nR & Looker Charts on the report, live dashboard\n\n\nDecide Reorder projects, fix weak pages"
+  },
+  {
+    "objectID": "traffic/tracking-setup.html#the-pipeline",
+    "href": "traffic/tracking-setup.html#the-pipeline",
+    "title": "How the Tracking Works",
+    "section": "",
+    "text": "GA4 tag Added once in _quarto.yml, so every page is tracked\n\n\nSearch Console Verify, submit sitemap, link to GA4\n\n\nBigQuery export Daily raw-event export from GA4\n\n\nSQL Sessions, channels, pages and key events\n\n\nR & Looker Charts on the report, live dashboard\n\n\nDecide Reorder projects, fix weak pages"
+  },
+  {
+    "objectID": "traffic/tracking-setup.html#one-line-of-config",
+    "href": "traffic/tracking-setup.html#one-line-of-config",
+    "title": "How the Tracking Works",
+    "section": "One line of config",
+    "text": "One line of config\nQuarto adds the GA4 tag to every page from the site config:\n\n\n_quarto.yml\n\nwebsite:\n  google-analytics: \"G-XXXXXXXXXX\"   # this site's Measurement ID\n  site-url: \"https://simrank-dm.github.io/SimranK-DM-Portfolio/\""
+  },
+  {
+    "objectID": "traffic/tracking-setup.html#what-counts-as-a-key-event",
+    "href": "traffic/tracking-setup.html#what-counts-as-a-key-event",
+    "title": "How the Tracking Works",
+    "section": "What counts as a key event",
+    "text": "What counts as a key event\n\n\n\n\n\n\n\n\nKey event\nHow GA4 sees it\nWhy it matters\n\n\n\n\nResume download\nfile_download (enhanced measurement)\nStrongest signal of hiring interest\n\n\nGitHub / LinkedIn click\nclick with link_domain\nVisitor wants to see more of my work\n\n\nDeck opened full screen\npage_view on the deck URL\nEngagement with the showcase piece\n\n\nEngaged session\nsession_engaged = 1\n10+ seconds, 2+ pages, or a key event"
+  },
+  {
+    "objectID": "traffic/tracking-setup.html#privacy",
+    "href": "traffic/tracking-setup.html#privacy",
+    "title": "How the Tracking Works",
+    "section": "Privacy",
+    "text": "Privacy\nGA4 collects anonymous usage data only: no names, emails or form inputs. GA4 does not log or store IP addresses."
+  },
+  {
+    "objectID": "traffic/tracking-setup.html#rebuilding-the-report",
+    "href": "traffic/tracking-setup.html#rebuilding-the-report",
+    "title": "How the Tracking Works",
+    "section": "Rebuilding the report",
+    "text": "Rebuilding the report\n\nExport daily.csv, channels.csv, pages.csv and key_events.csv from BigQuery (queries are on the traffic report page) into data/ga4-site/.\nRun quarto render and push. The report replaces its placeholders with charts and numbers on its own."
+  }
+]

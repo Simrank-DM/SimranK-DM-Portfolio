@@ -1,0 +1,240 @@
+---
+title: "What Drives Review Volume at Sephora?"
+subtitle: "An econometric look at 8,770 beauty products, with a full codebook and reproducible R code"
+description: "Log-linear regression on public Sephora product data: how rating, price, category and launch flags relate to the number of customer reviews a product earns."
+date: 2026-12-08
+categories: [R, Econometrics, Beauty retail, Reproducible report]
+image: ../../../images/thumbs/sephora.png
+image-alt: "Coefficient chart from the Sephora review-volume model"
+toc: true
+toc-location: left
+toc-title: "On this page"
+execute:
+  echo: true
+---
+
+```{r}
+#| label: setup
+#| include: false
+here_path <- function(p) file.path(Sys.getenv("QUARTO_PROJECT_DIR", "../../.."), p)
+source(here_path("R/theme_sim.R"))
+source(here_path("R/sephora_prep.R"))
+suppressPackageStartupMessages({ library(gt); library(sandwich); library(lmtest); library(broom) })
+pct <- function(b) percent(exp(b) - 1, accuracy = 1)
+m <- lm(log_reviews ~ rating + I(rating^2) + log_price + online_only + exclusive +
+          limited_edition + mini + own_label + group, data = sephora)
+b <- coef(m)
+```
+
+::: {.facts}
+::: {.fact}
+##### Role
+Solo analyst
+:::
+::: {.fact}
+##### Tools
+R · tidyverse · lm + HC1 SEs
+:::
+::: {.fact}
+##### Data
+Sephora.com product listings (public, 2020)
+:::
+::: {.fact}
+##### Audience
+Beauty brand marketing & merch teams
+:::
+:::
+
+## Executive summary
+
+Reviews are social proof, and on a beauty site they're often the first thing a shopper checks. Using `r comma(nrow(sephora))` Sephora listings, I modeled the log of review count on rating, price, category and how the product is launched. Three things stand out.
+
+1. **Review volume peaks around a 4.0-star rating, not at 5.0.** Perfect scores mostly belong to products with only a handful of reviews.
+2. **How a product is sold matters more than what it costs.** Online-only listings have about `r percent(1 - exp(b[["online_onlyTRUE"]]), accuracy = 1)` fewer reviews than comparable in-store products, and limited editions about `r percent(1 - exp(b[["limited_editionTRUE"]]), accuracy = 1)` fewer. A 10% higher price goes with only about `r percent(abs(b[["log_price"]])*.1, accuracy = 1)` fewer reviews.
+3. **Makeup collects far more reviews than skincare** at the same rating and price, while fragrance collects far fewer.
+
+For a brand launching at Sephora, that points to review-seeding for online-only and limited launches, and to reading a star rating together with its review count.
+
+## Business problem
+
+Brands can't control their star rating directly, but they can control launch format, price point, channel and whether they invest in review programs. The question is which of those levers line up with a product building a review base, and which ones leave it with too few reviews to convince shoppers.
+
+**Research questions**
+
+- RQ1. How does a product's average rating relate to how many reviews it has?
+- RQ2. Do higher-priced products collect fewer reviews once category is held constant?
+- RQ3. How do online-only, exclusive, limited-edition and mini formats compare on review volume?
+
+## Data and codebook
+
+The data is a public scrape of every product listed on Sephora.com in 2020 (`r comma(nrow(raw))` rows, 21 columns), shared on Kaggle. I kept products with at least one review and a valid rating and price, leaving **N = `r comma(nrow(sephora))`**. All variables below are built in [`R/sephora_prep.R`](https://github.com/Simrank-DM/SimranK-DM-Portfolio/blob/main/R/sephora_prep.R).
+
+```{r}
+#| label: tbl-codebook
+#| tbl-cap: "Codebook for the analysis dataset"
+codebook <- tribble(
+  ~Variable, ~Type, ~Definition, ~Role,
+  "log_reviews", "numeric", "Natural log of number_of_reviews", "Outcome",
+  "reviews", "integer", "Count of customer reviews on the product page", "Outcome (raw)",
+  "rating", "numeric (1–5)", "Average star rating", "Predictor (with rating²)",
+  "log_price", "numeric", "Natural log of list price in USD", "Predictor",
+  "online_only", "binary", "Sold only on sephora.com", "Predictor",
+  "exclusive", "binary", "Sephora exclusive", "Predictor",
+  "limited_edition", "binary", "Flagged as limited edition", "Predictor",
+  "mini", "binary", "Mini or travel size (name/size text or travel category)", "Predictor",
+  "own_label", "binary", "Brand is SEPHORA COLLECTION", "Control",
+  "group", "factor (8)", "Broad category built from 140+ site categories; reference = Skincare", "Control",
+  "price_tier", "factor (4)", "Under $25, $25–49, $50–99, $100+", "Descriptive only",
+  "loves", "integer", "Times the product was saved to a Loves list", "Descriptive only"
+)
+gt(codebook) |>
+  tab_options(table.font.size = px(14), column_labels.background.color = "#340963",
+              table.border.top.color = "#C8B6EA") |>
+  cols_width(Definition ~ pct(48))
+```
+
+```{r}
+#| label: tbl-desc
+#| tbl-cap: "Descriptive statistics"
+sephora |>
+  summarise(across(c(reviews, rating, price, loves),
+                   list(Mean = mean, Median = median, SD = sd, Min = min, Max = max))) |>
+  pivot_longer(everything(), names_to = c("Variable", ".value"), names_sep = "_") |>
+  gt() |> fmt_number(columns = -Variable, decimals = 2, drop_trailing_zeros = TRUE) |>
+  tab_options(table.font.size = px(14), column_labels.background.color = "#340963")
+```
+
+## What the data looks like
+
+Review counts are extremely right-skewed: the median product has `r median(sephora$reviews)` reviews, while the most-reviewed has `r comma(max(sephora$reviews))`. Taking the log makes the distribution close to symmetric, so coefficients read as percentage differences.
+
+```{r}
+#| label: fig-skew
+#| fig-cap: "Raw review counts (left) versus logged (right)"
+#| fig-width: 10
+#| fig-height: 3.8
+library(patchwork)
+p1 <- ggplot(sephora, aes(reviews)) + geom_histogram(bins = 60, fill = sim_pal["lav"], colour = "white") +
+  labs(x = "Reviews", y = "Products", title = "Raw: long right tail") + theme_sim(12)
+p2 <- ggplot(sephora, aes(log_reviews)) + geom_histogram(bins = 40, fill = sim_pal["purple"], colour = "white") +
+  labs(x = "log(reviews)", y = NULL, title = "Logged: roughly symmetric") + theme_sim(12)
+p1 + p2
+```
+
+```{r}
+#| label: fig-rating
+#| fig-cap: "Median reviews by rating band. The very top band is mostly products with few reviews."
+#| fig-width: 9
+#| fig-height: 4
+sephora |>
+  mutate(band = cut(rating, c(0, 3, 3.5, 4, 4.5, 4.99, 5), include.lowest = TRUE,
+                    labels = c("≤3.0", "3.0–3.5", "3.5–4.0", "4.0–4.5", "4.5–4.99", "5.0"))) |>
+  group_by(band) |> summarise(med = median(reviews), n = n()) |>
+  ggplot(aes(band, med, fill = band == "4.0–4.5")) +
+  geom_col(width = .7) + geom_text(aes(label = paste0(med, "\n(n=", comma(n), ")")), vjust = -.2, size = 3.4, colour = sim_pal["ink"]) +
+  scale_fill_manual(values = c(`TRUE` = sim_pal[["berry"]], `FALSE` = sim_pal[["lav"]]), guide = "none") +
+  scale_y_continuous(expand = expansion(mult = c(0, .25))) +
+  labs(x = "Average rating", y = "Median reviews") + theme_sim()
+```
+
+## Model
+
+$$
+\ln(\text{reviews}_i) = \beta_0 + \beta_1 \text{rating}_i + \beta_2 \text{rating}_i^2 + \beta_3 \ln(\text{price}_i) + \boldsymbol{\gamma}'\text{Flags}_i + \boldsymbol{\delta}'\text{Group}_i + \varepsilon_i
+$$
+
+I estimate it with OLS and heteroskedasticity-robust (HC1) standard errors. Rating enters as a quadratic because the descriptive chart shows an inverted U. For the binary flags, the percentage difference is $e^{\gamma} - 1$.
+
+```{r}
+#| label: model
+#| code-fold: false
+# m was fit in the setup chunk:
+# lm(log_reviews ~ rating + I(rating^2) + log_price + online_only + exclusive +
+#      limited_edition + mini + own_label + group, data = sephora)
+rob <- coeftest(m, vcov = vcovHC(m, type = "HC1"))
+res <- tidy(rob, conf.int = TRUE) |>
+  mutate(term = recode(term, "rating" = "Rating", "I(rating^2)" = "Rating²", "log_price" = "log(price)",
+                       "online_onlyTRUE" = "Online-only", "exclusiveTRUE" = "Sephora exclusive",
+                       "limited_editionTRUE" = "Limited edition", "miniTRUE" = "Mini / travel size",
+                       "own_labelTRUE" = "Sephora Collection brand") |> str_replace("^group", "Category: "))
+peak <- -coef(m)[["rating"]] / (2 * coef(m)[["I(rating^2)"]])
+```
+
+```{r}
+#| label: tbl-model
+#| tbl-cap: "OLS estimates, HC1 robust standard errors. Outcome: log(reviews). Reference category: Skincare."
+res |>
+  mutate(`% difference` = if_else(str_detect(term, "Online|exclusive|Limited|Mini|Collection|Category"),
+                                  percent(exp(estimate) - 1, accuracy = 1), "")) |>
+  select(Term = term, Estimate = estimate, `Robust SE` = std.error, `p-value` = p.value, `% difference`) |>
+  gt() |> fmt_number(c(Estimate, `Robust SE`), decimals = 3) |>
+  fmt(`p-value`, fns = function(x) ifelse(x < .001, "< .001", sprintf("%.3f", x))) |>
+  tab_source_note(sprintf("N = %s · R² = %.3f · Adj. R² = %.3f", comma(nobs(m)),
+                          summary(m)$r.squared, summary(m)$adj.r.squared)) |>
+  tab_options(table.font.size = px(14), column_labels.background.color = "#340963")
+```
+
+## Results
+
+```{r}
+#| label: fig-coef
+#| fig-cap: "Percentage difference in review count versus the reference group, with 95% robust confidence intervals"
+#| fig-width: 9
+#| fig-height: 5
+res |> filter(!term %in% c("(Intercept)", "Rating", "Rating²", "log(price)")) |>
+  mutate(across(c(estimate, conf.low, conf.high), ~ exp(.x) - 1),
+         term = fct_reorder(term, estimate), pos = estimate > 0) |>
+  ggplot(aes(estimate, term, colour = pos)) +
+  geom_vline(xintercept = 0, colour = sim_pal["muted"], linetype = 2) +
+  geom_pointrange(aes(xmin = conf.low, xmax = conf.high), linewidth = .9, size = .5) +
+  scale_colour_manual(values = c(`TRUE` = sim_pal[["berry"]], `FALSE` = sim_pal[["purple"]]), guide = "none") +
+  scale_x_continuous(labels = percent) + labs(x = "Difference in reviews", y = NULL) + theme_sim()
+```
+
+::: {.grid-3}
+::: {.insight}
+**RQ1 · Rating**
+Predicted reviews peak at a rating of about **`r round(peak, 2)`** and fall on either side. Five-star averages usually mean very few reviews, so a perfect score is weak evidence on its own.
+:::
+::: {.insight}
+**RQ2 · Price**
+The price elasticity is **`r round(coef(m)[["log_price"]], 2)`**: 10% higher price, about `r percent(abs(coef(m)[["log_price"]])*.1, accuracy = .1)` fewer reviews. Price is a small lever next to channel and format.
+:::
+::: {.insight}
+**RQ3 · Launch format**
+Online-only (`r pct(coef(m)[["online_onlyTRUE"]])`), limited edition (`r pct(coef(m)[["limited_editionTRUE"]])`) and minis (`r pct(coef(m)[["miniTRUE"]])`) all trail. Exclusivity itself makes little difference.
+:::
+:::
+
+## Recommendations
+
+- **Seed reviews for online-only and limited launches.** These listings start with a large review gap. Sampling programs or post-purchase review requests should be planned into the launch budget, not added later.
+- **Don't chase a perfect 5.0.** Shoppers and merchandisers should read rating and review count together. A 4.2 with 900 reviews is a stronger signal than a 5.0 with 6.
+- **Benchmark within category.** A fragrance with 40 reviews is doing better relative to its category than a lipstick with 40. Review targets should be set per category.
+- **Let minis borrow reviews from the full size.** Since minis collect far fewer reviews, showing the full-size product's reviews on the mini page gives the mini more social proof.
+
+## Limitations
+
+- **Time on shelf is missing.** Reviews pile up over time, and online-only and limited items are often newer or shorter-lived. Part of their gap may be exposure, not appeal.
+- **Rating and review count affect each other.** Few reviews produce extreme averages, so the rating terms describe a pattern, not a causal effect.
+- **One snapshot from 2020.** Prices and assortment have changed since then, and the scrape has no sales data.
+- R² is `r round(summary(m)$r.squared, 2)`. Brand awareness, advertising and launch date explain much of what's left.
+
+## Reproducibility
+
+Everything on this page renders from the raw CSV with `quarto render`. The cleaning script, this report and the [slide deck](../../../presentation.qmd) share the same code, so the numbers match across all three. This analysis extends my IBM 6510 econometrics final with a broader category mapping, a quadratic rating term and robust standard errors.
+
+- Data: [`data/sephora_website_dataset.csv`](https://github.com/Simrank-DM/SimranK-DM-Portfolio/blob/main/data/sephora_website_dataset.csv) (public Kaggle dataset "All Products Available on Sephora Website", 2020)
+- Code: [report source](https://github.com/Simrank-DM/SimranK-DM-Portfolio/blob/main/projects/ma/sephora-reviews/index.qmd) · [cleaning script](https://github.com/Simrank-DM/SimranK-DM-Portfolio/blob/main/R/sephora_prep.R)
+
+```{r}
+#| label: session
+#| code-fold: true
+#| code-summary: "R session info"
+#| echo: true
+#| eval: true
+#| results: hold
+cat(R.version.string, "\n")
+cat(paste(c("tidyverse", "sandwich", "lmtest", "gt", "broom"),
+          sapply(c("tidyverse", "sandwich", "lmtest", "gt", "broom"), \(p) as.character(packageVersion(p)))), sep = "\n")
+```

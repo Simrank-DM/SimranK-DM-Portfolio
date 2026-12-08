@@ -1,0 +1,170 @@
+---
+title: "Where Should the Holiday Budget Go?"
+subtitle: "GA4 channel, device and landing-page performance for the Google Merchandise Store"
+description: "A channel strategy built from GA4 BigQuery export data: which traffic sources, devices and landing pages bring sessions that convert, and where the budget should move."
+date: 2026-11-20
+categories: [GA4, Channel strategy, BigQuery, Paid vs organic]
+image: ../../../images/thumbs/ga4-channels.png
+image-alt: "Sessions versus conversion rate by traffic source"
+toc: true
+toc-location: left
+toc-title: "On this page"
+---
+
+```{r}
+#| label: setup
+#| include: false
+here_path <- function(p) file.path(Sys.getenv("QUARTO_PROJECT_DIR", "../../.."), p)
+source(here_path("R/theme_sim.R"))
+library(ggrepel)
+sm  <- read_csv(here_path("data/ga4-demo/source_medium_dec2020.csv"), show_col_types = FALSE)
+dev <- read_csv(here_path("data/ga4-demo/device_dec2020.csv"), show_col_types = FALSE)
+lp  <- read_csv(here_path("data/ga4-demo/landing_pages_dec2020.csv"), show_col_types = FALSE)
+```
+
+::: {.facts}
+::: {.fact}
+##### Role
+Analyst & strategist
+:::
+::: {.fact}
+##### Tools
+GA4 · BigQuery SQL · R
+:::
+::: {.fact}
+##### Data
+GA4 export, Google Merchandise Store, Dec 2020
+:::
+::: {.fact}
+##### Audience
+E-commerce & digital marketing managers
+:::
+:::
+
+## The short version
+
+December is when an e-commerce team has the most money to move and the least time to decide. I pulled a month of GA4 event data for the Google Merchandise Store, rebuilt sessions in SQL, and compared every traffic source on two things at once: **how much traffic it brings and how often that traffic buys.**
+
+::: {.grid-3}
+::: {.insight}
+**Paid search underperforms**
+google / cpc converted at **0.84%**, less than half of google / organic (2.03%). Paid clicks aren't buying at the rate free search traffic does.
+:::
+::: {.insight}
+**Referrals are the hidden winner**
+Partner referrals converted at **5.27%**, the best of any real channel, on just 8,260 sessions.
+:::
+::: {.insight}
+**Tracking is leaking credit**
+The store refers traffic to itself (19,606 sessions), and 34,360 sessions have no source at all. Both blur channel reporting.
+:::
+:::
+
+## Data and approach
+
+The data is Google's public GA4 sample (`ga4_obfuscated_sample_ecommerce`), one row per event. GA4's interface only shows pre-built summaries, so I wrote the sessions myself in BigQuery: one CTE pulls `ga_session_id`, `source` and `medium` out of the nested `event_params`, a second rolls events up to one row per session and flags purchases, and the final step groups by source and medium. The full queries are in my [GA4 SQL project](../../ma/ga4-sql-funnel/index.qmd).
+
+::: {.flow}
+::: {.step}
+**Extract**
+Event params via `UNNEST`
+:::
+::: {.step}
+**Sessionize**
+User ID + session ID key
+:::
+::: {.step}
+**Attribute**
+First source/medium in session
+:::
+::: {.step}
+**Compare**
+Volume vs. conversion
+:::
+::: {.step .out}
+**Recommend**
+Budget and tracking fixes
+:::
+:::
+
+## Volume versus quality
+
+```{r}
+#| label: fig-quadrant
+#| fig-cap: "Each bubble is a source / medium. Size = converting sessions. Dashed lines = overall averages."
+#| fig-width: 10
+#| fig-height: 6
+d <- sm |>
+  filter(!source %in% c("(not set)", "(data deleted)")) |>
+  mutate(label = paste(source, "/", medium) |> str_replace("shop.googlemerchandisestore.com", "self-referral (shop.)") |>
+           str_replace("googlemerchandisestore.com / referral", "self-referral (bare)"),
+         type = case_when(str_detect(label, "self-referral|analytics") ~ "Tracking issue",
+                          medium == "cpc" ~ "Paid", TRUE ~ "Earned / owned"))
+avg_cr <- sum(d$converting_sessions) / sum(d$sessions) * 100
+ggplot(d, aes(sessions, session_conv_rate_pct)) +
+  geom_hline(yintercept = avg_cr, linetype = 2, colour = sim_pal["muted"]) +
+  geom_vline(xintercept = mean(d$sessions), linetype = 2, colour = sim_pal["muted"]) +
+  geom_point(aes(size = converting_sessions, fill = type), shape = 21, colour = "white", stroke = 1, alpha = .9) +
+  geom_text_repel(aes(label = label), size = 3.6, colour = sim_pal["ink"], min.segment.length = 0, seed = 7, box.padding = .6) +
+  annotate("text", x = 33000, y = 5.6, label = "Scale & quality", colour = sim_pal["berry"], fontface = "bold", hjust = 1) +
+  annotate("text", x = 300, y = 5.6, label = "Small but efficient", colour = sim_pal["berry"], fontface = "bold", hjust = 0) +
+  scale_fill_manual(values = c("Earned / owned" = sim_pal[["purple"]], "Paid" = sim_pal[["berry"]], "Tracking issue" = sim_pal[["lav"]])) +
+  scale_size(range = c(3, 16), guide = "none") +
+  scale_x_continuous(labels = comma) +
+  labs(x = "Sessions (December 2020)", y = "Session conversion rate (%)") + theme_sim()
+```
+
+Organic search is the store's workhorse: the most real sessions and a healthy rate. Partner referrals sit alone in the top-left corner, efficient but small, which is exactly where extra budget can do the most. Paid search sits low on both axes.
+
+## Devices: same conversion, different basket
+
+```{r}
+#| label: tbl-device
+#| tbl-cap: "December performance by device"
+dev |>
+  mutate(`Purchases per 100 users` = round(purchase_events / users * 100, 2),
+         `Avg. order value` = dollar(revenue_usd / purchase_events, accuracy = 1),
+         `Revenue share` = percent(revenue_usd / sum(revenue_usd), accuracy = 1),
+         users = comma(users), revenue_usd = dollar(revenue_usd)) |>
+  select(Device = device_category, Users = users, `Purchases per 100 users`, `Avg. order value`,
+         Revenue = revenue_usd, `Revenue share`, `Revenue / user` = revenue_per_user) |>
+  knitr::kable(align = "lrrrrrr")
+```
+
+Desktop and mobile shoppers buy at almost the same rate, about 2.3 purchases per 100 users. The gap is order size: desktop baskets average around $69 versus $62 on mobile. That points to mobile cross-sell and bundle prompts, not a mobile conversion problem.
+
+## Landing pages: traffic that doesn't buy
+
+```{r}
+#| label: fig-landing
+#| fig-cap: "Landing pages with 1,500+ sessions. Bar = sessions; label = conversion rate."
+#| fig-width: 10
+#| fig-height: 5.5
+lp |>
+  mutate(landing_page = fct_reorder(landing_page, sessions),
+         flag = case_when(conv_rate_pct >= 3 ~ "Converts well", conv_rate_pct < .1 ~ "Traffic trap", TRUE ~ "Average")) |>
+  ggplot(aes(sessions, landing_page, fill = flag)) + geom_col(width = .7) +
+  geom_text(aes(label = paste0(conv_rate_pct, "%")), hjust = -.15, size = 3.6, fontface = "bold", colour = sim_pal["ink"]) +
+  scale_fill_manual(values = c("Converts well" = sim_pal[["purple"]], "Traffic trap" = sim_pal[["berry"]], "Average" = sim_pal[["lav"]])) +
+  scale_x_continuous(labels = comma, expand = expansion(mult = c(0, .12))) +
+  labs(x = "Landing sessions", y = NULL) + theme_sim()
+```
+
+The **Google Dino Game Tee** page pulled 10,436 landing sessions and one sale. That's a viral page bringing curious visitors with no plan to buy. Meanwhile **Shop by Brand / Google** converts at 5.29% on a fraction of the traffic.
+
+## Recommendations
+
+| Priority | Action | Why | KPI to watch |
+|---|------------|-----------------|-----------|
+| 1 | Add the store's own domains to GA4's **unwanted referrals** list | Self-referrals take credit from the real first source | Share of sessions from self-referral → 0% |
+| 2 | Cap and restructure **google / cpc**: brand terms and high-intent product queries only | Paid converts at 0.84% vs 2.03% organic | Paid conversion rate, cost per purchase |
+| 3 | Grow **partner referrals** with affiliate or co-marketing placements | Best conversion of any channel at 5.27% | Referral sessions, referral revenue |
+| 4 | Turn the **Dino Tee** page into a funnel: bundles, "complete the look", email capture | 10k sessions, almost no purchases | Landing-page conversion, email sign-ups |
+| 5 | Send paid traffic to **Shop by Brand / Google** instead of the homepage | 5.29% conversion vs 3.13% | Paid-landing conversion rate |
+| 6 | Add **mobile cross-sell** prompts at cart | Same buying rate, smaller baskets | Mobile average order value |
+
+## Limitations
+
+- Revenue in the public sample is obfuscated by Google, so dollar values show direction, not real sales.
+- Source and medium come from the first event in a session that carries them. 34,360 session fragments had none, mostly sessions split across midnight or the month boundary.
+- One month, one store, last-touch-within-session logic. A real budget decision would add cost data and a multi-touch view.

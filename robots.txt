@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://simrank-dm.github.io/SimranK-DM-Portfolio/sitemap.xml

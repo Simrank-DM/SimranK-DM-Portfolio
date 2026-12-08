@@ -1,0 +1,137 @@
+---
+title: "Do Great Employees Drive Member Satisfaction?"
+subtitle: "Survey research and structural equation modeling for a credit union (Case 31)"
+description: "Two-step SEM in R/lavaan on a credit union member survey: measurement model, structural paths, indirect effects and what they mean for management."
+date: 2026-11-28
+categories: [R, SEM, lavaan, Survey research]
+image: ../../../images/thumbs/case31.png
+image-alt: "Structural model path diagram"
+toc: true
+toc-location: left
+toc-title: "On this page"
+---
+
+::: {.facts}
+::: {.fact}
+##### Role
+Analyst
+:::
+::: {.fact}
+##### Tools
+R · lavaan · psych
+:::
+::: {.fact}
+##### Data
+Member opinion survey, N = 128
+:::
+::: {.fact}
+##### Audience
+Credit union management
+:::
+:::
+
+## The question
+
+Case 31 surveys members of the Employees Federal Credit Union about its staff, services and management. Management wanted to know where to put effort: training employees, or fixing operations like loan processing. My question was whether members who rate employees highly also rate operations and management highly, and whether part of that link runs *through* how they see operations.
+
+## Two-step approach
+
+::: {.flow}
+::: {.step}
+**Prepare**
+SPSS import, labels, reverse-coding, missing values
+:::
+::: {.step}
+**Measure**
+Reliability, EFA, then CFA (Step 1)
+:::
+::: {.step}
+**Structure**
+Directional paths + controls (Step 2)
+:::
+::: {.step}
+**Test**
+Hypotheses, bootstrap indirect effect
+:::
+::: {.step .out}
+**Advise**
+What management should prioritize
+:::
+:::
+
+Following Anderson and Gerbing (1988), I validated the measurement model first: employee proficiency stayed a latent factor (four survey items), and operational effectiveness was best represented by a single item on prompt loan processing. Only then did I add the structural paths.
+
+## The model
+
+```{=html}
+<svg viewBox="0 0 900 340" role="img" aria-label="Structural model: employee proficiency to loan promptness to overall rating" style="width:100%;max-width:860px;display:block;margin:1rem auto">
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#C52B83"/></marker></defs>
+  <ellipse cx="150" cy="170" rx="128" ry="62" fill="#C8B6EA" stroke="#340963" stroke-width="2"/>
+  <text x="150" y="163" text-anchor="middle" font-family="Arial" font-weight="700" font-size="17" fill="#340963">Employee</text>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial" font-weight="700" font-size="17" fill="#340963">proficiency</text>
+  <rect x="370" y="20" width="200" height="66" rx="10" fill="#BDDDED" stroke="#340963" stroke-width="2"/>
+  <text x="470" y="48" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#340963">Prompt loan</text>
+  <text x="470" y="70" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#340963">processing (Q32)</text>
+  <rect x="650" y="137" width="220" height="66" rx="10" fill="#F6CDE5" stroke="#340963" stroke-width="2"/>
+  <text x="760" y="165" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#340963">Overall rating of</text>
+  <text x="760" y="187" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#340963">management (Q37)</text>
+  <path d="M255 128 L366 70" stroke="#C52B83" stroke-width="3" marker-end="url(#ar)" fill="none"/>
+  <text x="285" y="85" font-family="Arial" font-weight="700" font-size="17" fill="#292332">β = .43***</text>
+  <path d="M572 70 L690 133" stroke="#C52B83" stroke-width="3" marker-end="url(#ar)" fill="none"/>
+  <text x="640" y="85" font-family="Arial" font-weight="700" font-size="17" fill="#292332">β = .19*</text>
+  <path d="M280 172 L644 172" stroke="#C52B83" stroke-width="4" marker-end="url(#ar)" fill="none"/>
+  <text x="462" y="162" text-anchor="middle" font-family="Arial" font-weight="700" font-size="17" fill="#292332">β = .52*** (direct)</text>
+  <text x="450" y="268" text-anchor="middle" font-family="Arial" font-size="15" fill="#5a5068">Controls: loan status, residence near HQ · R² (overall rating) = .42 · ML with FIML</text>
+  <text x="450" y="296" text-anchor="middle" font-family="Arial" font-size="15" fill="#5a5068">* p &lt; .05   *** p &lt; .001   standardized estimates</text>
+</svg>
+```
+
+## Results
+
+| Hypothesis | Path | Std. β | 95% CI | Decision |
+|---|---|---:|---|---|
+| S1 | Employee proficiency → prompt loan processing | 0.43 | [0.27, 0.58] | Supported |
+| S2 (H5b) | Prompt loan processing → overall rating | 0.19 | [0.03, 0.34] | Supported |
+| S3 | Employee proficiency → overall rating (direct) | 0.52 | [0.37, 0.68] | Supported |
+| R4a | Lives near HQ → employee rating | 0.11 | [−0.07, 0.29] | No difference |
+| R4c | Lives near HQ → overall rating | −0.15 | [−0.29, −0.01] | Groups differ |
+| Control | Has a loan → overall rating | −0.16 | [−0.30, −0.01] | Groups differ |
+
+: Structural model estimates (standardized, delta-method CIs). {.striped}
+
+| Fit index | Value | Guideline | Verdict |
+|---|---:|---|---|
+| CFI | 0.963 | ≥ .95 | Pass |
+| TLI | 0.933 | ≥ .95 (≥ .90 marginal) | Marginal |
+| SRMR | 0.041 | < .08 | Pass |
+| RMSEA [90% CI] | 0.082 [0.030, 0.128] | ≤ .08 | Just above |
+
+: Global fit. With 15 df and N = 128, RMSEA is unstable; most remaining misfit sits among the employee items, not the structural paths.
+
+::: {.grid-3}
+::: {.insight}
+**Employees come first**
+Employee proficiency is the strongest correlate of how members rate management overall, even after loan processing is accounted for.
+:::
+::: {.insight}
+**Operations matter, but less**
+Prompt loan processing adds to the overall rating, and part of the employee effect runs through it. The indirect share is small.
+:::
+::: {.insight}
+**Two groups to watch**
+Members near headquarters and members with a current loan rate the CU somewhat lower overall, even with the same view of staff.
+:::
+:::
+
+## What I'd tell management
+
+- **Invest in staff proficiency first.** It lines up with better perceptions of operations *and* of management overall.
+- **Treat loan turnaround as a service promise.** It's the one operational measure with a clear link to satisfaction.
+- **Follow up with HQ-area members and current borrowers.** Short pulse surveys or interviews can explain why they're less satisfied.
+- **Measure operations better.** Only one operations item worked well, so the next survey should add a validated multi-item scale.
+
+## Limitations
+
+These are cross-sectional survey associations consistent with the model, not causal effects. The sample is small (N = 128), and operational effectiveness rests on a single item.
+
+[Full SEM report with R code](https://simrank-dm.github.io/IBM6500-F26/M15/M15-SEM-Hypothesis-Testing-Case31-Simran-Kaur.html) · [Measurement model (Step 1)](https://simrank-dm.github.io/IBM6500-F26/M13/M13-Measurement-Model-Case31-Simran-Kaur.html) · [Source on GitHub](https://github.com/Simrank-DM/IBM6500-F26/tree/main/M15)

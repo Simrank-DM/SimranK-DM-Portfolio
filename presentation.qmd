@@ -1,0 +1,51 @@
+---
+title: "Why Do Some Beauty Products Get All the Reviews?"
+subtitle: "A 12-slide Reveal.js deck for beauty brand marketing and merchandising managers"
+description: "Interactive Reveal.js presentation by Simran Kaur on what drives review volume across 8,770 Sephora products, built in Quarto with live R charts and a custom SCSS theme."
+image: images/thumbs/sephora.png
+---
+
+```{=html}
+<p><a class="btn-berry" href="presentation/sephora-deck.html" target="_blank" rel="noopener">Open full screen ↗</a> <a class="btn-ghost" href="projects/ma/sephora-reviews/index.html">Read the full report</a></p>
+<div class="deck-frame"><iframe src="presentation/sephora-deck.html" title="Sephora review drivers slide deck" loading="lazy" allowfullscreen></iframe></div>
+<p class="figure-caption" style="margin-top:.6rem">Click into the deck and use the arrow keys. Press <b>F</b> for full screen, <b>S</b> for speaker notes, <b>M</b> for the slide menu.</p>
+```
+
+## The story in one line
+
+Beauty shoppers lean on reviews, but review volume isn't spread evenly. It peaks near a 4-star rating, and online-only and limited-edition launches start far behind, which tells brands where review-seeding money should go.
+
+## Who it's for
+
+Brand marketing and merchandising managers selling through Sephora or a similar beauty retailer. Every slide carries one idea and ends on something they can act on.
+
+## How the deck is built
+
+::: {.grid-2}
+::: {.card-soft}
+#### Live, reproducible charts
+Every chart is R code that reads the raw CSV when the deck renders. The deck, the [full report](projects/ma/sephora-reviews/index.qmd) and its codebook share one cleaning script, so the numbers always match.
+:::
+::: {.card-soft}
+#### Custom SCSS theme
+`deck-theme.scss` brings the portfolio palette into Reveal.js: the ✦ heading mark, an ombré title slide via `data-background-gradient`, big-number tiles and berry callouts.
+:::
+::: {.card-soft}
+#### Reveal.js features
+Fragments that build each argument step by step, a tabset that switches between chart, price view and model table, two-column layouts, speaker notes and line-by-line code highlighting.
+:::
+::: {.card-soft}
+#### One chart style everywhere
+A shared `theme_sim()` ggplot theme styles every chart on this site and in the deck, so the analysis looks like one body of work.
+:::
+:::
+
+```{.scss filename="presentation/deck-theme.scss (excerpt)"}
+$purple: #340963; $berry: #C52B83; $lav: #C8B6EA;
+
+.reveal h2::before { content: '✦ '; color: $berry; }
+.tile { background: #fff; border: 2px solid $lav; border-radius: 22px; }
+.callout-berry { border-left: 8px solid $berry; background: #F6CDE560; }
+```
+
+[Deck source on GitHub](https://github.com/Simrank-DM/SimranK-DM-Portfolio/blob/main/presentation/sephora-deck.qmd) · [Theme file](https://github.com/Simrank-DM/SimranK-DM-Portfolio/blob/main/presentation/deck-theme.scss)

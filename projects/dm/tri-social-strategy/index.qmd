@@ -1,0 +1,90 @@
+---
+title: "Social Media Strategy for a Nonprofit"
+subtitle: "Client project for the Trauma Resource Institute: channel audit, SWOT and a Giving Tuesday campaign"
+description: "A client social media strategy for the Trauma Resource Institute: performance audit across Instagram, Facebook and LinkedIn, SWOT, content calendar and a Giving Tuesday campaign dashboard."
+date: 2025-12-15
+categories: [Social media, Nonprofit, Campaign planning, Dashboards]
+image: ../../../images/thumbs/tri.png
+image-alt: "Social media strategy framework graphic"
+toc: true
+toc-location: left
+toc-title: "On this page"
+---
+
+::: {.facts}
+::: {.fact}
+##### Role
+Marketing analyst on client team
+:::
+::: {.fact}
+##### Timeline
+Aug – Dec 2025
+:::
+::: {.fact}
+##### Channels
+Instagram · Facebook · LinkedIn
+:::
+::: {.fact}
+##### Deliverables
+Dashboards · SWOT · campaign plan
+:::
+:::
+
+## The challenge
+
+The Trauma Resource Institute (TRI) teaches trauma-informed resiliency skills. Like many nonprofits, it posts across several platforms with a small team, and it needed to know which content actually builds engagement and how to turn that into support during Giving Tuesday, the biggest giving day of the year.
+
+## What I did
+
+::: {.flow}
+::: {.step}
+**Audit**
+Pulled post-level data from Instagram, Facebook and LinkedIn
+:::
+::: {.step}
+**Analyze**
+Engagement by format, topic, timing and platform
+:::
+::: {.step}
+**SWOT**
+Strengths, gaps and opportunities in the current strategy
+:::
+::: {.step}
+**Plan**
+Content calendar and Giving Tuesday campaign
+:::
+::: {.step .out}
+**Track**
+Campaign performance dashboard
+:::
+:::
+
+::: {.grid-2}
+::: {.card-soft}
+#### Performance dashboards
+Social performance dashboards that compare platforms side by side, so the team can see which formats and topics earn engagement on each one instead of posting the same thing everywhere.
+:::
+::: {.card-soft}
+#### SWOT of the digital strategy
+A SWOT that tied the numbers back to strategy: what TRI already does well, where content and cadence fall short, and where audience interest is going unused.
+:::
+::: {.card-soft}
+#### Content calendar
+A data-informed calendar that sets a consistent posting cadence per channel and matches each content type to the platform where it performs best.
+:::
+::: {.card-soft}
+#### Giving Tuesday campaign
+A campaign plan with a countdown content sequence, platform-specific creative and a dashboard to track engagement and donations through the day.
+:::
+:::
+
+## How I approached the analysis
+
+- **Compare like with like.** Engagement rate per post, not raw likes, so a small LinkedIn audience and a larger Instagram audience can be compared fairly.
+- **Tag every post** by format (carousel, reel, static, link), topic and timing, so patterns show up by type rather than by individual post.
+- **Platform roles, not platform copies.** Each channel gets a job: LinkedIn for professional training audiences, Instagram for community and awareness, Facebook for supporters and event reach.
+- **Design for a small team.** Every recommendation had to be something two or three people could keep up week after week.
+
+## What I took away
+
+Nonprofit marketing has the same analytics questions as e-commerce, with tighter resources and a mission that has to come through in every post. The most useful output wasn't a chart. It was a calendar and a dashboard the team could keep using after the project ended.

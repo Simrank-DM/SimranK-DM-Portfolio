@@ -1,0 +1,118 @@
+---
+title: "AI & CGI Creative for a D2C Beauty Brand"
+subtitle: "Directing launch films and performance ad creative for Just Herbs, an Ayurvedic beauty brand"
+description: "How I direct AI-generated CGI launch films and performance ad creative for a D2C beauty brand, from storyboard and prompt design to hook testing."
+date: 2026-08-20
+categories: [Creative strategy, AI video, Performance creative, Beauty]
+image: ../../../images/thumbs/ai-cgi.png
+image-alt: "Storyboard frames for a fragrance launch film"
+toc: true
+toc-location: left
+toc-title: "On this page"
+---
+
+::: {.facts}
+::: {.fact}
+##### Role
+Creative director & producer (freelance)
+:::
+::: {.fact}
+##### Tools
+ChatGPT · Claude · Higgsfield · Adobe CC
+:::
+::: {.fact}
+##### Client
+Just Herbs, via GetSeamless.ai
+:::
+::: {.fact}
+##### Output
+Launch films, storyboards, ad scripts
+:::
+:::
+
+## The brief
+
+D2C beauty brands launch often and need a lot of creative for every launch: a hero film, cut-downs for social, and a steady stream of ad variations to test. Traditional CGI is slow and expensive at that pace. My job was to direct AI-generated video that still looks premium and on-brand, and to write performance creative the media team can actually test.
+
+## Launch film: the "Diva" fragrance line
+
+The Diva line has three scents, each with its own personality: **Boss Babe, Desi Girl and Drama Queen**. I built the film with no human talent at all. The bottle is the only protagonist, and each scent gets its own world, lighting and camera language, so the three feel like one family with three moods.
+
+::: {.grid-3}
+::: {.card-soft}
+#### Boss Babe
+Sharp angles, cool light, slow push-ins. The bottle moves like it owns the room.
+:::
+::: {.card-soft}
+#### Desi Girl
+Warm tones, textile and floral textures, festive movement. Rooted and celebratory.
+:::
+::: {.card-soft}
+#### Drama Queen
+High contrast, reveals and theatrical lighting. Every shot is an entrance.
+:::
+:::
+
+I also produced the storyboard and creative direction for a lipstick collection launch using the same approach.
+
+## My production workflow
+
+::: {.flow}
+::: {.step}
+**Concept**
+Story, mood and shot list for each scent
+:::
+::: {.step}
+**Storyboard**
+Scene composition, framing, camera moves
+:::
+::: {.step}
+**Prompt design**
+ChatGPT for structured shot prompts
+:::
+::: {.step}
+**Refine**
+Claude to tighten story and visual consistency
+:::
+::: {.step}
+**Generate**
+Higgsfield image-to-video per shot
+:::
+::: {.step .out}
+**Edit & deliver**
+Hero film plus social cut-downs
+:::
+:::
+
+**What made it work:** locking the visual rules before generating anything. Each shot prompt carried the same bottle description, lens, light direction and color palette, so generated clips cut together instead of looking like eight different films.
+
+## Performance creative
+
+Alongside the films, I write ad scripts, hooks and video concept decks for the brand's skincare products, including Hinglish copy for the Indian market. The structure I use keeps every ad testable.
+
+::: {.grid-2}
+::: {.card-soft}
+#### How I build a hook set
+For each product I write hooks across four angles, so a test tells the team *which kind of message* works, not just which ad won:
+
+- **Problem:** the skin concern, said the way customers say it
+- **Ingredient:** the Ayurvedic hero ingredient and what it does
+- **Proof:** results, reviews or before/after framing
+- **Identity:** who the product is for and how it feels
+:::
+::: {.card-soft}
+#### How I'd read the results
+Hooks are judged on the first seconds, the body on what happens after:
+
+- **Thumb-stop rate:** 3-second views ÷ impressions
+- **Hold rate:** 15-second (or ThruPlay) views ÷ 3-second views
+- **CTR** and **cost per purchase** for the full ad
+- Winning angle → new variations in that angle next round
+:::
+:::
+
+## What I took away
+
+- AI video is a direction problem more than a tool problem. The film is only as consistent as the rules you set before generating.
+- Writing hooks by angle turns creative testing into learning: after two or three rounds you know what the audience responds to, not just which ad got lucky.
+- Working from campaign data and audience insight first keeps creative tied to the business goal instead of to trends.

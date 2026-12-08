@@ -1,0 +1,48 @@
+/*-- scss:defaults --*/
+$purple: #340963; $berry: #C52B83; $blush: #F6CDE5; $lav: #C8B6EA; $powder: #BDDDED; $cream: #FCF9FD; $ink: #292332;
+
+$body-bg: $cream;
+$body-color: $ink;
+$link-color: $berry;
+$presentation-heading-color: $purple;
+$presentation-heading-font: Arial, "Helvetica Neue", Helvetica, sans-serif;
+$font-family-sans-serif: Arial, "Helvetica Neue", Helvetica, sans-serif;
+$presentation-heading-font-weight: 700;
+$presentation-font-size-root: 34px;
+$presentation-h2-font-size: 1.45em;
+$code-block-bg: #ffffff;
+$code-block-border-color: $lav;
+$selection-bg: $blush;
+
+/*-- scss:rules --*/
+.reveal .slides section { text-align: left; }
+.reveal h2 { letter-spacing: -.5px; }
+.reveal h2::before { content: '✦ '; color: $berry; font-size: .7em; vertical-align: .12em; }
+.reveal .title-slide h1, .reveal .no-star h2::before { content: none; }
+.reveal strong { color: $purple; }
+.reveal ul li::marker { color: $berry; }
+.reveal .slide-number { background: transparent; color: $purple; font-weight: 700; font-size: 15px; }
+.reveal .footer { color: #5a5068; font-size: 15px; font-weight: 700; }
+.reveal .progress span { background: $berry; }
+
+/* title + section slides sit on the ombré */
+#title-slide { text-align: left; }
+#title-slide .title { color: $purple; font-size: 2.1em; line-height: 1.1; max-width: 80%; }
+#title-slide .subtitle { color: $ink; font-weight: 700; }
+#title-slide .quarto-title-author-name { color: $berry; font-weight: 700; }
+.reveal .kicker { text-transform: uppercase; letter-spacing: 2px; font-size: .5em; color: $berry; font-weight: 700; }
+
+/* big-number tiles */
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 30px; }
+.tile { background: #fff; border: 2px solid $lav; border-radius: 22px; padding: 22px 26px; }
+.tile:nth-child(1) { background: #F6CDE555; } .tile:nth-child(2) { background: #C8B6EA45; } .tile:nth-child(3) { background: #BDDDED60; }
+.tile .n { display: block; font-size: 1.9em; font-weight: 700; color: $purple; line-height: 1.05; }
+.tile .l { font-size: .55em; font-weight: 700; color: #5a5068; text-transform: uppercase; letter-spacing: 1px; }
+
+.callout-berry { border-left: 8px solid $berry; background: #F6CDE560; padding: 14px 22px; border-radius: 0 16px 16px 0; font-size: .72em; margin-top: 18px; }
+.small { font-size: .62em; color: #5a5068; }
+.reveal .panel-tabset .nav-tabs .nav-link.active { color: $purple; font-weight: 700; }
+.reveal table { font-size: .55em; }
+.reveal table th { background: $purple; color: $cream; }
+.reveal pre code { font-size: .78em; line-height: 1.45; max-height: 520px; }
+.reveal .code-annotation-gutter-bg, .reveal .code-annotation-gutter { background: $cream; }
