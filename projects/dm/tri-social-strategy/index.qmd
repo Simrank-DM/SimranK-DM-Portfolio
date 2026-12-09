@@ -1,6 +1,6 @@
 ---
 title: "Social Media Strategy for a Nonprofit"
-subtitle: "Client project for the Trauma Resource Institute: channel audit, SWOT and a Giving Tuesday campaign"
+subtitle: "Marketing internship at the Trauma Resource Institute: channel audit, SWOT and a Giving Tuesday campaign"
 description: "A client social media strategy for the Trauma Resource Institute: performance audit across Instagram, Facebook and LinkedIn, SWOT, content calendar and a Giving Tuesday campaign dashboard."
 date: 2025-12-15
 categories: [Social media, Nonprofit, Campaign planning, Dashboards]
@@ -14,7 +14,7 @@ toc-title: "On this page"
 ::: {.facts}
 ::: {.fact}
 ##### Role
-Marketing analyst on client team
+Marketing intern
 :::
 ::: {.fact}
 ##### Timeline
@@ -77,6 +77,12 @@ A data-informed calendar that sets a consistent posting cadence per channel and 
 A campaign plan with a countdown content sequence, platform-specific creative and a dashboard to track engagement and donations through the day.
 :::
 :::
+
+## The full scope
+
+Beyond the audit, the team built customer personas and journey maps, ran competitor, channel and campaign analyses, and set content pillars: educational, community-focused, promotional, testimonial and fundraising. We produced campaign content for a **Scholarship Fund**, **Giving Tuesday** and a **stress-management** series, with recommendations on branding, storytelling, platform strategy, scheduling, approvals and analytics.
+
+[Project presentation (Canva)](https://canva.link/3u2arx3yh99ifwk)
 
 ## How I approached the analysis
 

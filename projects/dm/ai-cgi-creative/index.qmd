@@ -111,6 +111,10 @@ Hooks are judged on the first seconds, the body on what happens after:
 :::
 :::
 
+## Same workflow, second client: The Curature
+
+I applied the same AI-assisted workflow to freelance work for **The Curature**, an AI-powered creative studio: I developed its logo identity and produced an animated brand video, and I'm now designing the studio's website in Figma with Claude and Fable 5.
+
 ## What I took away
 
 - AI video is a direction problem more than a tool problem. The film is only as consistent as the rules you set before generating.

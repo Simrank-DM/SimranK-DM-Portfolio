@@ -1,0 +1,18 @@
+---
+title: "Writing"
+subtitle: "Research papers, reports and a blog post on fashion, consumers and data"
+description: "Writing samples by Simran Kaur: research on avatar fashion and the social metaverse, willingness to pay for customized apparel, product innovation, Disney Princess merchandise analytics, and a blog post."
+---
+
+A lot of my analysis starts in writing: a research question, a literature review, a clear argument. These pieces come from my apparel management and marketing coursework and from my own blog.
+
+```{=html}
+<div class="grid-2">
+  <a class="card-soft card-link" href="https://scholarworks.calstate.edu/concern/theses/ms35tj69k"><span class="kicker">Research · CSU ScholarWorks</span><h4>Avatar Fashion Play as a Leisure Activity in Digital Environments: Benefits to Real Self</h4><p>How dressing an avatar works as leisure, and what it gives back to the person behind it.</p><span class="more">Read →</span></a>
+  <a class="card-soft card-link" href="https://docs.google.com/document/d/1u_GEp2xJe_wU2EIonNU9P131wg4r-xs7kZP32sfsYI0/edit?usp=sharing"><span class="kicker">Research paper</span><h4>Therapeutic Use of Avatar Virtual Fashion</h4><p>Factors influencing the therapeutic value of avatar creation and customization in the social metaverse.</p><span class="more">Read →</span></a>
+  <a class="card-soft card-link" href="https://docs.google.com/document/d/1mNDjcEXJhSMcvQfiyP8Uimnt5u10p1_Fh0X5P_PO6bI/edit?usp=sharing"><span class="kicker">Consumer research</span><h4>Motivations Behind Consumers' Willingness to Pay for Customized Apparel Products</h4><p>Why shoppers pay more for personalized apparel, a question I also see as a co-owner of custom-product stores.</p><span class="more">Read →</span></a>
+  <a class="card-soft card-link" href="https://docs.google.com/document/d/17ZR4uZXqlrzNXfmWjHbUzbdZpd0c5zH1/edit?usp=sharing&amp;ouid=118313542413755349337&amp;rtpof=true&amp;sd=true"><span class="kicker">Product innovation</span><h4>Product Innovation Research and Analysis</h4><p>A design solution to develop a bra for women with large breasts, from research to concept.</p><span class="more">Read →</span></a>
+  <a class="card-soft card-link" href="https://livecsupomona-my.sharepoint.com/:w:/g/personal/simrankaur_cpp_edu/IQB30DPtJw8WTpgsASde8S1RAY3N5PNBnaT-BugOwsXZ-RE"><span class="kicker">Analytics report</span><h4>A Data-Driven Look at Disney Box Office, Merchandise, and Social Standing</h4><p>How Disney Princess popularity drives merchandise sales and modern fan engagement. See the <span style="text-decoration:underline">project page</span> too.</p><span class="more">Read →</span></a>
+  <a class="card-soft card-link" href="https://www.simrankcreative.com/blog"><span class="kicker">Blog</span><h4>Did Women Ruin the Workplace? My Take on the NYTimes Article</h4><p>An opinion piece responding to a New York Times article on women in the workplace.</p><span class="more">Read →</span></a>
+</div>
+```

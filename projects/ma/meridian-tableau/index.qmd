@@ -1,0 +1,59 @@
+---
+title: "Meridian CloudOps: Where the Pipeline Leaks"
+subtitle: "Tableau dashboard on acquisition channels, CAC-to-ARR efficiency and churn risk"
+description: "A B2B pipeline dashboard in Tableau: Paid Digital got the most budget but the lowest win rate (11.6%), Partner Referral the highest (38.7%), with $3.9M of pipeline at risk."
+date: 2026-05-10
+categories: [Tableau, B2B, Budget allocation, Churn]
+image: ../../../images/thumbs/meridian.png
+image-alt: "Win rate by acquisition channel"
+---
+
+::: {.facts}
+::: {.fact}
+##### Course
+IBM 6150 Database Marketing
+:::
+::: {.fact}
+##### Tool
+Tableau (6+ worksheets, Story)
+:::
+::: {.fact}
+##### Data
+Simulated SaaS pipeline (Meridian CloudOps)
+:::
+::: {.fact}
+##### Audience
+Revenue and marketing leaders
+:::
+:::
+
+## The finding
+
+The dashboard compares acquisition-channel performance, marketing efficiency, deal value, sales-cycle length, customer health and churn risk. The budget and the results point in opposite directions.
+
+::: {.grid-4}
+::: {.card-soft .stat}
+[11.6%]{.num}
+[Paid Digital win rate, despite the most funding]{.lbl}
+:::
+::: {.card-soft .stat}
+[38.7%]{.num}
+[Partner Referral win rate, the best of any channel]{.lbl}
+:::
+::: {.card-soft .stat}
+[Best]{.num}
+[CAC-to-ARR ratio: Partner Referral]{.lbl}
+:::
+::: {.card-soft .stat}
+[$3.9M]{.num}
+[pipeline revenue at risk]{.lbl}
+:::
+:::
+
+## Recommendations
+
+- **Reallocate spend** from Paid Digital toward Partner Referral and the other channels with stronger win rates and CAC-to-ARR efficiency.
+- **Add early-warning alerts** on customer-health and churn-risk signals to protect the $3.9M at-risk pipeline.
+- **Report win rate next to spend** every quarter so budget follows results, not habit.
+
+This is the same pattern I later found in GA4 data for the [Google Merchandise Store](../../dm/ga4-channel-strategy/index.qmd): the most-funded paid channel underperforms, and referrals quietly convert best.

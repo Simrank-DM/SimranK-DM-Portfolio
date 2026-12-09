@@ -5,12 +5,12 @@ description: "Resume of Simran Kaur: MS Digital Marketing & Analytics (Cal Poly 
 ---
 
 ```{=html}
-<p><a class="btn-berry" href="resume/Simran-Kaur-Resume.pdf" download>Download PDF</a> <a class="btn-ghost" href="https://github.com/Simrank-DM">GitHub</a> <a class="btn-ghost" href="https://simrankcreative.com">simrankcreative.com</a></p>
+<p><a class="btn-berry" href="resume/Simran-Kaur-Resume.pdf" download>Download PDF</a> <a class="btn-ghost" href="mailto:Simrankdesigns@gmail.com">Simrankdesigns@gmail.com</a> <a class="btn-ghost" href="https://github.com/Simrank-DM">GitHub</a> <a class="btn-ghost" href="https://simrankcreative.com">simrankcreative.com</a></p>
 ```
 
 ## Summary
 
-Marketing analyst with a design background. I use GA4, BigQuery SQL and R to answer channel, product and customer questions, and I direct the creative that acts on the answers. Nine years of freelance design, five years co-running e-commerce stores across nine platforms, and graduate training in econometrics, forecasting and survey research.
+Marketing analytics professional pursuing an M.S. in Digital Marketing & Analytics at Cal Poly Pomona. I combine data-driven thinking with a strong background in graphic design, branding and digital content, so I understand both campaign performance and the creative strategy behind it. Hands-on with GA4, Google Search Console, BigQuery, Looker Studio, Tableau and R: analyzing website behavior, building marketing dashboards, forecasting sales, evaluating KPIs such as conversion rate, CAC and ROI, and turning the results into recommendations.
 
 ## Experience
 
@@ -26,10 +26,11 @@ Marketing analyst with a design background. I use GA4, BigQuery SQL and R to ans
 ::: {.item}
 [Aug 2025 – Dec 2025]{.when}
 
-#### Social Media Marketing Strategy · Trauma Resource Institute (client project)
-- Audited Instagram, Facebook and LinkedIn performance to find which formats and topics drive engagement
-- Built social performance and Giving Tuesday campaign dashboards; delivered SWOT reports on the digital strategy
-- Designed a data-informed content calendar to improve posting cadence and channel consistency
+#### Marketing Intern · Trauma Resource Institute
+- Built a social media marketing strategy from customer, competitor, channel, campaign and SWOT analyses
+- Audited Instagram, Facebook and LinkedIn content and engagement, and built a performance dashboard
+- Set content pillars: educational, community, promotional, testimonial and fundraising
+- Planned the Giving Tuesday campaign: objectives, content calendar, audience targeting, platform strategy, creative direction and calls to action
 :::
 ::: {.item}
 [Mar 2021 – present]{.when}
@@ -41,14 +42,28 @@ Marketing analyst with a design background. I use GA4, BigQuery SQL and R to ans
 ::: {.item}
 [2017 – present]{.when}
 
-#### Freelance Graphic Designer, Illustrator & AI Creative Producer · Fiverr, Upwork
+#### Freelance Graphic Designer, Illustrator & Product Photographer · Fiverr, Upwork
 - Brand identities, packaging, social and ad creative, product photography and illustration; Upwork "Upcoming Talent" badge
-- Selected clients: Dulce Bestia, The Curature, Amber Living, Slimzz BBQ, The Charcuterri Fella
+- Selected clients: Dulce Bestia (textile design), The Curature (brand identity), Amber Living (branding), Slimzz BBQ (logo), The Charcuterri Fella (brand identity), Silverstone (jewelry photo retouching)
 :::
 ::: {.item}
-[Mar 2019 – Jul 2019]{.when}
+[Sept 2020 – Dec 2020]{.when}
 
-#### Graphic Designer · Iowa State University, Division of Student Affairs
+#### Graphic Design Intern · FORMOSI Business Growth Agency (Los Angeles)
+- Built a brand identity, logo, motion intro and brand guidelines; designed a Figma website mockup and social content for a new sub-brand
+- Illustrated branded merchandise: apparel, totes, pins, stickers and promo products
+:::
+::: {.item}
+[July 2020 – Dec 2020]{.when}
+
+#### Graphic Design Intern · Roxie + Harper (remote)
+- Developed trend-informed artwork and textile graphics from concept to production-ready files (Pantone, separations, repeats)
+- Created technical flats, garment mockups and full tech packs
+:::
+::: {.item}
+[Feb 2019 – Dec 2019]{.when}
+
+#### Graphic Designer · Iowa State University, Division of Student Affairs (Ames, IA)
 - Designed editorial layouts, infographics, presentations and brochures for print and web
 - Managed the division's Instagram presence
 :::
@@ -62,6 +77,12 @@ Marketing analyst with a design background. I use GA4, BigQuery SQL and R to ans
 
 #### M.S. Digital Marketing & Analytics · California State Polytechnic University, Pomona
 Customer analytics, market forecasting (ARIMA/SARIMA, fpp3), database marketing, online consumer psychology, SQL and BigQuery, survey research and SEM. Capstone: AI-assisted meta-analysis of personalization for the Tarkington Business Futures Institute.
+:::
+::: {.item}
+[Before MSDM]{.when}
+
+#### M.S. International Apparel Management (switched to MSDM) · Cal Poly Pomona
+Apparel consumer behavior, market research, fashion brand development, omnichannel communications, global industry dynamics, supply-chain management.
 :::
 ::: {.item}
 [2016 – 2020]{.when}
@@ -80,6 +101,8 @@ Customer analytics, market forecasting (ARIMA/SARIMA, fpp3), database marketing,
 - **Sephora review drivers:** log-linear regression on 8,770 products in R with robust SEs; review volume peaks near 4 stars, online-only launches trail by about 70%. [Report](projects/ma/sephora-reviews/index.qmd) · [Deck](presentation.qmd)
 - **GA4 channel strategy:** sessionized GA4 export data in BigQuery; paid search converted at 0.84% vs 2.03% organic. [Project](projects/dm/ga4-channel-strategy/index.qmd)
 - **Meta-analysis reproduction:** reproduced Eisend et al. (2026, *Journal of Marketing*) from the authors' Dataverse packet, including all 120 moderator coefficients. [Project](projects/ma/cep-personalization/index.qmd)
+- **Meridian CloudOps (Tableau):** Paid Digital got the most budget but the lowest win rate (11.6%); Partner Referral led at 38.7%, with $3.9M of pipeline at risk. [Project](projects/ma/meridian-tableau/index.qmd)
+- **Nike campaign dashboard (Tableau):** ROI, CAC and conversions across $27.5M in spend and $50.5M in revenue. [Project](projects/ma/nike-tableau/index.qmd)
 - **Credit union SEM:** two-step SEM in lavaan; employee proficiency was the strongest correlate of member satisfaction (β = .52). [Project](projects/ma/case31-sem/index.qmd)
 
 ## Skills
@@ -93,4 +116,4 @@ Customer analytics, market forecasting (ARIMA/SARIMA, fpp3), database marketing,
 
 ## Certifications
 
-Google Analytics and GA4 courses (Google Digital Academy) · Google Ads AI-Powered Performance Ads · HubSpot Inbound Marketing, Digital Advertising and Email Marketing · DataCamp Introduction to SQL, Intermediate SQL and Introduction to BigQuery · LinkedIn Learning: R, Excel PivotTables
+Google Analytics Certification, plus Dive Deeper Into GA4 Data and Reports, Use GA4 with Other Tools and Data Sources, and Manage GA4 Data and Learn to Read Reports (Google Digital Academy) · Google Ads AI-Powered Performance Ads · HubSpot Inbound Marketing, Digital Advertising and Email Marketing · DataCamp Introduction to SQL, Intermediate SQL and Introduction to BigQuery · LinkedIn Learning: Complete Guide to R (Wrangling, Visualizing, and Modeling Data), Excel PivotTables and PivotCharts

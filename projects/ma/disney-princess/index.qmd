@@ -1,0 +1,45 @@
+---
+title: "What Makes a Disney Princess Popular?"
+subtitle: "R analysis of 300 entries and 36 features, 1937–2021"
+description: "An R project linking box office, merchandise sales, critics and digital engagement (TikTok, Instagram, Google Trends) to Disney Princess popularity, using regression, random forest and clustering."
+date: 2025-12-10
+categories: [R, Regression, Random forest, Entertainment & merchandise]
+image: ../../../images/thumbs/disney.png
+image-alt: "Disney Princess analysis summary"
+---
+
+::: {.facts}
+::: {.fact}
+##### Course
+IBM 5910 Statistics & Data Analysis
+:::
+::: {.fact}
+##### Tools
+R · tidyverse
+:::
+::: {.fact}
+##### Data
+300 entries × 36 features
+:::
+::: {.fact}
+##### Methods
+Regression · random forest · clustering
+:::
+:::
+
+## The question
+
+What drives a princess's popularity and commercial success: the film, the merchandise, the critics or the internet? The dataset covers 300 Disney Princess entries across 36 features from 1937 to 2021, combining box-office performance, merchandise sales, critical ratings and digital engagement from TikTok, Instagram and Google search trends.
+
+## What it shows
+
+The analysis traces how cultural change, technology and global expansion shaped the franchise over eight decades, and how popularity today shows up as social engagement and merchandise rather than box office alone. That link between screen, social and shelf is the same one fashion and beauty brands manage when a product goes viral.
+
+## Methods
+
+- Data cleaning and feature engineering across the film, commercial and social variables
+- Regression to estimate which factors move popularity and merchandise sales
+- Random forest to rank variable importance without assuming linear effects
+- Clustering to group princesses into commercial profiles
+
+[Project presentation (Canva)](https://canva.link/1wp8emujwnlgxsj) · [Written report](https://livecsupomona-my.sharepoint.com/:w:/g/personal/simrankaur_cpp_edu/IQB30DPtJw8WTpgsASde8S1RAY3N5PNBnaT-BugOwsXZ-RE)

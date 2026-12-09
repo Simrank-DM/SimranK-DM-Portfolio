@@ -47,6 +47,8 @@ website:
         text: Resume
       - href: presentation.qmd
         text: "Beauty Reviews Deck"
+      - href: writing.qmd
+        text: Writing
       - text: "Site Analytics"
         menu:
           - href: traffic/traffic-report.qmd

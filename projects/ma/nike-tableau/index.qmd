@@ -1,0 +1,54 @@
+---
+title: "Nike Digital Campaign Performance Dashboard"
+subtitle: "Tableau dashboard comparing ROI, CAC and conversions across five campaigns"
+description: "A Tableau dashboard of Nike digital marketing performance on a simulated dataset: $27.5M ad spend, $50.5M revenue, ROI and CAC by campaign, platform, region, device and season."
+date: 2026-04-15
+categories: [Tableau, Dashboards, Campaign analytics]
+image: ../../../images/thumbs/nike.png
+image-alt: "Nike campaign dashboard summary"
+---
+
+::: {.facts}
+::: {.fact}
+##### Course
+IBM 6150 Database Marketing
+:::
+::: {.fact}
+##### Tool
+Tableau
+:::
+::: {.fact}
+##### Data
+Simulated Nike campaign data
+:::
+::: {.fact}
+##### Audience
+Marketing leadership (board view)
+:::
+:::
+
+## What the dashboard covers
+
+The dashboard tracks Nike's digital marketing across five campaigns, covering **$27.5M in ad spend** and **$50.5M in generated revenue**. It compares ROI, customer acquisition cost and conversions, and breaks performance down by platform, region, device and season, so a leader can see where the money worked in one view.
+
+::: {.grid-3}
+::: {.insight}
+**Highest ROI**
+Sneakerhead Exclusives returned the most per dollar of any campaign.
+:::
+::: {.insight}
+**Most cost-efficient**
+Run With Us acquired customers at the lowest cost.
+:::
+::: {.insight}
+**Strongest platforms**
+Facebook-based channels led on performance across campaigns.
+:::
+:::
+
+## How I built it
+
+- Designed for a board audience: headline KPIs first, then drill-downs by campaign, platform, region and device
+- Paired efficiency metrics (ROI, CAC) with volume (conversions, revenue) so a cheap channel with no scale doesn't look like a winner
+- Added seasonal views so timing effects aren't mistaken for campaign quality
+

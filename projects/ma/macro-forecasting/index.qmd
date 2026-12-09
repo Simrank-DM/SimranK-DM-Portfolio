@@ -1,0 +1,63 @@
+---
+title: "Do Macroeconomic Variables Improve Forecast Accuracy?"
+subtitle: "Time-series forecasting in R with the fpp3 ecosystem"
+description: "A market forecasting project testing whether adding macroeconomic predictors improves sales forecasts over univariate ARIMA and benchmark models."
+date: 2026-05-20
+categories: [R, Forecasting, ARIMA, fpp3]
+image: ../../../images/thumbs/macro.png
+image-alt: "Forecast comparison graphic"
+---
+
+::: {.facts}
+::: {.fact}
+##### Course
+IBM 6520 Market Forecasting
+:::
+::: {.fact}
+##### Tools
+R · fpp3 · fable
+:::
+::: {.fact}
+##### Methods
+ARIMA/SARIMA · regression with ARIMA errors · benchmarks
+:::
+::: {.fact}
+##### Audience
+Planning and marketing managers
+:::
+:::
+
+## The question
+
+Forecasters often add macroeconomic indicators to a model on the assumption that more information means better forecasts. This project tests that assumption: do macro variables actually lower forecast error out of sample, or do they add noise?
+
+## Approach
+
+::: {.flow}
+::: {.step}
+**Explore**
+Plots, STL decomposition, ACF
+:::
+::: {.step}
+**Benchmark**
+Naïve, seasonal naïve, drift
+:::
+::: {.step}
+**Univariate**
+ARIMA / SARIMA
+:::
+::: {.step}
+**Add macro**
+Regression with ARIMA errors
+:::
+::: {.step .out}
+**Compare**
+Out-of-sample accuracy
+:::
+:::
+
+## Why it matters
+
+A forecast is only as useful as its accuracy on data it hasn't seen. Comparing every model against simple benchmarks on a held-out test set keeps the team from paying for complexity that doesn't improve the plan.
+
+[Project presentation (Canva)](https://www.canva.com/design/DAHJOfEldVg/3sLCCOhdr1fLUXM3SU_NEw/view)

@@ -1,7 +1,7 @@
 ---
 title: "Marketing Analytics"
-subtitle: "Econometrics, SQL, survey research and evidence synthesis"
-description: "Marketing analytics projects by Simran Kaur: Sephora review econometrics in R, GA4 funnel analysis in BigQuery SQL, credit union SEM, and a reproduced Journal of Marketing meta-analysis."
+subtitle: "Econometrics, SQL, Tableau dashboards, forecasting, survey research and evidence synthesis"
+description: "Marketing analytics projects by Simran Kaur: Sephora econometrics in R, GA4 funnel SQL, Nike and Meridian Tableau dashboards, forecasting, Disney Princess analysis, credit union SEM and a reproduced meta-analysis."
 listing:
   contents: projects/ma
   type: grid
@@ -19,8 +19,8 @@ Every project here starts with a business question and ends with a recommendatio
 
 ::: {.grid-4}
 ::: {.card-soft .stat}
-[R]{.num}
-[regression · SEM · meta-analysis]{.lbl}
+[8]{.num}
+[projects: R, SQL, Tableau]{.lbl}
 :::
 ::: {.card-soft .stat}
 [SQL]{.num}
