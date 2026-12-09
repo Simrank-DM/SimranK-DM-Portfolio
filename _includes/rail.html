@@ -1,5 +1,5 @@
 <nav class="rail" aria-label="Site">
-  <a class="rail-logo" data-href="index.html" aria-label="Home">✦</a>
+  <a class="rail-logo" data-href="index.html" aria-label="Home"><img src="data:," data-src="images/logo-blush.svg" alt="Simran Kaur logo"></a>
   <div class="rail-group">
     <a data-href="index.html" data-tip="Home" aria-label="Home"><i class="bi bi-house"></i></a>
   </div>
@@ -34,6 +34,7 @@
 {
   const off = (document.querySelector('meta[name="quarto:offset"]') || {}).content || './';
   const here = location.pathname.replace(/\/$/, '/index.html');
+  for (const i of document.querySelectorAll('.rail img[data-src]')) i.src = off + i.dataset.src;
   for (const a of document.querySelectorAll('.rail a[data-href]')) {
     const h = a.dataset.href; a.href = off + h;
     const keys = (a.dataset.match || h.replace('.html', '')).split(',');

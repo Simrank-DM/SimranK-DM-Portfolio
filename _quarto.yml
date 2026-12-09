@@ -32,7 +32,9 @@ website:
     location: navbar
     type: overlay
   navbar:
-    title: "✦ Simran Kaur"
+    title: "Simran Kaur"
+    logo: images/logo-blush.svg
+    logo-alt: "Simran Kaur logo"
     background: "#340963"
     foreground: "#FCF9FD"
     collapse-below: lg
