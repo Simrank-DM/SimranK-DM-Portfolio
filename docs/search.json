@@ -28,44 +28,156 @@
     "text": "How the deck is built\n\n\nLive, reproducible charts\nEvery chart is R code that reads the raw CSV when the deck renders. The deck, the full report and its codebook share one cleaning script, so the numbers always match.\n\n\nCustom SCSS theme\ndeck-theme.scss brings the portfolio palette into Reveal.js: the ✦ heading mark, an ombré title slide via data-background-gradient, big-number tiles and berry callouts.\n\n\nReveal.js features\nFragments that build each argument step by step, a tabset that switches between chart, price view and model table, two-column layouts, speaker notes and line-by-line code highlighting.\n\n\nOne chart style everywhere\nA shared theme_sim() ggplot theme styles every chart on this site and in the deck, so the analysis looks like one body of work.\n\n\n\n\npresentation/deck-theme.scss (excerpt)\n\n$purple: #340963; $berry: #C52B83; $lav: #C8B6EA;\n\n.reveal h2::before { content: '✦ '; color: $berry; }\n.tile { background: #fff; border: 2px solid $lav; border-radius: 22px; }\n.callout-berry { border-left: 8px solid $berry; background: #F6CDE560; }\n\nDeck source on GitHub · Theme file"
   },
   {
-    "objectID": "traffic/search-seo.html",
-    "href": "traffic/search-seo.html",
-    "title": "Search & SEO",
+    "objectID": "traffic/tracking-setup.html",
+    "href": "traffic/tracking-setup.html",
+    "title": "How the Tracking Works",
     "section": "",
-    "text": "A sitemap.xml is generated on every render from site-url, and robots.txt points crawlers to it. Every page has a clean, descriptive URL.\n\n\n\nEach page has its own &lt;title&gt; and meta description written for the search result, not just the page heading.\n\n\n\nOpen Graph and Twitter card tags, with a branded preview image, so links shared on LinkedIn or in an application show a proper card.\n\n\n\nEvery chart and photo has alt text, which helps screen readers and image search.\n\n\n\nQuarto builds plain HTML hosted on GitHub Pages: no database, quick loads, mobile-friendly layouts.\n\n\n\nProjects link to related projects, the report links to the deck, and the deck links back, so crawlers and readers find more of the site."
+    "text": "GA4 tag Added once in _quarto.yml, so every page is tracked\n\n\nSearch Console Verify, submit sitemap, link to GA4\n\n\nBigQuery export Daily raw-event export from GA4\n\n\nSQL Sessions, channels, pages and key events\n\n\nR & Looker Charts on the report, live dashboard\n\n\nDecide Reorder projects, fix weak pages"
   },
   {
-    "objectID": "traffic/search-seo.html#whats-already-in-place",
-    "href": "traffic/search-seo.html#whats-already-in-place",
-    "title": "Search & SEO",
+    "objectID": "traffic/tracking-setup.html#the-pipeline",
+    "href": "traffic/tracking-setup.html#the-pipeline",
+    "title": "How the Tracking Works",
     "section": "",
-    "text": "A sitemap.xml is generated on every render from site-url, and robots.txt points crawlers to it. Every page has a clean, descriptive URL.\n\n\n\nEach page has its own &lt;title&gt; and meta description written for the search result, not just the page heading.\n\n\n\nOpen Graph and Twitter card tags, with a branded preview image, so links shared on LinkedIn or in an application show a proper card.\n\n\n\nEvery chart and photo has alt text, which helps screen readers and image search.\n\n\n\nQuarto builds plain HTML hosted on GitHub Pages: no database, quick loads, mobile-friendly layouts.\n\n\n\nProjects link to related projects, the report links to the deck, and the deck links back, so crawlers and readers find more of the site."
+    "text": "GA4 tag Added once in _quarto.yml, so every page is tracked\n\n\nSearch Console Verify, submit sitemap, link to GA4\n\n\nBigQuery export Daily raw-event export from GA4\n\n\nSQL Sessions, channels, pages and key events\n\n\nR & Looker Charts on the report, live dashboard\n\n\nDecide Reorder projects, fix weak pages"
   },
   {
-    "objectID": "traffic/search-seo.html#target-searches",
-    "href": "traffic/search-seo.html#target-searches",
-    "title": "Search & SEO",
-    "section": "Target searches",
-    "text": "Target searches\nThe site is written for people searching my name plus the role I want, so the copy repeats those terms naturally on the pages that matter.\n\n\n\n\n\n\n\nSearch intent\nPage it should land on\n\n\n\n\n“Simran Kaur marketing analyst”\nHome\n\n\n“Simran Kaur resume”\nResume\n\n\n“Sephora reviews regression” / “beauty product reviews analysis”\nSephora report and deck\n\n\n“GA4 BigQuery funnel SQL”\nGA4 funnel project\n\n\n“personalization meta-analysis reproduction”\nCapstone project"
+    "objectID": "traffic/tracking-setup.html#one-line-of-config",
+    "href": "traffic/tracking-setup.html#one-line-of-config",
+    "title": "How the Tracking Works",
+    "section": "One line of config",
+    "text": "One line of config\nQuarto adds the GA4 tag to every page from the site config:\n\n\n_quarto.yml\n\nwebsite:\n  google-analytics: \"G-XXXXXXXXXX\"   # this site's Measurement ID\n  site-url: \"https://simrank-dm.github.io/SimranK-DM-Portfolio/\""
   },
   {
-    "objectID": "traffic/search-seo.html#search-console",
-    "href": "traffic/search-seo.html#search-console",
-    "title": "Search & SEO",
-    "section": "Search Console",
-    "text": "Search Console\nComing soon: Search Console resultsImpressions, clicks, CTR and average position by query and by page, once Google has indexed the site and collected a few weeks of data.\nSetup checklist\n\nVerify the site in Google Search Console (HTML tag or file method on GitHub Pages)\nSubmit sitemap.xml\nLink Search Console to the GA4 property so search queries show next to traffic\nRequest indexing for the Home, Resume and Sephora pages\nAfter 2–4 weeks: compare CTR by position and rewrite descriptions for pages with impressions but few clicks"
+    "objectID": "traffic/tracking-setup.html#what-counts-as-a-key-event",
+    "href": "traffic/tracking-setup.html#what-counts-as-a-key-event",
+    "title": "How the Tracking Works",
+    "section": "What counts as a key event",
+    "text": "What counts as a key event\n\n\n\n\n\n\n\n\nKey event\nHow GA4 sees it\nWhy it matters\n\n\n\n\nResume download\nfile_download (enhanced measurement)\nStrongest signal of hiring interest\n\n\nGitHub / LinkedIn click\nclick with link_domain\nVisitor wants to see more of my work\n\n\nDeck opened full screen\npage_view on the deck URL\nEngagement with the showcase piece\n\n\nEngaged session\nsession_engaged = 1\n10+ seconds, 2+ pages, or a key event"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Simran Kaur",
+    "objectID": "traffic/tracking-setup.html#privacy",
+    "href": "traffic/tracking-setup.html#privacy",
+    "title": "How the Tracking Works",
+    "section": "Privacy",
+    "text": "Privacy\nGA4 collects anonymous usage data only: no names, emails or form inputs. GA4 does not log or store IP addresses."
+  },
+  {
+    "objectID": "traffic/tracking-setup.html#rebuilding-the-report",
+    "href": "traffic/tracking-setup.html#rebuilding-the-report",
+    "title": "How the Tracking Works",
+    "section": "Rebuilding the report",
+    "text": "Rebuilding the report\n\nExport daily.csv, channels.csv, pages.csv and key_events.csv from BigQuery (queries are on the traffic report page) into data/ga4-site/.\nRun quarto render and push. The report replaces its placeholders with charts and numbers on its own."
+  },
+  {
+    "objectID": "traffic/traffic-report.html",
+    "href": "traffic/traffic-report.html",
+    "title": "Who Visits This Portfolio?",
     "section": "",
-    "text": "Open to Marketing Analyst roles · Fashion & beauty\n    Creative thinking. Analytical curiosity.\n    I'm Simran, a marketer who started as a designer and now works in data. I help fashion and beauty brands decide where to spend, what to launch and what to say, using GA4, SQL and R, and I still direct the creative that comes out the other side.\n    \n      See my analytics work\n      Resume\n      Watch the deck\n    \n  \n\n  \n    \n    \n      Simran Kaur\n      MS Digital Marketing & Analytics · Cal Poly Pomona\n       Digital marketing · Apparel · Design\n    \n  \n\n  Freelance design since2017\n  Sales channels I co-run9\n  Certifications10+\n  Beauty products modeled in R8,770\n\n  \n    What I'm looking for\n    A Marketing Analyst role in fashion or beauty, on a team that wants someone who can query the data, build the model and explain it to the creative side in their language.\n    Digital Marketing 3 projects →\n    Marketing Analytics 8 projects →\n    Design Gallery →\n  \n\n  \n    Featured work All projects →\n    \n      What drives review volume at Sephora?R · Econometrics\n      Where should the holiday budget go?GA4 · BigQuery\n      Does personalization actually work?Meta-analysis · Capstone\n    \n  \n\n  \n    Reviews peak near 4★ Report →\n    \n      9≤3.0\n      343–3.5\n      753.5–4\n      974–4.5\n      55.0\n    \n    Median reviews per product by star rating, 8,770 Sephora products.\n  \n\n  \n    Education\n    \n      M.S. Digital Marketing & AnalyticsCal Poly Pomona · capstone with TBFI2024 –\n      M.S. International Apparel ManagementCal Poly Pomona · switched to MSDMFashion\n      B.F.A. Graphic DesignIowa State University2016–20\n      Art & Design Training CertificateArt Forte2014–16\n    \n  \n\n  \n    Certifications See all →\n    \n      Google Analytics & GA4Google Digital AcademyGA4\n      SQL, Intermediate SQL, BigQueryDataCampSQL\n      Inbound, Digital Ads, EmailHubSpot AcademyHubSpot\n      AI-Powered Performance AdsGoogle AdsAds\n    \n  \n\n  \n    Skills\n    \n      AnalyticsRBigQuery SQLGA4Looker StudioTableauExcel\n      MethodsEconometricsSEM / CFAForecastingFunnelsMeta-analysis\n      MarketingPerformance creativeSocial strategySEOEmailE-commerce\n      CreativeAdobe CCFigmaCanvaAI videoQuarto\n    \n  \n\n  \n    Let's talk\n    Open to marketing analyst roles and projects in fashion and beauty.\n      Simrankdesigns@gmail.com↗\n      GitHub↗\n      simrankcreative.com↗\n  \n\n\n\n\n\n Back to top"
+    "text": "This site (GA4)\n\n\n\nGA4 → BigQuery → R / Looker Studio\n\n\n\nCollection starting\n\n\n\nMe, and anyone reviewing my work"
+  },
+  {
+    "objectID": "traffic/traffic-report.html#why-track-a-portfolio",
+    "href": "traffic/traffic-report.html#why-track-a-portfolio",
+    "title": "Who Visits This Portfolio?",
+    "section": "Why track a portfolio?",
+    "text": "Why track a portfolio?\nA portfolio only helps if the right people find it and reach the resume or the projects. This page treats the site like a small product: where do visitors come from, which projects do they open, and how many reach a key action like downloading my resume or clicking through to GitHub.\nQuestions this report answers\n\nQ1. How much traffic does the site get, and how engaged is it?\nQ2. Which channels bring visitors: direct links from applications, search, LinkedIn or referrals?\nQ3. Which pages and projects get the most attention?\nQ4. What share of sessions reaches a key event (resume download, outbound click to GitHub or LinkedIn)?"
+  },
+  {
+    "objectID": "traffic/traffic-report.html#headline-numbers",
+    "href": "traffic/traffic-report.html#headline-numbers",
+    "title": "Who Visits This Portfolio?",
+    "section": "Headline numbers",
+    "text": "Headline numbers\nComing soon: KPI tiles (users, sessions, engagement rate, key-event rate)These fill in automatically once data/ga4-site/daily.csv is exported from BigQuery and the page is re-rendered."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#traffic-over-time",
+    "href": "traffic/traffic-report.html#traffic-over-time",
+    "title": "Who Visits This Portfolio?",
+    "section": "Traffic over time",
+    "text": "Traffic over time\nComing soon: Daily sessions and engaged sessionsA line chart of sessions per day, with application and presentation dates marked so spikes can be traced to what caused them."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#where-visitors-come-from",
+    "href": "traffic/traffic-report.html#where-visitors-come-from",
+    "title": "Who Visits This Portfolio?",
+    "section": "Where visitors come from",
+    "text": "Where visitors come from\nComing soon: Sessions and engagement by source / mediumBars for each channel (direct, LinkedIn, Google organic, GitHub, referrals) with engagement rate labels."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#most-viewed-pages",
+    "href": "traffic/traffic-report.html#most-viewed-pages",
+    "title": "Who Visits This Portfolio?",
+    "section": "Most-viewed pages",
+    "text": "Most-viewed pages\n\n\n\nTable 1\n\n\nComing soon: Top pages tableViews, users and average engagement time for each page, so I can see which projects hold attention and which get skipped."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#key-events",
+    "href": "traffic/traffic-report.html#key-events",
+    "title": "Who Visits This Portfolio?",
+    "section": "Key events",
+    "text": "Key events\n\n\n\nTable 2\n\n\nComing soon: Key-event conversionResume PDF downloads (file_download), outbound clicks to GitHub and LinkedIn (click), and deck opens, as a share of sessions."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#looker-studio-dashboard",
+    "href": "traffic/traffic-report.html#looker-studio-dashboard",
+    "title": "Who Visits This Portfolio?",
+    "section": "Looker Studio dashboard",
+    "text": "Looker Studio dashboard\n\n\nComing soon: interactive Looker Studio dashboardTraffic, channels and key events with a date filter, connected straight to the BigQuery export."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#insights-and-next-steps",
+    "href": "traffic/traffic-report.html#insights-and-next-steps",
+    "title": "Who Visits This Portfolio?",
+    "section": "Insights and next steps",
+    "text": "Insights and next steps\n\n\n\n\n\n\nWritten once enough data has built up. With a new personal site, traffic will be small, so I’ll keep this descriptive and won’t read much into day-to-day swings."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#how-the-data-is-pulled",
+    "href": "traffic/traffic-report.html#how-the-data-is-pulled",
+    "title": "Who Visits This Portfolio?",
+    "section": "How the data is pulled",
+    "text": "How the data is pulled\nThe SQL below runs on the GA4 BigQuery export for this site and writes the CSVs this page reads. Replace PROJECT.analytics_XXXXXXX with the export dataset.\n\n\n\n\n\n\ndaily.csv: users, sessions, engagement by day\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    PARSE_DATE('%Y%m%d', event_date) AS date,\n    user_pseudo_id,\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged,\n    event_name\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n)\nSELECT\n  date,\n  COUNT(DISTINCT user_pseudo_id)                        AS users,\n  COUNT(DISTINCT session_key)                           AS sessions,\n  COUNT(DISTINCT IF(engaged = '1', session_key, NULL))  AS engaged_sessions,\n  COUNTIF(event_name = 'page_view')                     AS page_views\nFROM ev\nGROUP BY date\nORDER BY date;\n\n\n\n\n\n\n\n\n\nchannels.csv: sessions by first source / medium\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    event_timestamp,\n    collected_traffic_source.manual_source AS src,\n    collected_traffic_source.manual_medium AS med,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n),\nsessions AS (\n  SELECT session_key,\n    ARRAY_AGG(STRUCT(src, med) IGNORE NULLS ORDER BY event_timestamp LIMIT 1)[SAFE_OFFSET(0)] AS t,\n    LOGICAL_OR(engaged = '1') AS is_engaged\n  FROM ev GROUP BY session_key\n)\nSELECT IFNULL(t.src, '(direct)') AS source, IFNULL(t.med, '(none)') AS medium,\n       COUNT(*) AS sessions, COUNTIF(is_engaged) AS engaged_sessions\nFROM sessions GROUP BY 1, 2 ORDER BY sessions DESC;\n\n\n\n\n\n\n\n\n\npages.csv and key_events.csv\n\n\n\n\n\n-- pages.csv\nSELECT\n  REGEXP_EXTRACT((SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location'),\n                 r'github\\.io(/[^?#]*)') AS page_path,\n  COUNTIF(event_name = 'page_view') AS views,\n  COUNT(DISTINCT user_pseudo_id) AS users,\n  SAFE_DIVIDE(SUM((SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'engagement_time_msec')) / 1000,\n              COUNT(DISTINCT user_pseudo_id)) AS avg_engagement_sec\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nGROUP BY page_path ORDER BY views DESC;\n\n-- key_events.csv\nSELECT\n  CASE\n    WHEN event_name = 'file_download' THEN 'Resume download'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%github%' THEN 'GitHub click'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%linkedin%' THEN 'LinkedIn click'\n  END AS key_event,\n  COUNT(*) AS events, COUNT(DISTINCT user_pseudo_id) AS users\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nWHERE event_name IN ('file_download', 'click')\nGROUP BY key_event HAVING key_event IS NOT NULL;"
+  },
+  {
+    "objectID": "apparel.html",
+    "href": "apparel.html",
+    "title": "Apparel",
+    "section": "",
+    "text": "Fashion is where my design and analytics paths meet. I studied International Apparel Management before moving into the Digital Marketing & Analytics program, I’ve produced textile graphics and tech packs for brands, and I co-run stores that sell customized apparel and shoes."
+  },
+  {
+    "objectID": "apparel.html#product-development-textile-design",
+    "href": "apparel.html#product-development-textile-design",
+    "title": "Apparel",
+    "section": "Product development & textile design",
+    "text": "Product development & textile design\n\n\nRoxie + Harper · Graphic Design Intern\nJuly – Dec 2020, remote. Developed trend-informed artwork and textile graphics from concept to production: production-ready files with size specs, Pantone colors, separations, placement and seamless repeats. Built technical flats, garment mockups and full tech packs with measurements, construction, trim and fabric details, plus mood boards and presentation decks.\n\n\nDulce Bestia · Textile design\nFreelance textile design for an independent label, from pattern concept to final artwork."
+  },
+  {
+    "objectID": "apparel.html#custom-apparel-run-as-a-business",
+    "href": "apparel.html#custom-apparel-run-as-a-business",
+    "title": "Apparel",
+    "section": "Custom apparel, run as a business",
+    "text": "Custom apparel, run as a business\n\nCo-owner · customized apparel, shoes and handmade products (March 2021 – present)\nCo-manage storefronts across Etsy, Shopify, TikTok Shop, Amazon, eBay, Poshmark, OfferUp, Facebook Marketplace and pop-up shops. I handle product development and creative direction for customized apparel and shoes, product photography and SEO-focused listings, pricing, inventory, sourcing and fulfillment, and run paid ads, social promotions and live-selling sessions while tracking traffic, conversion and sales.\n\n\n\nDesign Custom artwork per order\n\n\nProduce Sourcing, printing, painting\n\n\nList Photography + SEO copy\n\n\nPromote Ads, social, live selling\n\n\nMeasure Traffic, conversion, sales"
+  },
+  {
+    "objectID": "apparel.html#international-apparel-management",
+    "href": "apparel.html#international-apparel-management",
+    "title": "Apparel",
+    "section": "International Apparel Management",
+    "text": "International Apparel Management\nGraduate coursework at Cal Poly Pomona in apparel consumer behavior, market research, fashion brand development, omnichannel communications, global industry dynamics and supply-chain management, before I switched to the M.S. in Digital Marketing & Analytics."
+  },
+  {
+    "objectID": "apparel.html#fashion-consumer-research",
+    "href": "apparel.html#fashion-consumer-research",
+    "title": "Apparel",
+    "section": "Fashion consumer research",
+    "text": "Fashion consumer research\n\n\nWillingness to pay for customized apparel\nWhat motivates shoppers to pay more for personalized products. Read\n\n\nAvatar fashion play\nDressing an avatar as leisure, and what it gives back to the real self. Read\n\n\nProduct innovation\nA design solution for a bra for women with large breasts, from research to concept. Read\n\n\nThe same questions drive my analytics work: the Sephora review study and the Nike campaign dashboard both look at how fashion and beauty shoppers respond to products."
   },
   {
     "objectID": "writing.html",
     "href": "writing.html",
-    "title": "Writing",
+    "title": "Writing & Blog",
     "section": "",
     "text": "A lot of my analysis starts in writing: a research question, a literature review, a clear argument. These pieces come from my apparel management and marketing coursework and from my own blog.\n\n  Research · CSU ScholarWorksAvatar Fashion Play as a Leisure Activity in Digital Environments: Benefits to Real SelfHow dressing an avatar works as leisure, and what it gives back to the person behind it.Read →\n  Research paperTherapeutic Use of Avatar Virtual FashionFactors influencing the therapeutic value of avatar creation and customization in the social metaverse.Read →\n  Consumer researchMotivations Behind Consumers' Willingness to Pay for Customized Apparel ProductsWhy shoppers pay more for personalized apparel, a question I also see as a co-owner of custom-product stores.Read →\n  Product innovationProduct Innovation Research and AnalysisA design solution to develop a bra for women with large breasts, from research to concept.Read →\n  Analytics reportA Data-Driven Look at Disney Box Office, Merchandise, and Social StandingHow Disney Princess popularity drives merchandise sales and modern fan engagement. See the project page too.Read →\n  BlogDid Women Ruin the Workplace? My Take on the NYTimes ArticleAn opinion piece responding to a New York Times article on women in the workplace.Read →\n\n\n\n\n Back to top"
   },
@@ -616,115 +728,66 @@
     "text": "I work where creative meets performance. These projects show how I pick channels with data, direct creative that can be tested, and plan campaigns a small team can actually run.\n\n\nChannel strategy\nWhich traffic deserves budget, read from raw GA4 events.\n\n\nCreative direction\nAI and CGI launch films, ad scripts and hook testing.\n\n\nSocial & campaigns\nPlatform audits, content calendars and campaign dashboards.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhere Should the Holiday Budget Go?\n\n\n\nGA4\n\n\nChannel strategy\n\n\nBigQuery\n\n\nPaid vs organic\n\n\n\nA channel strategy built from GA4 BigQuery export data: which traffic sources, devices and landing pages bring sessions that convert, and where the budget should move.\n\n\n\n\n\n\n\n\n\n\n\n\n\nAI & CGI Creative for a D2C Beauty Brand\n\n\n\nCreative strategy\n\n\nAI video\n\n\nPerformance creative\n\n\nBeauty\n\n\n\nHow I direct AI-generated CGI launch films and performance ad creative for a D2C beauty brand, from storyboard and prompt design to hook testing.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSocial Media Strategy for a Nonprofit\n\n\n\nSocial media\n\n\nNonprofit\n\n\nCampaign planning\n\n\nDashboards\n\n\n\nA client social media strategy for the Trauma Resource Institute: performance audit across Instagram, Facebook and LinkedIn, SWOT, content calendar and a Giving Tuesday…\n\n\n\n\n\n\n\nNo matching items\n\n Back to top"
   },
   {
-    "objectID": "traffic/traffic-report.html",
-    "href": "traffic/traffic-report.html",
-    "title": "Who Visits This Portfolio?",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Simran Kaur",
     "section": "",
-    "text": "This site (GA4)\n\n\n\nGA4 → BigQuery → R / Looker Studio\n\n\n\nCollection starting\n\n\n\nMe, and anyone reviewing my work"
+    "text": "Open to Marketing Analyst roles · Fashion & beauty\n    Creative thinking. Analytical curiosity.\n    I'm Simran, a marketer who started as a designer and now works in data. I help fashion and beauty brands decide where to spend, what to launch and what to say, using GA4, SQL and R, and I still direct the creative that comes out the other side.\n    \n      See my analytics work\n      Resume\n      Watch the deck\n    \n  \n\n  \n    \n    \n      Simran Kaur\n      MS Digital Marketing & Analytics · Cal Poly Pomona\n       Digital marketing · Apparel · Design\n    \n  \n\n  Freelance design since2017\n  Sales channels I co-run9\n  Certifications10+\n  Beauty products modeled in R8,770\n\n  \n    What I'm looking for\n    A Marketing Analyst role in fashion or beauty, on a team that wants someone who can query the data, build the model and explain it to the creative side in their language.\n    Digital Marketing 3 projects →\n    Marketing Analytics 8 projects →\n    Design · Apparel · Illustration →\n  \n\n  \n    Featured work All projects →\n    \n      What drives review volume at Sephora?R · Econometrics\n      Where should the holiday budget go?GA4 · BigQuery\n      Does personalization actually work?Meta-analysis · Capstone\n    \n  \n\n  \n    Reviews peak near 4★ Report →\n    \n      9≤3.0\n      343–3.5\n      753.5–4\n      974–4.5\n      55.0\n    \n    Median reviews per product by star rating, 8,770 Sephora products.\n  \n\n  \n    Education\n    \n      M.S. Digital Marketing & AnalyticsCal Poly Pomona · capstone with TBFI2024 –\n      M.S. International Apparel ManagementCal Poly Pomona · switched to MSDMFashion\n      B.F.A. Graphic DesignIowa State University2016–20\n      Art & Design Training CertificateArt Forte2014–16\n    \n  \n\n  \n    Certifications See all →\n    \n      Google Analytics & GA4Google Digital AcademyGA4\n      SQL, Intermediate SQL, BigQueryDataCampSQL\n      Inbound, Digital Ads, EmailHubSpot AcademyHubSpot\n      AI-Powered Performance AdsGoogle AdsAds\n    \n  \n\n  \n    Skills\n    \n      AnalyticsRBigQuery SQLGA4Looker StudioTableauExcel\n      MethodsEconometricsSEM / CFAForecastingFunnelsMeta-analysis\n      MarketingPerformance creativeSocial strategySEOEmailE-commerce\n      CreativeAdobe CCFigmaCanvaAI videoQuarto\n    \n  \n\n  \n    Let's talk\n    Open to marketing analyst roles and projects in fashion and beauty.\n      Simrankdesigns@gmail.com↗\n      GitHub↗\n      simrankcreative.com↗\n  \n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "traffic/traffic-report.html#why-track-a-portfolio",
-    "href": "traffic/traffic-report.html#why-track-a-portfolio",
-    "title": "Who Visits This Portfolio?",
-    "section": "Why track a portfolio?",
-    "text": "Why track a portfolio?\nA portfolio only helps if the right people find it and reach the resume or the projects. This page treats the site like a small product: where do visitors come from, which projects do they open, and how many reach a key action like downloading my resume or clicking through to GitHub.\nQuestions this report answers\n\nQ1. How much traffic does the site get, and how engaged is it?\nQ2. Which channels bring visitors: direct links from applications, search, LinkedIn or referrals?\nQ3. Which pages and projects get the most attention?\nQ4. What share of sessions reaches a key event (resume download, outbound click to GitHub or LinkedIn)?"
-  },
-  {
-    "objectID": "traffic/traffic-report.html#headline-numbers",
-    "href": "traffic/traffic-report.html#headline-numbers",
-    "title": "Who Visits This Portfolio?",
-    "section": "Headline numbers",
-    "text": "Headline numbers\nComing soon: KPI tiles (users, sessions, engagement rate, key-event rate)These fill in automatically once data/ga4-site/daily.csv is exported from BigQuery and the page is re-rendered."
-  },
-  {
-    "objectID": "traffic/traffic-report.html#traffic-over-time",
-    "href": "traffic/traffic-report.html#traffic-over-time",
-    "title": "Who Visits This Portfolio?",
-    "section": "Traffic over time",
-    "text": "Traffic over time\nComing soon: Daily sessions and engaged sessionsA line chart of sessions per day, with application and presentation dates marked so spikes can be traced to what caused them."
-  },
-  {
-    "objectID": "traffic/traffic-report.html#where-visitors-come-from",
-    "href": "traffic/traffic-report.html#where-visitors-come-from",
-    "title": "Who Visits This Portfolio?",
-    "section": "Where visitors come from",
-    "text": "Where visitors come from\nComing soon: Sessions and engagement by source / mediumBars for each channel (direct, LinkedIn, Google organic, GitHub, referrals) with engagement rate labels."
-  },
-  {
-    "objectID": "traffic/traffic-report.html#most-viewed-pages",
-    "href": "traffic/traffic-report.html#most-viewed-pages",
-    "title": "Who Visits This Portfolio?",
-    "section": "Most-viewed pages",
-    "text": "Most-viewed pages\n\n\n\nTable 1\n\n\nComing soon: Top pages tableViews, users and average engagement time for each page, so I can see which projects hold attention and which get skipped."
-  },
-  {
-    "objectID": "traffic/traffic-report.html#key-events",
-    "href": "traffic/traffic-report.html#key-events",
-    "title": "Who Visits This Portfolio?",
-    "section": "Key events",
-    "text": "Key events\n\n\n\nTable 2\n\n\nComing soon: Key-event conversionResume PDF downloads (file_download), outbound clicks to GitHub and LinkedIn (click), and deck opens, as a share of sessions."
-  },
-  {
-    "objectID": "traffic/traffic-report.html#looker-studio-dashboard",
-    "href": "traffic/traffic-report.html#looker-studio-dashboard",
-    "title": "Who Visits This Portfolio?",
-    "section": "Looker Studio dashboard",
-    "text": "Looker Studio dashboard\n\n\nComing soon: interactive Looker Studio dashboardTraffic, channels and key events with a date filter, connected straight to the BigQuery export."
-  },
-  {
-    "objectID": "traffic/traffic-report.html#insights-and-next-steps",
-    "href": "traffic/traffic-report.html#insights-and-next-steps",
-    "title": "Who Visits This Portfolio?",
-    "section": "Insights and next steps",
-    "text": "Insights and next steps\n\n\n\n\n\n\nWritten once enough data has built up. With a new personal site, traffic will be small, so I’ll keep this descriptive and won’t read much into day-to-day swings."
-  },
-  {
-    "objectID": "traffic/traffic-report.html#how-the-data-is-pulled",
-    "href": "traffic/traffic-report.html#how-the-data-is-pulled",
-    "title": "Who Visits This Portfolio?",
-    "section": "How the data is pulled",
-    "text": "How the data is pulled\nThe SQL below runs on the GA4 BigQuery export for this site and writes the CSVs this page reads. Replace PROJECT.analytics_XXXXXXX with the export dataset.\n\n\n\n\n\n\ndaily.csv: users, sessions, engagement by day\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    PARSE_DATE('%Y%m%d', event_date) AS date,\n    user_pseudo_id,\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged,\n    event_name\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n)\nSELECT\n  date,\n  COUNT(DISTINCT user_pseudo_id)                        AS users,\n  COUNT(DISTINCT session_key)                           AS sessions,\n  COUNT(DISTINCT IF(engaged = '1', session_key, NULL))  AS engaged_sessions,\n  COUNTIF(event_name = 'page_view')                     AS page_views\nFROM ev\nGROUP BY date\nORDER BY date;\n\n\n\n\n\n\n\n\n\nchannels.csv: sessions by first source / medium\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    event_timestamp,\n    collected_traffic_source.manual_source AS src,\n    collected_traffic_source.manual_medium AS med,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n),\nsessions AS (\n  SELECT session_key,\n    ARRAY_AGG(STRUCT(src, med) IGNORE NULLS ORDER BY event_timestamp LIMIT 1)[SAFE_OFFSET(0)] AS t,\n    LOGICAL_OR(engaged = '1') AS is_engaged\n  FROM ev GROUP BY session_key\n)\nSELECT IFNULL(t.src, '(direct)') AS source, IFNULL(t.med, '(none)') AS medium,\n       COUNT(*) AS sessions, COUNTIF(is_engaged) AS engaged_sessions\nFROM sessions GROUP BY 1, 2 ORDER BY sessions DESC;\n\n\n\n\n\n\n\n\n\npages.csv and key_events.csv\n\n\n\n\n\n-- pages.csv\nSELECT\n  REGEXP_EXTRACT((SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location'),\n                 r'github\\.io(/[^?#]*)') AS page_path,\n  COUNTIF(event_name = 'page_view') AS views,\n  COUNT(DISTINCT user_pseudo_id) AS users,\n  SAFE_DIVIDE(SUM((SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'engagement_time_msec')) / 1000,\n              COUNT(DISTINCT user_pseudo_id)) AS avg_engagement_sec\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nGROUP BY page_path ORDER BY views DESC;\n\n-- key_events.csv\nSELECT\n  CASE\n    WHEN event_name = 'file_download' THEN 'Resume download'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%github%' THEN 'GitHub click'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%linkedin%' THEN 'LinkedIn click'\n  END AS key_event,\n  COUNT(*) AS events, COUNT(DISTINCT user_pseudo_id) AS users\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nWHERE event_name IN ('file_download', 'click')\nGROUP BY key_event HAVING key_event IS NOT NULL;"
-  },
-  {
-    "objectID": "traffic/tracking-setup.html",
-    "href": "traffic/tracking-setup.html",
-    "title": "How the Tracking Works",
+    "objectID": "traffic/search-seo.html",
+    "href": "traffic/search-seo.html",
+    "title": "Search & SEO",
     "section": "",
-    "text": "GA4 tag Added once in _quarto.yml, so every page is tracked\n\n\nSearch Console Verify, submit sitemap, link to GA4\n\n\nBigQuery export Daily raw-event export from GA4\n\n\nSQL Sessions, channels, pages and key events\n\n\nR & Looker Charts on the report, live dashboard\n\n\nDecide Reorder projects, fix weak pages"
+    "text": "A sitemap.xml is generated on every render from site-url, and robots.txt points crawlers to it. Every page has a clean, descriptive URL.\n\n\n\nEach page has its own &lt;title&gt; and meta description written for the search result, not just the page heading.\n\n\n\nOpen Graph and Twitter card tags, with a branded preview image, so links shared on LinkedIn or in an application show a proper card.\n\n\n\nEvery chart and photo has alt text, which helps screen readers and image search.\n\n\n\nQuarto builds plain HTML hosted on GitHub Pages: no database, quick loads, mobile-friendly layouts.\n\n\n\nProjects link to related projects, the report links to the deck, and the deck links back, so crawlers and readers find more of the site."
   },
   {
-    "objectID": "traffic/tracking-setup.html#the-pipeline",
-    "href": "traffic/tracking-setup.html#the-pipeline",
-    "title": "How the Tracking Works",
+    "objectID": "traffic/search-seo.html#whats-already-in-place",
+    "href": "traffic/search-seo.html#whats-already-in-place",
+    "title": "Search & SEO",
     "section": "",
-    "text": "GA4 tag Added once in _quarto.yml, so every page is tracked\n\n\nSearch Console Verify, submit sitemap, link to GA4\n\n\nBigQuery export Daily raw-event export from GA4\n\n\nSQL Sessions, channels, pages and key events\n\n\nR & Looker Charts on the report, live dashboard\n\n\nDecide Reorder projects, fix weak pages"
+    "text": "A sitemap.xml is generated on every render from site-url, and robots.txt points crawlers to it. Every page has a clean, descriptive URL.\n\n\n\nEach page has its own &lt;title&gt; and meta description written for the search result, not just the page heading.\n\n\n\nOpen Graph and Twitter card tags, with a branded preview image, so links shared on LinkedIn or in an application show a proper card.\n\n\n\nEvery chart and photo has alt text, which helps screen readers and image search.\n\n\n\nQuarto builds plain HTML hosted on GitHub Pages: no database, quick loads, mobile-friendly layouts.\n\n\n\nProjects link to related projects, the report links to the deck, and the deck links back, so crawlers and readers find more of the site."
   },
   {
-    "objectID": "traffic/tracking-setup.html#one-line-of-config",
-    "href": "traffic/tracking-setup.html#one-line-of-config",
-    "title": "How the Tracking Works",
-    "section": "One line of config",
-    "text": "One line of config\nQuarto adds the GA4 tag to every page from the site config:\n\n\n_quarto.yml\n\nwebsite:\n  google-analytics: \"G-XXXXXXXXXX\"   # this site's Measurement ID\n  site-url: \"https://simrank-dm.github.io/SimranK-DM-Portfolio/\""
+    "objectID": "traffic/search-seo.html#target-searches",
+    "href": "traffic/search-seo.html#target-searches",
+    "title": "Search & SEO",
+    "section": "Target searches",
+    "text": "Target searches\nThe site is written for people searching my name plus the role I want, so the copy repeats those terms naturally on the pages that matter.\n\n\n\n\n\n\n\nSearch intent\nPage it should land on\n\n\n\n\n“Simran Kaur marketing analyst”\nHome\n\n\n“Simran Kaur resume”\nResume\n\n\n“Sephora reviews regression” / “beauty product reviews analysis”\nSephora report and deck\n\n\n“GA4 BigQuery funnel SQL”\nGA4 funnel project\n\n\n“personalization meta-analysis reproduction”\nCapstone project"
   },
   {
-    "objectID": "traffic/tracking-setup.html#what-counts-as-a-key-event",
-    "href": "traffic/tracking-setup.html#what-counts-as-a-key-event",
-    "title": "How the Tracking Works",
-    "section": "What counts as a key event",
-    "text": "What counts as a key event\n\n\n\n\n\n\n\n\nKey event\nHow GA4 sees it\nWhy it matters\n\n\n\n\nResume download\nfile_download (enhanced measurement)\nStrongest signal of hiring interest\n\n\nGitHub / LinkedIn click\nclick with link_domain\nVisitor wants to see more of my work\n\n\nDeck opened full screen\npage_view on the deck URL\nEngagement with the showcase piece\n\n\nEngaged session\nsession_engaged = 1\n10+ seconds, 2+ pages, or a key event"
+    "objectID": "traffic/search-seo.html#search-console",
+    "href": "traffic/search-seo.html#search-console",
+    "title": "Search & SEO",
+    "section": "Search Console",
+    "text": "Search Console\nComing soon: Search Console resultsImpressions, clicks, CTR and average position by query and by page, once Google has indexed the site and collected a few weeks of data.\nSetup checklist\n\nVerify the site in Google Search Console (HTML tag or file method on GitHub Pages)\nSubmit sitemap.xml\nLink Search Console to the GA4 property so search queries show next to traffic\nRequest indexing for the Home, Resume and Sephora pages\nAfter 2–4 weeks: compare CTR by position and rewrite descriptions for pages with impressions but few clicks"
   },
   {
-    "objectID": "traffic/tracking-setup.html#privacy",
-    "href": "traffic/tracking-setup.html#privacy",
-    "title": "How the Tracking Works",
-    "section": "Privacy",
-    "text": "Privacy\nGA4 collects anonymous usage data only: no names, emails or form inputs. GA4 does not log or store IP addresses."
+    "objectID": "illustration.html",
+    "href": "illustration.html",
+    "title": "Illustration",
+    "section": "",
+    "text": "I started with a pencil long before software. Two years of studio training gave me the drawing foundation I still use, whether the final piece is a custom shoe, a merchandise graphic or an animated invitation."
   },
   {
-    "objectID": "traffic/tracking-setup.html#rebuilding-the-report",
-    "href": "traffic/tracking-setup.html#rebuilding-the-report",
-    "title": "How the Tracking Works",
-    "section": "Rebuilding the report",
-    "text": "Rebuilding the report\n\nExport daily.csv, channels.csv, pages.csv and key_events.csv from BigQuery (queries are on the traffic report page) into data/ga4-site/.\nRun quarto render and push. The report replaces its placeholders with charts and numbers on its own."
+    "objectID": "illustration.html#foundations",
+    "href": "illustration.html#foundations",
+    "title": "Illustration",
+    "section": "Foundations",
+    "text": "Foundations\n\nArt Forte · Professional Fine Arts Training Certificate (2014 – 2016)\nIntensive studio training in still-life drawing, canvas painting, sketching, watercolor, charcoal and other traditional fine-art media."
+  },
+  {
+    "objectID": "illustration.html#what-i-illustrate",
+    "href": "illustration.html#what-i-illustrate",
+    "title": "Illustration",
+    "section": "What I illustrate",
+    "text": "What I illustrate\n\n\nCustom artwork on products\nPersonalized illustrations and customized shoes and apparel, made to order for customers of the stores I co-run.\n\n\nMerchandise illustration\nBranded artwork for T-shirts, hats, pens, masks, tote bags, pins and stickers, including a full merch line for FORMOSI’s new sub-brand.\n\n\nTextile graphics\nTrend-informed prints and seamless repeats for apparel, prepared as production-ready files for Roxie + Harper and Dulce Bestia.\n\n\nWedding stationery & e-invitations\nInvitation suites and animated e-invitations that combine personal storytelling with motion design.\n\n\nEditorial & infographic\nIllustrated layouts, infographics and social graphics for Iowa State University’s Division of Student Affairs.\n\n\nFreelance commissions\nIllustration work for clients on Fiverr and Upwork since 2017, where I hold an Upcoming Talent badge."
+  },
+  {
+    "objectID": "illustration.html#from-sketch-to-screen",
+    "href": "illustration.html#from-sketch-to-screen",
+    "title": "Illustration",
+    "section": "From sketch to screen",
+    "text": "From sketch to screen\n\n\nSketch Pencil or digital thumbnails\n\n\nRefine Line, color, texture\n\n\nAdapt Print, textile or screen specs\n\n\nAnimate Motion for invites and social\n\n\nSee my 3D glass series on the Design page, and more creative work at simrankcreative.com."
   }
 ]

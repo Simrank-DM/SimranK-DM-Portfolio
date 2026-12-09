@@ -1,0 +1,66 @@
+---
+title: "Illustration"
+subtitle: "Fine-art training, digital illustration, custom artwork and motion"
+description: "Illustration by Simran Kaur: fine-art studio training, digital and custom illustration, merchandise and textile artwork, and animated wedding stationery and e-invitations."
+---
+
+I started with a pencil long before software. Two years of studio training gave me the drawing foundation I still use, whether the final piece is a custom shoe, a merchandise graphic or an animated invitation.
+
+## Foundations
+
+::: {.card-soft}
+#### Art Forte · Professional Fine Arts Training Certificate (2014 – 2016)
+Intensive studio training in still-life drawing, canvas painting, sketching, watercolor, charcoal and other traditional fine-art media.
+:::
+
+## What I illustrate
+
+::: {.grid-3}
+::: {.card-soft}
+#### Custom artwork on products
+Personalized illustrations and customized shoes and apparel, made to order for customers of the stores I co-run.
+:::
+::: {.card-soft}
+#### Merchandise illustration
+Branded artwork for T-shirts, hats, pens, masks, tote bags, pins and stickers, including a full merch line for FORMOSI's new sub-brand.
+:::
+::: {.card-soft}
+#### Textile graphics
+Trend-informed prints and seamless repeats for apparel, prepared as production-ready files for Roxie + Harper and Dulce Bestia.
+:::
+::: {.card-soft}
+#### Wedding stationery & e-invitations
+Invitation suites and animated e-invitations that combine personal storytelling with motion design.
+:::
+::: {.card-soft}
+#### Editorial & infographic
+Illustrated layouts, infographics and social graphics for Iowa State University's Division of Student Affairs.
+:::
+::: {.card-soft}
+#### Freelance commissions
+Illustration work for clients on Fiverr and Upwork since 2017, where I hold an Upcoming Talent badge.
+:::
+:::
+
+## From sketch to screen
+
+::: {.flow}
+::: {.step}
+**Sketch**
+Pencil or digital thumbnails
+:::
+::: {.step}
+**Refine**
+Line, color, texture
+:::
+::: {.step}
+**Adapt**
+Print, textile or screen specs
+:::
+::: {.step .out}
+**Animate**
+Motion for invites and social
+:::
+:::
+
+See my 3D glass series on the [Design](design.qmd) page, and more creative work at [simrankcreative.com](https://simrankcreative.com).

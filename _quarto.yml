@@ -39,18 +39,24 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: digital-marketing.qmd
-        text: Digital Marketing
-      - href: marketing-analytics.qmd
-        text: Marketing Analytics
-      - href: resume.qmd
-        text: Resume
-      - href: presentation.qmd
-        text: "Beauty Reviews Deck"
+      - text: Marketing
+        menu:
+          - href: digital-marketing.qmd
+            text: Digital Marketing
+          - href: marketing-analytics.qmd
+            text: Marketing Analytics
+          - href: presentation.qmd
+            text: "Beauty Reviews Deck (Reveal.js)"
       - href: design.qmd
         text: Design
+      - href: apparel.qmd
+        text: Apparel
+      - href: illustration.qmd
+        text: Illustration
       - href: writing.qmd
-        text: Writing
+        text: "Writing & Blog"
+      - href: resume.qmd
+        text: Resume
       - text: "Site Analytics"
         menu:
           - href: traffic/traffic-report.qmd

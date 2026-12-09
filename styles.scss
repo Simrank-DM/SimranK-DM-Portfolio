@@ -206,16 +206,22 @@ em.serif, .hero h1 em, .hero-title em, #title-block-header h1 em { font-family: 
   body { padding-left: 104px; }
   .rail { position: fixed; z-index: 1030; left: 16px; top: 16px; bottom: 16px; width: 72px; display: flex; flex-direction: column; align-items: center;
     gap: 6px; padding: 14px 0; background: $deep; border-radius: 36px; box-shadow: 0 18px 40px #1E0A3840; }
-  .rail a { position: relative; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; color: #CFC3E4; font-size: 1.15rem; text-decoration: none; transition: background .15s, color .15s; }
+  .rail { gap: 3px; }
+  .rail a { position: relative; width: 44px; height: 44px; flex: none; display: grid; place-items: center; border-radius: 50%; color: #CFC3E4; font-size: 1.15rem; text-decoration: none; transition: background .15s, color .15s; }
   .rail a:hover { background: #ffffff14; color: #fff; }
   .rail a.on { background: $lav; color: $deep; box-shadow: 0 0 0 6px #C8B6EA30; }
   .rail .rail-logo { font-size: 1.5rem; color: $blush; margin-bottom: 10px; }
   .rail-group { display: flex; flex-direction: column; gap: 6px; }
-  .rail-sep { width: 32px; height: 1px; background: #ffffff22; margin: 8px 0; }
+  .rail-sep { width: 32px; height: 1px; background: #ffffff22; margin: 9px 0; position: relative; flex: none; }
+  .rail-sep[data-label]::after { content: attr(data-label); position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #1E0A38; padding: 0 4px; font: 600 8.5px/1 Inter, Arial, sans-serif; letter-spacing: .3px; color: #A99BC4; white-space: nowrap; }
+  .rail-group { gap: 3px !important; }
   .rail-bottom { margin-top: auto; }
   .rail a[data-tip]::after { content: attr(data-tip); position: absolute; left: 62px; top: 50%; transform: translateY(-50%); white-space: nowrap;
     background: $deep; color: #fff; font: 600 .82rem/1 Inter, Arial, sans-serif; padding: 9px 12px; border-radius: 10px; opacity: 0; pointer-events: none; transition: opacity .15s; }
   .rail a:hover::after { opacity: 1; }
+}
+@media (min-width: 992px) and (max-height: 840px) {
+  .rail { padding: 8px 0; } .rail a { width: 36px; height: 36px; font-size: 1rem; } .rail-sep { margin: 6px 0; } .rail .rail-logo { margin-bottom: 4px; }
 }
 @media (max-width: 991px) { .navbar { border-radius: 0 0 22px 22px; } }
 .navbar { background: $deep !important; }

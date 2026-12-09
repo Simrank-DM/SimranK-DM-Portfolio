@@ -38,7 +38,7 @@ image: images/social-card.png
     <p>A <b style="color:#F6CDE5">Marketing Analyst</b> role in fashion or beauty, on a team that wants someone who can query the data, build the model and explain it to the creative side in their language.</p>
     <a class="side-link" href="digital-marketing.html">Digital Marketing <span>3 projects →</span></a>
     <a class="side-link" href="marketing-analytics.html">Marketing Analytics <span>8 projects →</span></a>
-    <a class="side-link" href="design.html">Design <span>Gallery →</span></a>
+    <a class="side-link" href="design.html">Design · Apparel · Illustration <span>→</span></a>
   </section>
 
   <section class="b-card s8">

@@ -1,5 +1,5 @@
 ---
-title: "Writing"
+title: "Writing & Blog"
 subtitle: "Research papers, reports and a blog post on fashion, consumers and data"
 description: "Writing samples by Simran Kaur: research on avatar fashion and the social metaverse, willingness to pay for customized apparel, product innovation, Disney Princess merchandise analytics, and a blog post."
 ---
