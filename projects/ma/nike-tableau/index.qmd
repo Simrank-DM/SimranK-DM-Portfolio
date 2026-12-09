@@ -46,6 +46,14 @@ Facebook-based channels led on performance across campaigns.
 :::
 :::
 
+## Explore the live dashboard
+
+```{=html}
+<p><a class="btn-berry" href="https://public.tableau.com/app/profile/simran.kaur6607/viz/IBM6150_NikePerformanceDashboard_Kaur/NikePerformanceAnalysis" target="_blank" rel="noopener">Open on Tableau Public ↗</a></p>
+<div class="deck-frame" style="aspect-ratio:16/10;background:#fff"><iframe src="https://public.tableau.com/views/IBM6150_NikePerformanceDashboard_Kaur/NikePerformanceAnalysis?:showVizHome=no&:embed=true&:toolbar=bottom" title="Nike performance dashboard" loading="lazy" allowfullscreen></iframe></div>
+<p class="figure-caption" style="margin-top:.6rem">Interactive Tableau Public embed. Filter and hover to explore.</p>
+```
+
 ## How I built it
 
 - Designed for a board audience: headline KPIs first, then drill-downs by campaign, platform, region and device

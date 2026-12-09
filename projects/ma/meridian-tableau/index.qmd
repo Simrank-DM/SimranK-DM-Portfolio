@@ -50,6 +50,14 @@ The dashboard compares acquisition-channel performance, marketing efficiency, de
 :::
 :::
 
+## Explore the live dashboard
+
+```{=html}
+<p><a class="btn-berry" href="https://public.tableau.com/app/profile/simran.kaur6607/viz/MeridianCloud-OpsAnalysis/Dashboard1" target="_blank" rel="noopener">Open on Tableau Public ↗</a></p>
+<div class="deck-frame" style="aspect-ratio:16/10;background:#fff"><iframe src="https://public.tableau.com/views/MeridianCloud-OpsAnalysis/Dashboard1?:showVizHome=no&:embed=true&:toolbar=bottom" title="Meridian CloudOps pipeline dashboard" loading="lazy" allowfullscreen></iframe></div>
+<p class="figure-caption" style="margin-top:.6rem">Interactive Tableau Public embed. Filter and hover to explore.</p>
+```
+
 ## Recommendations
 
 - **Reallocate spend** from Paid Digital toward Partner Referral and the other channels with stronger win rates and CAC-to-ARR efficiency.

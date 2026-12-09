@@ -518,6 +518,13 @@
     "text": "What the dashboard covers\nThe dashboard tracks Nike’s digital marketing across five campaigns, covering $27.5M in ad spend and $50.5M in generated revenue. It compares ROI, customer acquisition cost and conversions, and breaks performance down by platform, region, device and season, so a leader can see where the money worked in one view.\n\n\nHighest ROI Sneakerhead Exclusives returned the most per dollar of any campaign.\n\n\nMost cost-efficient Run With Us acquired customers at the lowest cost.\n\n\nStrongest platforms Facebook-based channels led on performance across campaigns."
   },
   {
+    "objectID": "projects/ma/nike-tableau/index.html#explore-the-live-dashboard",
+    "href": "projects/ma/nike-tableau/index.html#explore-the-live-dashboard",
+    "title": "Nike Digital Campaign Performance Dashboard",
+    "section": "Explore the live dashboard",
+    "text": "Explore the live dashboard\nOpen on Tableau Public ↗\n\nInteractive Tableau Public embed. Filter and hover to explore."
+  },
+  {
     "objectID": "projects/ma/nike-tableau/index.html#how-i-built-it",
     "href": "projects/ma/nike-tableau/index.html#how-i-built-it",
     "title": "Nike Digital Campaign Performance Dashboard",
@@ -537,6 +544,13 @@
     "title": "Meridian CloudOps: Where the Pipeline Leaks",
     "section": "The finding",
     "text": "The finding\nThe dashboard compares acquisition-channel performance, marketing efficiency, deal value, sales-cycle length, customer health and churn risk. The budget and the results point in opposite directions.\n\n\n11.6% Paid Digital win rate, despite the most funding\n\n\n38.7% Partner Referral win rate, the best of any channel\n\n\nBest CAC-to-ARR ratio: Partner Referral\n\n\n$3.9M pipeline revenue at risk"
+  },
+  {
+    "objectID": "projects/ma/meridian-tableau/index.html#explore-the-live-dashboard",
+    "href": "projects/ma/meridian-tableau/index.html#explore-the-live-dashboard",
+    "title": "Meridian CloudOps: Where the Pipeline Leaks",
+    "section": "Explore the live dashboard",
+    "text": "Explore the live dashboard\nOpen on Tableau Public ↗\n\nInteractive Tableau Public embed. Filter and hover to explore."
   },
   {
     "objectID": "projects/ma/meridian-tableau/index.html#recommendations",
