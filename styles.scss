@@ -256,7 +256,9 @@ em.serif, .hero h1 em, .hero-title em, #title-block-header h1 em { font-family: 
 .insight b:first-child { text-transform: none; letter-spacing: 0; font-size: .95rem; color: $deep; padding-left: 18px; position: relative; }
 .insight b:first-child::before { content: ''; position: absolute; left: 0; top: .35em; width: 9px; height: 9px; border-radius: 50%; background: $berry; }
 .flow .step, .flow .step:nth-child(3n+1), .flow .step:nth-child(3n+2), .flow .step:nth-child(3n) { background: #fff; border: 0; border-radius: 20px; box-shadow: $card-shadow; }
-.flow .step.out { background: $deep; }
+.flow .step.out { background: $deep; color: #fff; }
+.flow .step.out p, .flow .step.out { color: #F1ECF7 !important; }
+.flow .step.out b, .flow .step.out strong { color: $blush !important; }
 .flow .step::before { background: $lav; color: $deep; }
 .timeline { border-left: 2px dashed $lav; }
 .timeline .item { background: #fff; border-radius: 20px; padding: .9rem 1.1rem; box-shadow: $card-shadow; }
