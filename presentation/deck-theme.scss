@@ -34,8 +34,8 @@ $selection-bg: $blush;
 
 /* big-number tiles */
 .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 30px; }
-.tile { background: #fff; border: 2px solid $lav; border-radius: 22px; padding: 22px 26px; }
-.tile:nth-child(1) { background: #F6CDE555; } .tile:nth-child(2) { background: #C8B6EA45; } .tile:nth-child(3) { background: #BDDDED60; }
+.tile { background: #fff; border: 0; border-radius: 28px; padding: 22px 26px; box-shadow: 0 12px 32px #1E0A3814; }
+
 .tile .n { display: block; font-size: 1.9em; font-weight: 700; color: $purple; line-height: 1.05; }
 .tile .l { font-size: .55em; font-weight: 700; color: #5a5068; text-transform: uppercase; letter-spacing: 1px; }
 
@@ -43,6 +43,6 @@ $selection-bg: $blush;
 .small { font-size: .62em; color: #5a5068; }
 .reveal .panel-tabset .nav-tabs .nav-link.active { color: $purple; font-weight: 700; }
 .reveal table { font-size: .55em; }
-.reveal table th { background: $purple; color: $cream; }
+.reveal table th { background: #1E0A38; color: $cream; }
 .reveal pre code { font-size: .78em; line-height: 1.45; max-height: 520px; }
 .reveal .code-annotation-gutter-bg, .reveal .code-annotation-gutter { background: $cream; }

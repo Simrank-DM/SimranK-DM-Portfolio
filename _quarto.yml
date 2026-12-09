@@ -87,3 +87,8 @@ format:
     link-external-newwindow: true
     fig-align: center
     fig-dpi: 160
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+    include-after-body: _includes/rail.html
