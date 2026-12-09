@@ -395,6 +395,17 @@ div.sourceCode { border: 0; border-left: 0; border-radius: 18px; box-shadow: $ca
 @media (max-width: 1199px) { .tiles6 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tile { aspect-ratio: 4/3; } }
 @media (max-width: 680px) { .tiles6 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .tile { aspect-ratio: 1; } }
 
+/* ---- skills with logos ---- */
+.skillcard h3 span { display: inline-flex; align-items: center; }
+.skillcard h3 i { color: $berry; }
+.tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.tool { display: flex; align-items: center; gap: 10px; background: #F7F3FB; border-radius: 14px; padding: 8px 10px; min-width: 0; }
+.tool svg { width: 26px; height: 26px; flex: none; background: #fff; border-radius: 8px; padding: 3px; box-shadow: 0 2px 6px #1E0A3814; }
+.tool b { font-size: .85rem; font-weight: 600; color: $deep; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.certline { padding: 1rem 1.5rem; }
+.certline p { margin: 0; font-size: .92rem; color: $muted; }
+.certline b { color: $deep; } .certline a { color: $berry; font-weight: 600; margin-left: .4rem; text-decoration: none; }
+
 /* ---- design gallery ---- */
 .lb { position: fixed; inset: 0; z-index: 2000; background: #1E0A38e6; display: grid; place-items: center; padding: 4vh 4vw; }
 .lb[hidden] { display: none; }
