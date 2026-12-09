@@ -160,6 +160,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="dropdown-item" href="../presentation.html">
  <span class="dropdown-text">Beauty Reviews Deck (Reveal.js)</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../projects/ma/cep-personalization/index.html">
+ <span class="dropdown-text">Capstone (CEP)</span></a>
+  </li>  
     </ul>
   </li>
   <li class="nav-item">
@@ -476,6 +480,7 @@ pages.csv and key_events.csv
     <a data-href="digital-marketing.html" data-match="digital-marketing,projects/dm/" data-tip="Digital Marketing" aria-label="Digital Marketing"><i class="bi bi-megaphone"></i></a>
     <a data-href="marketing-analytics.html" data-match="marketing-analytics,projects/ma/" data-tip="Marketing Analytics" aria-label="Marketing Analytics"><i class="bi bi-graph-up-arrow"></i></a>
     <a data-href="presentation.html" data-match="presentation" data-tip="Beauty Reviews Deck" aria-label="Beauty Reviews Deck"><i class="bi bi-easel"></i></a>
+    <a data-href="projects/ma/cep-personalization/index.html" data-match="cep-personalization" data-tip="Capstone (CEP)" aria-label="Capstone project"><i class="bi bi-mortarboard"></i></a>
   </div>
   <div class="rail-sep"></div>
   <div class="rail-group">
@@ -503,13 +508,15 @@ pages.csv and key_events.csv
   const off = (document.querySelector('meta[name="quarto:offset"]') || {}).content || './';
   const here = location.pathname.replace(/\/$/, '/index.html');
   for (const i of document.querySelectorAll('.rail img[data-src]')) i.src = off + i.dataset.src;
+  let best = null, bestLen = 0;
   for (const a of document.querySelectorAll('.rail a[data-href]')) {
     const h = a.dataset.href; a.href = off + h;
-    const keys = (a.dataset.match || h.replace('.html', '')).split(',');
-    const hit = h === 'index.html' ? (off === './' && /(\/|index\.html)$/.test(location.pathname))
-                                  : keys.some(k => here.includes(k));
-    if (hit && !a.classList.contains('rail-logo')) a.classList.add('on');
+    if (a.classList.contains('rail-logo')) continue;
+    if (h === 'index.html') { if (off === './' && /(\/|index\.html)$/.test(location.pathname) && bestLen < 1) { best = a; bestLen = 1; } continue; }
+    for (const k of (a.dataset.match || h.replace('.html', '')).split(','))
+      if (here.includes(k) && k.length > bestLen) { best = a; bestLen = k.length; }
   }
+  if (best) best.classList.add('on');
 }
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
