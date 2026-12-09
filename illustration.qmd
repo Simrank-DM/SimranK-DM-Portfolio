@@ -1,10 +1,60 @@
 ---
 title: "Illustration"
 subtitle: "Fine-art training, digital illustration, custom artwork and motion"
-description: "Illustration by Simran Kaur: fine-art studio training, digital and custom illustration, merchandise and textile artwork, and animated wedding stationery and e-invitations."
+description: "Illustration by Simran Kaur: the SymK! digital character series, fine-art studio training, digital and custom illustration, merchandise and textile artwork, and animated wedding stationery and e-invitations."
+image: images/illustration/twilight-violet-sm.jpg
 ---
 
 I started with a pencil long before software. Two years of studio training gave me the drawing foundation I still use, whether the final piece is a custom shoe, a merchandise graphic or an animated invitation.
+
+## SymK! character series
+
+A series of digital portraits I drew and signed as **SymK!**: women in South Asian-inspired fashion, each with her own outfit, jewelry and color story, set inside an ornamental frame. Every piece is built from flat, saturated color fields and bold outlines, so it works as a sticker, print or product graphic. Click any piece to view it full size.
+
+```{=html}
+<div class="art-grid">
+  <a class="art art-light" href="images/illustration/ankita.jpg"><img src="images/illustration/ankita-sm.jpg" alt="Ankita: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Ankita</span></a>
+  <a class="art art-light" href="images/illustration/nisha.jpg"><img src="images/illustration/nisha-sm.jpg" alt="Nisha: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Nisha</span></a>
+  <a class="art art-light" href="images/illustration/meera.jpg"><img src="images/illustration/meera-sm.jpg" alt="Meera: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Meera</span></a>
+  <a class="art art-light" href="images/illustration/cobalt-tie-front.jpg"><img src="images/illustration/cobalt-tie-front-sm.jpg" alt="Cobalt Tie-Front: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Cobalt Tie-Front</span></a>
+  <a class="art art-light" href="images/illustration/ruby-lehenga.jpg"><img src="images/illustration/ruby-lehenga-sm.jpg" alt="Ruby Lehenga: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Ruby Lehenga</span></a>
+  <a class="art art-light" href="images/illustration/pink-bloom.jpg"><img src="images/illustration/pink-bloom-sm.jpg" alt="Pink Bloom: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Pink Bloom</span></a>
+  <a class="art art-light" href="images/illustration/emerald-choli.jpg"><img src="images/illustration/emerald-choli-sm.jpg" alt="Emerald Choli: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Emerald Choli</span></a>
+  <a class="art art-light" href="images/illustration/garden-gaze.jpg"><img src="images/illustration/garden-gaze-sm.jpg" alt="Garden Gaze: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Garden Gaze</span></a>
+  <a class="art art-light" href="images/illustration/mustard-backless.jpg"><img src="images/illustration/mustard-backless-sm.jpg" alt="Mustard Backless: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Mustard Backless</span></a>
+  <a class="art art-light" href="images/illustration/golden-print.jpg"><img src="images/illustration/golden-print-sm.jpg" alt="Golden Print: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Golden Print</span></a>
+  <a class="art art-light" href="images/illustration/jade-crop.jpg"><img src="images/illustration/jade-crop-sm.jpg" alt="Jade Crop: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Jade Crop</span></a>
+  <a class="art art-light" href="images/illustration/twilight-violet.jpg"><img src="images/illustration/twilight-violet-sm.jpg" alt="Twilight Violet: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Twilight Violet</span></a>
+  <a class="art art-light" href="images/illustration/emerald-fan.jpg"><img src="images/illustration/emerald-fan-sm.jpg" alt="Emerald Fan: digital illustration of a woman in South Asian fashion and jewelry inside an ornamental frame" loading="lazy"><span>Emerald Fan</span></a>
+</div>
+<div class="lb" id="lb" hidden><button aria-label="Close">×</button><img alt=""><p></p></div>
+<script>
+{
+  const lb = document.getElementById('lb'), im = lb.querySelector('img'), cap = lb.querySelector('p');
+  const close = () => { lb.hidden = true; im.src = ''; };
+  for (const a of document.querySelectorAll('.art')) a.addEventListener('click', e => {
+    e.preventDefault(); im.src = a.getAttribute('href'); im.alt = a.querySelector('img').alt;
+    cap.textContent = a.querySelector('span').textContent; lb.hidden = false; });
+  lb.addEventListener('click', e => { if (e.target !== im) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+}
+</script>
+```
+
+::: {.grid-3}
+::: {.card-soft}
+#### Fashion first
+Each character is a styling exercise: blouse cuts, prints, embroidery and jewelry drawn with an apparel designer's eye.
+:::
+::: {.card-soft}
+#### One visual language
+Ornamental frames, black outlines and jewel-tone palettes tie thirteen different characters into one recognizable series.
+:::
+::: {.card-soft}
+#### Made for products
+Clean edges and contained frames make every piece ready for stickers, prints, apparel graphics and social posts.
+:::
+:::
 
 ## Foundations
 
