@@ -47,6 +47,8 @@ website:
         text: Resume
       - href: presentation.qmd
         text: "Beauty Reviews Deck"
+      - href: design.qmd
+        text: Design
       - href: writing.qmd
         text: Writing
       - text: "Site Analytics"
