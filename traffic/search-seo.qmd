@@ -1,60 +1,43 @@
 ---
 title: "Search & SEO"
-subtitle: "How this site is built to be found, and how Google Search Console tracks it"
-description: "SEO setup for Simran Kaur's Quarto portfolio: sitemap, metadata, Open Graph cards, alt text and Google Search Console monitoring."
+subtitle: "How this site is set up to be found"
+description: "SEO setup for Simran Kaur's Quarto portfolio: sitemap, robots.txt, page titles and descriptions, share cards, alt text and target searches."
 ---
 
-## What's already in place
+## What's in place
 
 ::: {.grid-3}
 ::: {.card-soft}
-#### Crawlable structure
-A `sitemap.xml` is generated on every render from `site-url`, and `robots.txt` points crawlers to it. Every page has a clean, descriptive URL.
+#### Sitemap and robots.txt
+A `sitemap.xml` is built on every render, and `robots.txt` points search engines to it.
 :::
 ::: {.card-soft}
-#### Metadata on every page
-Each page has its own `<title>` and meta description written for the search result, not just the page heading.
+#### Titles and descriptions
+Every page has its own title and a short description written for the search result.
 :::
 ::: {.card-soft}
 #### Share cards
-Open Graph and Twitter card tags, with a branded preview image, so links shared on LinkedIn or in an application show a proper card.
+Open Graph and Twitter tags, so a link shared on LinkedIn shows a proper preview.
 :::
 ::: {.card-soft}
-#### Accessible images
-Every chart and photo has alt text, which helps screen readers and image search.
+#### Alt text
+Charts and images carry alt text for screen readers and image search.
 :::
 ::: {.card-soft}
-#### Fast, static pages
-Quarto builds plain HTML hosted on GitHub Pages: no database, quick loads, mobile-friendly layouts.
+#### Fast pages
+Plain HTML on GitHub Pages: no database, quick loads, works on phones.
 :::
 ::: {.card-soft}
-#### Internal linking
-Projects link to related projects, the report links to the deck, and the deck links back, so crawlers and readers find more of the site.
+#### Internal links
+Projects link to related projects, and the report and deck link to each other.
 :::
 :::
 
-## Target searches
+## Searches I want to show up for
 
-The site is written for people searching my name plus the role I want, so the copy repeats those terms naturally on the pages that matter.
-
-| Search intent | Page it should land on |
+| Search | Page |
 |---|---|
-| "Simran Kaur marketing analyst" | Home |
-| "Simran Kaur resume" | Resume |
-| "Sephora reviews regression" / "beauty product reviews analysis" | Sephora report and deck |
-| "GA4 BigQuery funnel SQL" | GA4 funnel project |
-| "personalization meta-analysis reproduction" | Capstone project |
-
-## Search Console
-
-```{=html}
-<div class="placeholder"><b>Coming soon: Search Console results</b><br>Impressions, clicks, CTR and average position by query and by page, once Google has indexed the site and collected a few weeks of data.</div>
-```
-
-**Setup checklist**
-
-- [ ] Verify the site in Google Search Console (HTML tag or file method on GitHub Pages)
-- [ ] Submit `sitemap.xml`
-- [ ] Link Search Console to the GA4 property so search queries show next to traffic
-- [ ] Request indexing for the Home, Resume and Sephora pages
-- [ ] After 2–4 weeks: compare CTR by position and rewrite descriptions for pages with impressions but few clicks
+| Simran Kaur marketing analyst | Home |
+| Simran Kaur resume | Resume |
+| Sephora product reviews analysis | Sephora report and deck |
+| GA4 BigQuery funnel SQL | GA4 funnel project |

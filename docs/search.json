@@ -32,7 +32,7 @@
     "href": "traffic/search-seo.html",
     "title": "Search & SEO",
     "section": "",
-    "text": "A sitemap.xml is generated on every render from site-url, and robots.txt points crawlers to it. Every page has a clean, descriptive URL.\n\n\n\nEach page has its own &lt;title&gt; and meta description written for the search result, not just the page heading.\n\n\n\nOpen Graph and Twitter card tags, with a branded preview image, so links shared on LinkedIn or in an application show a proper card.\n\n\n\nEvery chart and photo has alt text, which helps screen readers and image search.\n\n\n\nQuarto builds plain HTML hosted on GitHub Pages: no database, quick loads, mobile-friendly layouts.\n\n\n\nProjects link to related projects, the report links to the deck, and the deck links back, so crawlers and readers find more of the site."
+    "text": "A sitemap.xml is built on every render, and robots.txt points search engines to it.\n\n\n\nEvery page has its own title and a short description written for the search result.\n\n\n\nOpen Graph and Twitter tags, so a link shared on LinkedIn shows a proper preview.\n\n\n\nCharts and images carry alt text for screen readers and image search.\n\n\n\nPlain HTML on GitHub Pages: no database, quick loads, works on phones.\n\n\n\nProjects link to related projects, and the report and deck link to each other."
   },
   {
     "objectID": "traffic/search-seo.html#whats-already-in-place",
@@ -1202,5 +1202,19 @@
     "title": "Illustration",
     "section": "From sketch to screen",
     "text": "From sketch to screen\n\n\nSketch Pencil or digital thumbnails\n\n\nRefine Line, color, texture\n\n\nAdapt Print, textile or screen specs\n\n\nAnimate Motion for invites and social\n\n\nSee my 3D glass series on the Design page, and more creative work at simrankcreative.com."
+  },
+  {
+    "objectID": "traffic/search-seo.html#whats-in-place",
+    "href": "traffic/search-seo.html#whats-in-place",
+    "title": "Search & SEO",
+    "section": "",
+    "text": "A sitemap.xml is built on every render, and robots.txt points search engines to it.\n\n\n\nEvery page has its own title and a short description written for the search result.\n\n\n\nOpen Graph and Twitter tags, so a link shared on LinkedIn shows a proper preview.\n\n\n\nCharts and images carry alt text for screen readers and image search.\n\n\n\nPlain HTML on GitHub Pages: no database, quick loads, works on phones.\n\n\n\nProjects link to related projects, and the report and deck link to each other."
+  },
+  {
+    "objectID": "traffic/search-seo.html#searches-i-want-to-show-up-for",
+    "href": "traffic/search-seo.html#searches-i-want-to-show-up-for",
+    "title": "Search & SEO",
+    "section": "Searches I want to show up for",
+    "text": "Searches I want to show up for\n\n\n\nSearch\nPage\n\n\n\n\nSimran Kaur marketing analyst\nHome\n\n\nSimran Kaur resume\nResume\n\n\nSephora product reviews analysis\nSephora report and deck\n\n\nGA4 BigQuery funnel SQL\nGA4 funnel project"
   }
 ]
