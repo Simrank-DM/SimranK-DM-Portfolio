@@ -65,8 +65,6 @@ website:
         text: Resume
       - text: "Site Analytics"
         menu:
-          - href: traffic/dashboard.qmd
-            text: "Traffic Dashboard"
           - href: traffic/traffic-report.qmd
             text: "Traffic Report"
           - href: traffic/search-seo.qmd

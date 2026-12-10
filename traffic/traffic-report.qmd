@@ -18,6 +18,10 @@ dev <- wix("devices.csv"); ctry <- wix("countries.csv"); st <- wix("us_states.cs
 tot_s <- sum(monthly$sessions); tot_pv <- sum(monthly$page_views)
 ```
 
+```{=html}
+<a class="dash-shot" href="../images/dashboards/traffic.jpg" target="_blank" rel="noopener"><img src="../images/dashboards/traffic.jpg" alt="Portfolio traffic dashboard for simrankcreative.com, Nov 2025 to Nov 2026: KPIs (177 sessions, 132 visitors, 285 page views, 75% bounce rate, 3m 30s average session, 10 form submissions), sessions and page views by month, channels, devices, new vs returning, top sources, landing pages, contact form sources, bounce rate by month, countries and US states"></a>
+```
+
 ::: {.facts}
 ::: {.fact}
 ##### Site
@@ -48,10 +52,6 @@ A portfolio only helps if the right people find it and keep going past the first
 - Q3. What devices and locations do visitors use?
 - Q4. Which pages bring people in, and do they go further?
 - Q5. Do people come back?
-
-::: {.callout-tip appearance="simple"}
-**Want the numbers at a glance?** Open the [interactive traffic dashboard](dashboard.html): sessions by month, channels, sources, devices, countries, landing pages and form submissions, all in one view.
-:::
 
 ## Headline numbers
 
