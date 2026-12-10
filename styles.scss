@@ -550,3 +550,12 @@ body:has(.cat-banner) #title-block-header { display: none; }
 .tiles10 .tile { aspect-ratio: 1; }
 @media (max-width: 1199px) { .tiles10 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 680px) { .tiles10 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Education card (verbatim entries) */
+.edu { display: flex; flex-direction: column; gap: 10px; }
+.edu-item { background: #F7F3FB; border-radius: 16px; padding: 12px 14px; }
+.edu-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.edu-head b { color: $deep; font-size: .95rem; }
+.edu-item p { margin: 4px 0 0; font-size: .8rem; line-height: 1.45; color: #5a5068; }
+.edu-item p.edu-deg { font-weight: 700; color: $purple; font-size: .86rem; margin-top: 8px; }
+.edu-head .tag { flex: none; background: $deep; color: #fff; font-size: .7rem; font-weight: 700; border-radius: 999px; padding: 4px 10px; }
