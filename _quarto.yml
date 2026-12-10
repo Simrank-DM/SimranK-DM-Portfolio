@@ -3,6 +3,8 @@ project:
   output-dir: docs
   resources:
     - robots.txt
+    - digital-marketing.html
+    - marketing-analytics.html
     - resume/Simran-Kaur-Resume.pdf
     - data/sephora_website_dataset.csv
 
@@ -43,10 +45,10 @@ website:
         text: Home
       - text: Marketing
         menu:
-          - href: digital-marketing.qmd
-            text: Digital Marketing
-          - href: marketing-analytics.qmd
+          - href: marketing.qmd#marketing-analytics
             text: Marketing Analytics
+          - href: marketing.qmd#digital-marketing
+            text: Digital Marketing
           - href: presentation.qmd
             text: "Beauty Reviews Deck (Reveal.js)"
           - href: projects/ma/cep-personalization/index.qmd

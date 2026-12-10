@@ -140,39 +140,25 @@
     "text": "How the data is pulled\nThe SQL below runs on the GA4 BigQuery export for this site and writes the CSVs this page reads. Replace PROJECT.analytics_XXXXXXX with the export dataset.\n\n\n\n\n\n\ndaily.csv: users, sessions, engagement by day\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    PARSE_DATE('%Y%m%d', event_date) AS date,\n    user_pseudo_id,\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged,\n    event_name\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n)\nSELECT\n  date,\n  COUNT(DISTINCT user_pseudo_id)                        AS users,\n  COUNT(DISTINCT session_key)                           AS sessions,\n  COUNT(DISTINCT IF(engaged = '1', session_key, NULL))  AS engaged_sessions,\n  COUNTIF(event_name = 'page_view')                     AS page_views\nFROM ev\nGROUP BY date\nORDER BY date;\n\n\n\n\n\n\n\n\n\nchannels.csv: sessions by first source / medium\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    event_timestamp,\n    collected_traffic_source.manual_source AS src,\n    collected_traffic_source.manual_medium AS med,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n),\nsessions AS (\n  SELECT session_key,\n    ARRAY_AGG(STRUCT(src, med) IGNORE NULLS ORDER BY event_timestamp LIMIT 1)[SAFE_OFFSET(0)] AS t,\n    LOGICAL_OR(engaged = '1') AS is_engaged\n  FROM ev GROUP BY session_key\n)\nSELECT IFNULL(t.src, '(direct)') AS source, IFNULL(t.med, '(none)') AS medium,\n       COUNT(*) AS sessions, COUNTIF(is_engaged) AS engaged_sessions\nFROM sessions GROUP BY 1, 2 ORDER BY sessions DESC;\n\n\n\n\n\n\n\n\n\npages.csv and key_events.csv\n\n\n\n\n\n-- pages.csv\nSELECT\n  REGEXP_EXTRACT((SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location'),\n                 r'github\\.io(/[^?#]*)') AS page_path,\n  COUNTIF(event_name = 'page_view') AS views,\n  COUNT(DISTINCT user_pseudo_id) AS users,\n  SAFE_DIVIDE(SUM((SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'engagement_time_msec')) / 1000,\n              COUNT(DISTINCT user_pseudo_id)) AS avg_engagement_sec\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nGROUP BY page_path ORDER BY views DESC;\n\n-- key_events.csv\nSELECT\n  CASE\n    WHEN event_name = 'file_download' THEN 'Resume download'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%github%' THEN 'GitHub click'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%linkedin%' THEN 'LinkedIn click'\n  END AS key_event,\n  COUNT(*) AS events, COUNT(DISTINCT user_pseudo_id) AS users\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nWHERE event_name IN ('file_download', 'click')\nGROUP BY key_event HAVING key_event IS NOT NULL;"
   },
   {
-    "objectID": "apparel.html",
-    "href": "apparel.html",
-    "title": "Apparel",
+    "objectID": "marketing.html",
+    "href": "marketing.html",
+    "title": "Marketing",
     "section": "",
-    "text": "ApparelFashion business, textile design and apparel consumer research\nFashion is where my design and analytics paths meet. I studied International Apparel Management before moving into the Digital Marketing & Analytics program, I’ve produced textile graphics and tech packs for brands, and I co-run stores that sell customized apparel and shoes."
+    "text": "MarketingThe numbers and the creative, in one place\nAnalytics and digital marketing are two halves of the same job for me: one finds what’s working, the other makes the next thing to test."
   },
   {
-    "objectID": "apparel.html#design-projects",
-    "href": "apparel.html#design-projects",
-    "title": "Apparel",
-    "section": "Design projects",
-    "text": "Design projects\n\n  Textile designRoxie + Harper textile graphicsTrend-led prints, production-ready repeats, technical flats and tech packs.\n  Product · E-commerceCustom apparel storesCustomized apparel and shoes sold across nine channels since 2021.\n  IllustrationSymK! character seriesThirteen fashion illustrations: outfits, prints and jewelry in one series.\n  Textile designDulce Bestia textile designFreelance pattern design for an independent label."
+    "objectID": "marketing.html#marketing-analytics",
+    "href": "marketing.html#marketing-analytics",
+    "title": "Marketing",
+    "section": "Marketing Analytics",
+    "text": "Marketing Analytics\nEvery project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so the numbers can be rerun.\n\nAnalysis & reports\n\n  R · EconometricsSephora: what makes a beauty product popular?Rating, price, brand tier and size across 8,216 products. Small sizes and ratings win.\n  R · ForecastingWalmart: do macro variables improve forecasts?ARIMA beat ARIMAX: CPI, unemployment and fuel prices added error, not accuracy.\n  R · Reproducible reportSephora review drivers, extendedA reproducible report with codebook: review volume peaks near 4 stars.\n  SQL · BigQueryFinding the leak in an e-commerce funnelEight BigQuery queries on raw GA4 data; 69% leave before adding to cart.\n  R · SEMDo great employees drive member satisfaction?Two-step SEM in lavaan on a credit union member survey.\n  R · Machine learningWhat makes a Disney Princess popular?300 entries, 36 features: box office, merchandise and social engagement.\n\n\n\nDashboards\n\n  TableauNike digital campaign performanceROI, CAC and conversions across $27.5M in spend and five campaigns.\n  TableauMeridian CloudOps: where the pipeline leaksPaid Digital spent $3.0M for $1.3M; Partner Referral spent $622K for $4.5M.\n\n\n\nResearch\n\n  Capstone · Meta-analysisDoes personalization actually work?Capstone: reproducing a 2026 Journal of Marketing meta-analysis.\n  Reveal.jsBeauty reviews deckA Reveal.js presentation of the extended Sephora analysis."
   },
   {
-    "objectID": "apparel.html#analysis-reports",
-    "href": "apparel.html#analysis-reports",
-    "title": "Apparel",
-    "section": "Analysis & reports",
-    "text": "Analysis & reports\n\n  TableauNike digital campaign performanceWhich campaigns, platforms and seasons drive return for a sportswear brand.\n  R · EconometricsSephora: what makes a beauty product popular?Ratings, price, brand tier and size across 8,216 products."
-  },
-  {
-    "objectID": "apparel.html#papers",
-    "href": "apparel.html#papers",
-    "title": "Apparel",
-    "section": "Papers",
-    "text": "Papers\n\n  Consumer researchWillingness to pay for customized apparelWhat motivates shoppers to pay more for personalized products.\n  CSU ScholarWorksAvatar fashion playDressing an avatar as leisure, and what it gives back to the real self.\n  Research paperTherapeutic use of avatar virtual fashionWhat gives avatar creation therapeutic value in the social metaverse.\n  Product innovationProduct innovation researchA design solution for a bra for women with large breasts."
-  },
-  {
-    "objectID": "apparel.html#behind-the-work",
-    "href": "apparel.html#behind-the-work",
-    "title": "Apparel",
-    "section": "Behind the work",
-    "text": "Behind the work\n\nProduct development & textile design\n\n\nRoxie + Harper · Graphic Design Intern\nJuly – Dec 2020, remote. Developed trend-informed artwork and textile graphics from concept to production: production-ready files with size specs, Pantone colors, separations, placement and seamless repeats. Built technical flats, garment mockups and full tech packs with measurements, construction, trim and fabric details, plus mood boards and presentation decks.\n\n\nDulce Bestia · Textile design\nFreelance textile design for an independent label, from pattern concept to final artwork.\n\n\n\n\nCustom apparel, run as a business\n\nCo-owner · customized apparel, shoes and handmade products (March 2021 – present)\nCo-manage storefronts across Etsy, Shopify, TikTok Shop, Amazon, eBay, Poshmark, OfferUp, Facebook Marketplace and pop-up shops. I handle product development and creative direction for customized apparel and shoes, product photography and SEO-focused listings, pricing, inventory, sourcing and fulfillment, and run paid ads, social promotions and live-selling sessions while tracking traffic, conversion and sales.\n\n\n\nDesign Custom artwork per order\n\n\nProduce Sourcing, printing, painting\n\n\nList Photography + SEO copy\n\n\nPromote Ads, social, live selling\n\n\nMeasure Traffic, conversion, sales\n\n\n\n\nInternational Apparel Management\nGraduate coursework at Cal Poly Pomona in apparel consumer behavior, market research, fashion brand development, omnichannel communications, global industry dynamics and supply-chain management, before I switched to the M.S. in Digital Marketing & Analytics.\nThe same questions drive my analytics work: the Sephora review study and the Nike campaign dashboard both look at how fashion and beauty shoppers respond to products."
+    "objectID": "marketing.html#digital-marketing",
+    "href": "marketing.html#digital-marketing",
+    "title": "Marketing",
+    "section": "Digital Marketing",
+    "text": "Digital Marketing\nI work where creative meets performance: picking channels with data, directing creative that can be tested, and planning campaigns a small team can actually run.\n\nStrategy\n\n  Case · Consumer psychologyHot Wheels Hits the Road to Reach Its FansBrand community, nostalgia and a 2 × 2 experiment to win kids back from screens.\n  GA4 · Channel strategyWhere should the holiday budget go?Paid search converted at less than half the rate of organic; partner referrals did best.\n  Social · CampaignSocial media strategy for a nonprofitChannel audit, SWOT, content pillars and a Giving Tuesday campaign for TRI.\n\n\n\nCreative\n\n  Creative direction · AI videoAI & CGI creative for a D2C beauty brandDirecting the Diva fragrance launch films and performance ad hooks for Just Herbs.\n  Design3D glass seriesTwelve compositions in one visual system, built for social and campaign tiles."
   },
   {
     "objectID": "writing.html",
@@ -518,34 +504,6 @@
     "text": "Limitations\n\nRevenue in the public sample is obfuscated by Google, so dollar values show direction, not real sales.\nSource and medium come from the first event in a session that carries them. 34,360 session fragments had none, mostly sessions split across midnight or the month boundary.\nOne month, one store, last-touch-within-session logic. A real budget decision would add cost data and a multi-touch view."
   },
   {
-    "objectID": "marketing-analytics.html",
-    "href": "marketing-analytics.html",
-    "title": "Marketing Analytics",
-    "section": "",
-    "text": "Marketing AnalyticsEconometrics, forecasting, SQL, dashboards and research\nEvery project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so the numbers can be rerun."
-  },
-  {
-    "objectID": "marketing-analytics.html#analysis-reports",
-    "href": "marketing-analytics.html#analysis-reports",
-    "title": "Marketing Analytics",
-    "section": "Analysis & reports",
-    "text": "Analysis & reports\n\n  R · EconometricsSephora: what makes a beauty product popular?Rating, price, brand tier and size across 8,216 products. Small sizes and ratings win.\n  R · ForecastingWalmart: do macro variables improve forecasts?ARIMA beat ARIMAX: CPI, unemployment and fuel prices added error, not accuracy.\n  R · Reproducible reportSephora review drivers, extendedA reproducible report with codebook: review volume peaks near 4 stars.\n  SQL · BigQueryFinding the leak in an e-commerce funnelEight BigQuery queries on raw GA4 data; 69% leave before adding to cart.\n  R · SEMDo great employees drive member satisfaction?Two-step SEM in lavaan on a credit union member survey.\n  R · Machine learningWhat makes a Disney Princess popular?300 entries, 36 features: box office, merchandise and social engagement."
-  },
-  {
-    "objectID": "marketing-analytics.html#dashboards",
-    "href": "marketing-analytics.html#dashboards",
-    "title": "Marketing Analytics",
-    "section": "Dashboards",
-    "text": "Dashboards\n\n  TableauNike digital campaign performanceROI, CAC and conversions across $27.5M in spend and five campaigns.\n  TableauMeridian CloudOps: where the pipeline leaksPaid Digital spent $3.0M for $1.3M; Partner Referral spent $622K for $4.5M."
-  },
-  {
-    "objectID": "marketing-analytics.html#research",
-    "href": "marketing-analytics.html#research",
-    "title": "Marketing Analytics",
-    "section": "Research",
-    "text": "Research\n\n  Capstone · Meta-analysisDoes personalization actually work?Capstone: reproducing a 2026 Journal of Marketing meta-analysis.\n  Reveal.jsBeauty reviews deckA Reveal.js presentation of the extended Sephora analysis."
-  },
-  {
     "objectID": "projects/dm/hot-wheels-case/index.html",
     "href": "projects/dm/hot-wheels-case/index.html",
     "title": "Hot Wheels Hits the Road to Reach Its Fans",
@@ -854,25 +812,39 @@
     "text": "Certifications\nGoogle Analytics Certification, plus Dive Deeper Into GA4 Data and Reports, Use GA4 with Other Tools and Data Sources, and Manage GA4 Data and Learn to Read Reports (Google Digital Academy) · Google Ads AI-Powered Performance Ads · HubSpot Inbound Marketing, Digital Advertising and Email Marketing · DataCamp Introduction to SQL, Intermediate SQL and Introduction to BigQuery · LinkedIn Learning: Complete Guide to R (Wrangling, Visualizing, and Modeling Data), Excel PivotTables and PivotCharts"
   },
   {
-    "objectID": "digital-marketing.html",
-    "href": "digital-marketing.html",
-    "title": "Digital Marketing",
+    "objectID": "apparel.html",
+    "href": "apparel.html",
+    "title": "Apparel",
     "section": "",
-    "text": "Digital MarketingChannel strategy, creative direction and social campaigns\nI work where creative meets performance: picking channels with data, directing creative that can be tested, and planning campaigns a small team can actually run."
+    "text": "ApparelFashion business, textile design and apparel consumer research\nFashion is where my design and analytics paths meet. I studied International Apparel Management before moving into the Digital Marketing & Analytics program, I’ve produced textile graphics and tech packs for brands, and I co-run stores that sell customized apparel and shoes."
   },
   {
-    "objectID": "digital-marketing.html#strategy",
-    "href": "digital-marketing.html#strategy",
-    "title": "Digital Marketing",
-    "section": "Strategy",
-    "text": "Strategy\n\n  Case · Consumer psychologyHot Wheels Hits the Road to Reach Its FansBrand community, nostalgia and a 2 × 2 experiment to win kids back from screens.\n  GA4 · Channel strategyWhere should the holiday budget go?Paid search converted at less than half the rate of organic; partner referrals did best.\n  Social · CampaignSocial media strategy for a nonprofitChannel audit, SWOT, content pillars and a Giving Tuesday campaign for TRI."
+    "objectID": "apparel.html#design-projects",
+    "href": "apparel.html#design-projects",
+    "title": "Apparel",
+    "section": "Design projects",
+    "text": "Design projects\n\n  Textile designRoxie + Harper textile graphicsTrend-led prints, production-ready repeats, technical flats and tech packs.\n  Product · E-commerceCustom apparel storesCustomized apparel and shoes sold across nine channels since 2021.\n  IllustrationSymK! character seriesThirteen fashion illustrations: outfits, prints and jewelry in one series.\n  Textile designDulce Bestia textile designFreelance pattern design for an independent label."
   },
   {
-    "objectID": "digital-marketing.html#creative",
-    "href": "digital-marketing.html#creative",
-    "title": "Digital Marketing",
-    "section": "Creative",
-    "text": "Creative\n\n  Creative direction · AI videoAI & CGI creative for a D2C beauty brandDirecting the Diva fragrance launch films and performance ad hooks for Just Herbs.\n  Design3D glass seriesTwelve compositions in one visual system, built for social and campaign tiles."
+    "objectID": "apparel.html#analysis-reports",
+    "href": "apparel.html#analysis-reports",
+    "title": "Apparel",
+    "section": "Analysis & reports",
+    "text": "Analysis & reports\n\n  TableauNike digital campaign performanceWhich campaigns, platforms and seasons drive return for a sportswear brand.\n  R · EconometricsSephora: what makes a beauty product popular?Ratings, price, brand tier and size across 8,216 products."
+  },
+  {
+    "objectID": "apparel.html#papers",
+    "href": "apparel.html#papers",
+    "title": "Apparel",
+    "section": "Papers",
+    "text": "Papers\n\n  Consumer researchWillingness to pay for customized apparelWhat motivates shoppers to pay more for personalized products.\n  CSU ScholarWorksAvatar fashion playDressing an avatar as leisure, and what it gives back to the real self.\n  Research paperTherapeutic use of avatar virtual fashionWhat gives avatar creation therapeutic value in the social metaverse.\n  Product innovationProduct innovation researchA design solution for a bra for women with large breasts."
+  },
+  {
+    "objectID": "apparel.html#behind-the-work",
+    "href": "apparel.html#behind-the-work",
+    "title": "Apparel",
+    "section": "Behind the work",
+    "text": "Behind the work\n\nProduct development & textile design\n\n\nRoxie + Harper · Graphic Design Intern\nJuly – Dec 2020, remote. Developed trend-informed artwork and textile graphics from concept to production: production-ready files with size specs, Pantone colors, separations, placement and seamless repeats. Built technical flats, garment mockups and full tech packs with measurements, construction, trim and fabric details, plus mood boards and presentation decks.\n\n\nDulce Bestia · Textile design\nFreelance textile design for an independent label, from pattern concept to final artwork.\n\n\n\n\nCustom apparel, run as a business\n\nCo-owner · customized apparel, shoes and handmade products (March 2021 – present)\nCo-manage storefronts across Etsy, Shopify, TikTok Shop, Amazon, eBay, Poshmark, OfferUp, Facebook Marketplace and pop-up shops. I handle product development and creative direction for customized apparel and shoes, product photography and SEO-focused listings, pricing, inventory, sourcing and fulfillment, and run paid ads, social promotions and live-selling sessions while tracking traffic, conversion and sales.\n\n\n\nDesign Custom artwork per order\n\n\nProduce Sourcing, printing, painting\n\n\nList Photography + SEO copy\n\n\nPromote Ads, social, live selling\n\n\nMeasure Traffic, conversion, sales\n\n\n\n\nInternational Apparel Management\nGraduate coursework at Cal Poly Pomona in apparel consumer behavior, market research, fashion brand development, omnichannel communications, global industry dynamics and supply-chain management, before I switched to the M.S. in Digital Marketing & Analytics.\nThe same questions drive my analytics work: the Sephora review study and the Nike campaign dashboard both look at how fashion and beauty shoppers respond to products."
   },
   {
     "objectID": "index.html",

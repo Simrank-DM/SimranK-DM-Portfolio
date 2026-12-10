@@ -22,7 +22,7 @@ image: images/social-card.png
       <div><i class="bi bi-compass"></i><b>Strategy</b><small>Channels, budgets, launches</small></div>
     </div>
     <div class="actions">
-      <a class="btn-berry" href="marketing-analytics.html">See my analytics work</a>
+      <a class="btn-berry" href="marketing.html#marketing-analytics">See my analytics work</a>
       <a class="btn-ghost" href="resume.html">Resume</a>
       <a class="btn-ghost" href="presentation.html">Watch the deck</a>
     </div>
@@ -76,8 +76,8 @@ image: images/social-card.png
   <section class="b-card s12 explore">
     <h3>Explore my work</h3>
     <div class="tiles6">
-      <a class="tile" href="marketing-analytics.html"><img src="images/design/prismatic-split-sphere-sm.jpg" alt=""><span><b>Marketing Analytics</b><small>8 projects · R, SQL, Tableau</small></span></a>
-      <a class="tile" href="digital-marketing.html"><img src="images/design/royal-chrome-star-blush-torus-sm.jpg" alt=""><span><b>Digital Marketing</b><small>GA4 strategy · creative · social</small></span></a>
+      <a class="tile" href="marketing.html#marketing-analytics"><img src="images/design/prismatic-split-sphere-sm.jpg" alt=""><span><b>Marketing Analytics</b><small>8 projects · R, SQL, Tableau</small></span></a>
+      <a class="tile" href="marketing.html#digital-marketing"><img src="images/design/royal-chrome-star-blush-torus-sm.jpg" alt=""><span><b>Digital Marketing</b><small>GA4 strategy · creative · social</small></span></a>
       <a class="tile" href="design.html"><img src="images/design/pink-diamond-powder-blue-arcs-sm.jpg" alt=""><span><b>Design</b><small>3D series · brand work</small></span></a>
       <a class="tile" href="apparel.html"><img src="images/design/pastel-glass-totem-sm.jpg" alt=""><span><b>Apparel</b><small>Textiles · tech packs · research</small></span></a>
       <a class="tile" href="illustration.html"><img src="images/illustration/twilight-violet-sm.jpg" alt="" style="background:#fff;object-fit:contain"><span><b>Illustration</b><small>SymK! series · merch · invites</small></span></a>
@@ -86,7 +86,7 @@ image: images/social-card.png
   </section>
 
   <section class="b-card s8">
-    <h3>Featured work <a href="marketing-analytics.html">All projects →</a></h3>
+    <h3>Featured work <a href="marketing.html">All projects →</a></h3>
     <div class="proj-row">
       <a class="proj" href="projects/ma/sephora-reviews/index.html"><img src="images/thumbs/sephora.png" alt="Chart from the Sephora review model"><b>What drives review volume at Sephora?</b><span>R · Econometrics</span></a>
       <a class="proj" href="projects/ma/meridian-tableau/index.html"><img src="images/thumbs/meridian.png" alt="Meridian pipeline dashboard summary"><b>Where the pipeline leaks</b><span>Tableau · Budget allocation</span></a>

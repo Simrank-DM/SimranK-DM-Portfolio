@@ -533,3 +533,12 @@ body:has(.cat-banner) #title-block-header { display: none; }
 .pcard .pimg { background: #fff; }
 .pcard .pimg img[src*="thumbs/"][src$=".png"] { object-fit: contain; padding: 14px !important; }
 .pgrid.g3 .pcard { aspect-ratio: 16/10; }
+
+/* ---- Marketing: two tabs in one page ---- */
+.mk-tabs { display: flex; gap: 8px; margin: 1.2rem 0 .4rem; padding: 6px; background: #fff; border-radius: 999px; box-shadow: 0 10px 28px #1E0A3812; width: fit-content; max-width: 100%; position: sticky; top: 12px; z-index: 5; }
+.mk-tabs button { border: 0; background: transparent; color: $deep; font: 600 .98rem/1 "Inter Tight", Inter, sans-serif; padding: .8rem 1.3rem; border-radius: 999px; cursor: pointer; display: inline-flex; gap: .5rem; align-items: center; white-space: nowrap; }
+.mk-tabs button:hover { background: #F1ECF7; }
+.mk-tabs button[aria-selected="true"] { background: $deep; color: #fff; }
+.mk-panel > h2.mk-h { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0; padding: 0; border: 0; }
+@media (max-width: 520px) { .mk-tabs { width: 100%; } .mk-tabs button { flex: 1; justify-content: center; padding: .75rem .6rem; font-size: .9rem; } }
+@media (max-width: 520px) { .mk-tabs button i { display: none; } .mk-tabs button { font-size: .86rem; padding: .7rem .4rem; } }

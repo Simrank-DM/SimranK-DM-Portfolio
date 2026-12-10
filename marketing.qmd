@@ -1,17 +1,29 @@
 ---
-title: "Marketing Analytics"
-subtitle: "Econometrics, forecasting, SQL, dashboards and research"
-description: "Marketing analytics projects by Simran Kaur: Sephora econometrics, Walmart sales forecasting, GA4 BigQuery SQL, Nike and Meridian Tableau dashboards, credit union SEM, Disney Princess analysis and a reproduced meta-analysis."
+title: "Marketing"
+subtitle: "Marketing analytics and digital marketing"
+description: "Marketing projects by Simran Kaur. Marketing Analytics: Sephora econometrics, Walmart forecasting, GA4 BigQuery SQL, Nike and Meridian Tableau dashboards, SEM, Disney Princess analysis and a capstone meta-analysis. Digital Marketing: Hot Wheels case, GA4 channel strategy, nonprofit social strategy and AI/CGI creative."
 page-layout: full
 ---
 
 ```{=html}
-<div class="cat-banner"><img src="images/banner-ma.jpg" alt=""><div class="cat-over"><div class="cat-title" role="heading" aria-level="1">Marketing Analytics</div><p>Econometrics, forecasting, SQL, dashboards and research</p></div></div>
+<div class="cat-banner"><img src="images/banner-ma.jpg" alt=""><div class="cat-over"><div class="cat-title" role="heading" aria-level="1">Marketing</div><p>The numbers and the creative, in one place</p></div></div>
 ```
+
+Analytics and digital marketing are two halves of the same job for me: one finds what's working, the other makes the next thing to test.
+
+```{=html}
+<div class="mk-tabs" role="tablist" aria-label="Marketing sections">
+  <button role="tab" data-tab="marketing-analytics"><i class="bi bi-graph-up-arrow"></i> Marketing Analytics</button>
+  <button role="tab" data-tab="digital-marketing"><i class="bi bi-megaphone"></i> Digital Marketing</button>
+</div>
+```
+
+::: {#marketing-analytics .mk-panel role="tabpanel"}
+## Marketing Analytics {.mk-h}
 
 Every project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so the numbers can be rerun.
 
-## Analysis & reports
+### Analysis & reports
 
 ```{=html}
 <div class="pgrid g3">
@@ -24,7 +36,7 @@ Every project here starts with a business question and ends with a recommendatio
 </div>
 ```
 
-## Dashboards
+### Dashboards
 
 ```{=html}
 <div class="pgrid">
@@ -33,7 +45,7 @@ Every project here starts with a business question and ends with a recommendatio
 </div>
 ```
 
-## Research
+### Research
 
 ```{=html}
 <div class="pgrid">
@@ -41,4 +53,46 @@ Every project here starts with a business question and ends with a recommendatio
   <a class="pcard" href="presentation.html"><div class="pimg"><img src="images/thumbs/sephora.png" alt="Beauty reviews deck" loading="lazy"></div><div class="pbody"><span class="ptag">Reveal.js</span><b>Beauty reviews deck</b><p>A Reveal.js presentation of the extended Sephora analysis.</p></div></a>
 </div>
 ```
+:::
 
+::: {#digital-marketing .mk-panel role="tabpanel"}
+## Digital Marketing {.mk-h}
+
+I work where creative meets performance: picking channels with data, directing creative that can be tested, and planning campaigns a small team can actually run.
+
+### Strategy
+
+```{=html}
+<div class="pgrid g3">
+  <a class="pcard" href="projects/dm/hot-wheels-case/index.html"><div class="pimg"><img src="images/thumbs/hot-wheels.jpg" alt="Hot Wheels Hits the Road to Reach Its Fans" loading="lazy"></div><div class="pbody"><span class="ptag">Case · Consumer psychology</span><b>Hot Wheels Hits the Road to Reach Its Fans</b><p>Brand community, nostalgia and a 2 × 2 experiment to win kids back from screens.</p></div></a>
+  <a class="pcard" href="projects/dm/ga4-channel-strategy/index.html"><div class="pimg"><img src="images/thumbs/ga4-channels.png" alt="Where should the holiday budget go?" loading="lazy"></div><div class="pbody"><span class="ptag">GA4 · Channel strategy</span><b>Where should the holiday budget go?</b><p>Paid search converted at less than half the rate of organic; partner referrals did best.</p></div></a>
+  <a class="pcard" href="projects/dm/tri-social-strategy/index.html"><div class="pimg"><img src="images/thumbs/tri.png" alt="Social media strategy for a nonprofit" loading="lazy"></div><div class="pbody"><span class="ptag">Social · Campaign</span><b>Social media strategy for a nonprofit</b><p>Channel audit, SWOT, content pillars and a Giving Tuesday campaign for TRI.</p></div></a>
+</div>
+```
+
+### Creative
+
+```{=html}
+<div class="pgrid">
+  <a class="pcard" href="projects/dm/ai-cgi-creative/index.html"><div class="pimg"><img src="images/thumbs/ai-cgi.png" alt="AI & CGI creative for a D2C beauty brand" loading="lazy"></div><div class="pbody"><span class="ptag">Creative direction · AI video</span><b>AI & CGI creative for a D2C beauty brand</b><p>Directing the Diva fragrance launch films and performance ad hooks for Just Herbs.</p></div></a>
+  <a class="pcard" href="design.html"><div class="pimg"><img src="images/design/pink-diamond-powder-blue-arcs-sm.jpg" alt="3D glass series" loading="lazy"></div><div class="pbody"><span class="ptag">Design</span><b>3D glass series</b><p>Twelve compositions in one visual system, built for social and campaign tiles.</p></div></a>
+</div>
+```
+:::
+
+```{=html}
+<script>
+{
+  const tabs=[...document.querySelectorAll('.mk-tabs [data-tab]')], panels=[...document.querySelectorAll('.mk-panel')];
+  const show=(id,push)=>{
+    if(!panels.some(p=>p.id===id)) id=panels[0].id;
+    panels.forEach(p=>p.hidden=p.id!==id);
+    tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.tab===id));
+    if(push) history.replaceState(null,'','#'+id);
+  };
+  tabs.forEach(t=>t.onclick=()=>show(t.dataset.tab,true));
+  show(location.hash.slice(1),false);
+  addEventListener('hashchange',()=>show(location.hash.slice(1),false));
+}
+</script>
+```
