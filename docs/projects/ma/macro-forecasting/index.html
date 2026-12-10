@@ -7,9 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2026-05-20">
-<meta name="description" content="A market forecasting project testing whether adding macroeconomic predictors improves sales forecasts over univariate ARIMA and benchmark models.">
+<meta name="description" content="IBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.">
 
-<title>Do Macroeconomic Variables Improve Forecast Accuracy? – Simran Kaur</title>
+<title>Do Macroeconomic Variables Improve Walmart’s Sales Forecasts? – Simran Kaur</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-549806ee2085284f45b00abea8c6df48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-a8e7a1493beb2b719567be9d0c326749.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-27173f89392f0c12ec421f1fad545eb7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,24 +73,24 @@ ul.task-list li input[type="checkbox"] {
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Instrument+Serif:ital@1&amp;display=swap" rel="stylesheet">
 
 
-<meta property="og:title" content="Do Macroeconomic Variables Improve Forecast Accuracy? – Simran Kaur">
-<meta property="og:description" content="A market forecasting project testing whether adding macroeconomic predictors improves sales forecasts over univariate ARIMA and benchmark models.">
+<meta property="og:title" content="Do Macroeconomic Variables Improve Walmart’s Sales Forecasts? – Simran Kaur">
+<meta property="og:description" content="IBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.">
 <meta property="og:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/images/thumbs/macro.png">
 <meta property="og:site_name" content="Simran Kaur | Marketing Analytics Portfolio">
 <meta property="og:locale" content="en_US">
 <meta property="og:image:height" content="750">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:alt" content="Forecast comparison graphic">
-<meta name="twitter:title" content="Do Macroeconomic Variables Improve Forecast Accuracy? – Simran Kaur">
-<meta name="twitter:description" content="A market forecasting project testing whether adding macroeconomic predictors improves sales forecasts over univariate ARIMA and benchmark models.">
+<meta property="og:image:alt" content="Model comparison table from the Walmart forecasting deck">
+<meta name="twitter:title" content="Do Macroeconomic Variables Improve Walmart’s Sales Forecasts? – Simran Kaur">
+<meta name="twitter:description" content="IBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.">
 <meta name="twitter:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/images/thumbs/macro.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image-height" content="750">
 <meta name="twitter:image-width" content="1200">
-<meta name="twitter:image:alt" content="Forecast comparison graphic">
+<meta name="twitter:image:alt" content="Model comparison table from the Walmart forecasting deck">
 </head>
 
-<body class="nav-fixed fullcontent">
+<body class="floating nav-fixed">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -193,26 +193,42 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-question" id="toc-the-question" class="nav-link active" data-scroll-target="#the-question">The question</a></li>
+  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data">The data</a></li>
+  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
+  <li><a href="#what-it-means-for-managers" id="toc-what-it-means-for-managers" class="nav-link" data-scroll-target="#what-it-means-for-managers">What it means for managers</a></li>
+  <li><a href="#the-deck" id="toc-the-deck" class="nav-link" data-scroll-target="#the-deck">The deck</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Do Macroeconomic Variables Improve Forecast Accuracy?</h1>
-<p class="subtitle lead">Time-series forecasting in R with the fpp3 ecosystem</p>
+<h1 class="title">Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?</h1>
+<p class="subtitle lead">Weekly sales forecasting for 45 Walmart stores: Seasonal Naïve, ETS, ARIMA and ARIMAX compared</p>
   <div class="quarto-categories">
     <div class="quarto-category">R</div>
     <div class="quarto-category">Forecasting</div>
     <div class="quarto-category">ARIMA</div>
-    <div class="quarto-category">fpp3</div>
+    <div class="quarto-category">Retail</div>
   </div>
   </div>
 
 <div>
   <div class="description">
-    A market forecasting project testing whether adding macroeconomic predictors improves sales forecasts over univariate ARIMA and benchmark models.
+    IBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.
   </div>
 </div>
 
@@ -238,49 +254,173 @@ ul.task-list li input[type="checkbox"] {
 <div class="facts">
 <section id="course" class="level5 fact">
 <h5 class="anchored" data-anchor-id="course">Course</h5>
-<p>IBM 6520 Market Forecasting</p>
+<p>IBM 6520 Market Forecasting (group project)</p>
 </section>
 <section id="tools" class="level5 fact">
 <h5 class="anchored" data-anchor-id="tools">Tools</h5>
 <p>R · fpp3 · fable</p>
 </section>
-<section id="methods" class="level5 fact">
-<h5 class="anchored" data-anchor-id="methods">Methods</h5>
-<p>ARIMA/SARIMA · regression with ARIMA errors · benchmarks</p>
+<section id="data" class="level5 fact">
+<h5 class="anchored" data-anchor-id="data">Data</h5>
+<p>Walmart store sales, Kaggle · 45 stores, 2010–2012</p>
 </section>
 <section id="audience" class="level5 fact">
 <h5 class="anchored" data-anchor-id="audience">Audience</h5>
-<p>Planning and marketing managers</p>
+<p>Retail planning, supply chain and marketing managers</p>
 </section>
 </div>
 <section id="the-question" class="level2">
 <h2 class="anchored" data-anchor-id="the-question">The question</h2>
-<p>Forecasters often add macroeconomic indicators to a model on the assumption that more information means better forecasts. This project tests that assumption: do macro variables actually lower forecast error out of sample, or do they add noise?</p>
+<p>Retailers like Walmart see demand swing with seasons, promotions and the economy. Most forecasting models lean on past sales alone, and we wanted to know whether that leaves accuracy on the table. <strong>Do macroeconomic indicators such as CPI, unemployment and fuel price improve the accuracy of forecasting Walmart’s weekly sales?</strong></p>
+</section>
+<section id="the-data" class="level2">
+<h2 class="anchored" data-anchor-id="the-data">The data</h2>
+<div class="grid-4" style="margin:1.2rem 0">
+  <div class="card-soft stat"><span class="num">45</span><span class="lbl">U.S. stores</span></div>
+  <div class="card-soft stat"><span class="num">3 yrs</span><span class="lbl">weekly sales, 2010–2012</span></div>
+  <div class="card-soft stat"><span class="num">8</span><span class="lbl">variables</span></div>
+  <div class="card-soft stat"><span class="num">4</span><span class="lbl">holidays: Super Bowl, Labor Day, Thanksgiving, Christmas</span></div>
+</div>
+<p>The dataset includes weekly sales, store, department, date and a holiday flag, plus temperature, fuel price, CPI, unemployment, store size and markdowns.</p>
 </section>
 <section id="approach" class="level2">
 <h2 class="anchored" data-anchor-id="approach">Approach</h2>
 <div class="flow">
 <div class="step">
-<p><strong>Explore</strong> Plots, STL decomposition, ACF</p>
+<p><strong>Prepare</strong> Clean, check missing values, aggregate</p>
 </div>
 <div class="step">
-<p><strong>Benchmark</strong> Naïve, seasonal naïve, drift</p>
+<p><strong>Explore</strong> Trend, seasonality, holiday spikes, STL, ACF</p>
 </div>
 <div class="step">
-<p><strong>Univariate</strong> ARIMA / SARIMA</p>
+<p><strong>Forecast</strong> Seasonal Naïve, ETS, ARIMA, ARIMAX</p>
 </div>
 <div class="step">
-<p><strong>Add macro</strong> Regression with ARIMA errors</p>
+<p><strong>Evaluate</strong> RMSE, MAE, MAPE, AIC, BIC</p>
 </div>
 <div class="step out">
-<p><strong>Compare</strong> Out-of-sample accuracy</p>
+<p><strong>Interpret</strong> Inventory, staffing, timing</p>
 </div>
 </div>
 </section>
-<section id="why-it-matters" class="level2">
-<h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
-<p>A forecast is only as useful as its accuracy on data it hasn’t seen. Comparing every model against simple benchmarks on a held-out test set keeps the team from paying for complexity that doesn’t improve the plan.</p>
-<p><a href="https://www.canva.com/design/DAHJOfEldVg/3sLCCOhdr1fLUXM3SU_NEw/view">Project presentation (Canva)</a></p>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
+<table class="caption-top table">
+<caption>Forecast accuracy on the test period.</caption>
+<colgroup>
+<col style="width: 11%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th style="text-align: right;">RMSE</th>
+<th style="text-align: right;">MAE</th>
+<th style="text-align: right;">MAPE</th>
+<th style="text-align: right;">AIC</th>
+<th style="text-align: right;">BIC</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Seasonal Naïve</td>
+<td style="text-align: right;">3.52M</td>
+<td style="text-align: right;">3.21M</td>
+<td style="text-align: right;">7.01%</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">–</td>
+<td>Weak baseline</td>
+</tr>
+<tr class="even">
+<td>ETS</td>
+<td style="text-align: right;">3.11M</td>
+<td style="text-align: right;">2.77M</td>
+<td style="text-align: right;">6.06%</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">–</td>
+<td>Slight improvement</td>
+</tr>
+<tr class="odd">
+<td><strong>ARIMA</strong></td>
+<td style="text-align: right;"><strong>1.17M</strong></td>
+<td style="text-align: right;"><strong>0.95M</strong></td>
+<td style="text-align: right;"><strong>2.04%</strong></td>
+<td style="text-align: right;"><strong>2236</strong></td>
+<td style="text-align: right;"><strong>2243</strong></td>
+<td><strong>Best overall</strong></td>
+</tr>
+<tr class="even">
+<td>ARIMAX (+ macro)</td>
+<td style="text-align: right;">2.52M</td>
+<td style="text-align: right;">2.18M</td>
+<td style="text-align: right;">4.76%</td>
+<td style="text-align: right;">4175</td>
+<td style="text-align: right;">4195</td>
+<td>More complex, less accurate</td>
+</tr>
+</tbody>
+</table>
+<div class="grid-3">
+<div class="insight">
+<p><strong>ARIMA wins</strong> Lowest error on every measure (2.04% MAPE) with the best balance of accuracy and simplicity.</p>
+</div>
+<div class="insight">
+<p><strong>Macro variables didn’t help</strong> Adding CPI, unemployment and fuel price more than doubled the error and the model complexity.</p>
+</div>
+<div class="insight">
+<p><strong>History drives demand</strong> Strong yearly seasonality and holiday spikes explain weekly sales better than short-term economic shifts.</p>
+</div>
+</div>
+</section>
+<section id="what-it-means-for-managers" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-means-for-managers">What it means for managers</h2>
+<ul>
+<li><strong>Plan inventory, warehouse distribution and labor hours with ARIMA forecasts.</strong> Forecast accuracy feeds straight into inventory cost, labor efficiency and supply-chain performance.</li>
+<li><strong>Staff up before holiday peaks.</strong> Seasonal spikes are large and predictable, so logistics capacity and throughput should rise ahead of them.</li>
+<li><strong>Time marketing to the season.</strong> Shoppers don’t react to macro changes week to week, so campaign timing matters more than economic headlines.</li>
+<li><strong>Keep ARIMAX for the long view.</strong> Macro factors may show up over a year, so they still belong in annual financial planning, and regional managers should watch local conditions.</li>
+</ul>
+</section>
+<section id="the-deck" class="level2">
+<h2 class="anchored" data-anchor-id="the-deck">The deck</h2>
+<div class="deckview" id="dv-walmart">
+  <div class="dv-track" tabindex="0" aria-label="Walmart forecasting deck slides">
+    <figure class="figure"><img src="../../../images/decks/walmart/01.jpg" alt="Walmart forecasting deck, slide 1 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/02.jpg" alt="Walmart forecasting deck, slide 2 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/03.jpg" alt="Walmart forecasting deck, slide 3 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/04.jpg" alt="Walmart forecasting deck, slide 4 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/05.jpg" alt="Walmart forecasting deck, slide 5 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/06.jpg" alt="Walmart forecasting deck, slide 6 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/07.jpg" alt="Walmart forecasting deck, slide 7 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/08.jpg" alt="Walmart forecasting deck, slide 8 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/09.jpg" alt="Walmart forecasting deck, slide 9 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/10.jpg" alt="Walmart forecasting deck, slide 10 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/11.jpg" alt="Walmart forecasting deck, slide 11 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/12.jpg" alt="Walmart forecasting deck, slide 12 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/13.jpg" alt="Walmart forecasting deck, slide 13 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/14.jpg" alt="Walmart forecasting deck, slide 14 of 15" loading="lazy" class="figure-img"></figure>
+    <figure class="figure"><img src="../../../images/decks/walmart/15.jpg" alt="Walmart forecasting deck, slide 15 of 15" loading="lazy" class="figure-img"></figure>
+  </div>
+  <div class="dv-bar"><button class="dv-prev" aria-label="Previous slide">←</button><span class="dv-count">1 / 15</span><button class="dv-next" aria-label="Next slide">→</button></div>
+</div>
+<script>
+{
+  const root = document.getElementById('dv-walmart'), tr = root.querySelector('.dv-track'), figs = [...tr.children], cnt = root.querySelector('.dv-count');
+  const cur = () => Math.round(tr.scrollLeft / tr.clientWidth);
+  const go = i => tr.scrollTo({ left: Math.max(0, Math.min(figs.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+  root.querySelector('.dv-prev').onclick = () => go(cur() - 1);
+  root.querySelector('.dv-next').onclick = () => go(cur() + 1);
+  tr.addEventListener('scroll', () => { cnt.textContent = (cur() + 1) + ' / ' + figs.length; }, { passive: true });
+  tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur() - 1); } });
+}
+</script>
+<p><a href="https://www.canva.com/design/DAHJOfEldVg/3sLCCOhdr1fLUXM3SU_NEw/view">Open the original deck in Canva</a></p>
 
 
 </section>

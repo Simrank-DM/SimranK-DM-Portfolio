@@ -220,6 +220,54 @@ Online-only (`r pct(coef(m)[["online_onlyTRUE"]])`), limited edition (`r pct(coe
 - **One snapshot from 2020.** Prices and assortment have changed since then, and the scrape has no sales data.
 - R² is `r round(summary(m)$r.squared, 2)`. Brand awareness, advertising and launch date explain much of what's left.
 
+## The original course deck
+
+This page extends my IBM 6510 econometrics final. The original version modeled ln(reviews) on rating, log price, brand tier and size category for 8,216 products, and found rating the strongest predictor. Here is the deck I presented.
+
+```{=html}
+<div class="deckview" id="dv-sephora">
+  <div class="dv-track" tabindex="0" aria-label="IBM 6510 Sephora deck slides">
+    <figure><img src="../../../images/decks/sephora-ibm6510/01.jpg" alt="IBM 6510 Sephora deck, slide 1 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/02.jpg" alt="IBM 6510 Sephora deck, slide 2 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/03.jpg" alt="IBM 6510 Sephora deck, slide 3 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/04.jpg" alt="IBM 6510 Sephora deck, slide 4 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/05.jpg" alt="IBM 6510 Sephora deck, slide 5 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/06.jpg" alt="IBM 6510 Sephora deck, slide 6 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/07.jpg" alt="IBM 6510 Sephora deck, slide 7 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/08.jpg" alt="IBM 6510 Sephora deck, slide 8 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/09.jpg" alt="IBM 6510 Sephora deck, slide 9 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/10.jpg" alt="IBM 6510 Sephora deck, slide 10 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/11.jpg" alt="IBM 6510 Sephora deck, slide 11 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/12.jpg" alt="IBM 6510 Sephora deck, slide 12 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/13.jpg" alt="IBM 6510 Sephora deck, slide 13 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/14.jpg" alt="IBM 6510 Sephora deck, slide 14 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/15.jpg" alt="IBM 6510 Sephora deck, slide 15 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/16.jpg" alt="IBM 6510 Sephora deck, slide 16 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/17.jpg" alt="IBM 6510 Sephora deck, slide 17 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/18.jpg" alt="IBM 6510 Sephora deck, slide 18 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/19.jpg" alt="IBM 6510 Sephora deck, slide 19 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/20.jpg" alt="IBM 6510 Sephora deck, slide 20 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/21.jpg" alt="IBM 6510 Sephora deck, slide 21 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/22.jpg" alt="IBM 6510 Sephora deck, slide 22 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/23.jpg" alt="IBM 6510 Sephora deck, slide 23 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/24.jpg" alt="IBM 6510 Sephora deck, slide 24 of 25" loading="lazy"></figure>
+    <figure><img src="../../../images/decks/sephora-ibm6510/25.jpg" alt="IBM 6510 Sephora deck, slide 25 of 25" loading="lazy"></figure>
+  </div>
+  <div class="dv-bar"><button class="dv-prev" aria-label="Previous slide">←</button><span class="dv-count">1 / 25</span><button class="dv-next" aria-label="Next slide">→</button></div>
+</div>
+<script>
+{
+  const root = document.getElementById('dv-sephora'), tr = root.querySelector('.dv-track'), figs = [...tr.children], cnt = root.querySelector('.dv-count');
+  const cur = () => Math.round(tr.scrollLeft / tr.clientWidth);
+  const go = i => tr.scrollTo({ left: Math.max(0, Math.min(figs.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+  root.querySelector('.dv-prev').onclick = () => go(cur() - 1);
+  root.querySelector('.dv-next').onclick = () => go(cur() + 1);
+  tr.addEventListener('scroll', () => { cnt.textContent = (cur() + 1) + ' / ' + figs.length; }, { passive: true });
+  tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur() - 1); } });
+}
+</script>
+```
+
 ## Reproducibility
 
 Everything on this page renders from the raw CSV with `quarto render`. The cleaning script, this report and the [slide deck](../../../presentation.qmd) share the same code, so the numbers match across all three. This analysis extends my IBM 6510 econometrics final with a broader category mapping, a quadratic rating term and robust standard errors.

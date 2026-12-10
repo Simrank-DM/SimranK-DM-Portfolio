@@ -266,6 +266,13 @@
     "text": "Limitations\n\nTime on shelf is missing. Reviews pile up over time, and online-only and limited items are often newer or shorter-lived. Part of their gap may be exposure, not appeal.\nRating and review count affect each other. Few reviews produce extreme averages, so the rating terms describe a pattern, not a causal effect.\nOne snapshot from 2020. Prices and assortment have changed since then, and the scrape has no sales data.\nR² is 0.3. Brand awareness, advertising and launch date explain much of what’s left."
   },
   {
+    "objectID": "projects/ma/sephora-reviews/index.html#the-original-course-deck",
+    "href": "projects/ma/sephora-reviews/index.html#the-original-course-deck",
+    "title": "What Drives Review Volume at Sephora?",
+    "section": "The original course deck",
+    "text": "The original course deck\nThis page extends my IBM 6510 econometrics final. The original version modeled ln(reviews) on rating, log price, brand tier and size category for 8,216 products, and found rating the strongest predictor. Here is the deck I presented.\n\n  \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n  ←1 / 25→"
+  },
+  {
     "objectID": "projects/ma/sephora-reviews/index.html#reproducibility",
     "href": "projects/ma/sephora-reviews/index.html#reproducibility",
     "title": "What Drives Review Volume at Sephora?",
@@ -445,7 +452,7 @@
     "href": "marketing-analytics.html",
     "title": "Marketing Analytics",
     "section": "",
-    "text": "Every project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so anyone can rerun the numbers.\n\n\n8 projects: R, SQL, Tableau\n\n\nSQL BigQuery · GA4 export\n\n\n8,770 products modeled\n\n\n937 effect sizes reproduced\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives Review Volume at Sephora?\n\n\n\nR\n\n\nEconometrics\n\n\nBeauty retail\n\n\nReproducible report\n\n\n\nLog-linear regression on public Sephora product data: how rating, price, category and launch flags relate to the number of customer reviews a product earns.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDoes Personalization Actually Work? Reproducing a Meta-Analysis\n\n\n\nMeta-analysis\n\n\nReproducibility\n\n\nR\n\n\nCapstone\n\n\n\nAn interactive companion that explains, audits and reproduces Eisend et al. (2026), a Journal of Marketing meta-analysis of personalization in marketing communication, as…\n\n\n\n\n\n\n\n\n\n\n\n\n\nDo Great Employees Drive Member Satisfaction?\n\n\n\nR\n\n\nSEM\n\n\nlavaan\n\n\nSurvey research\n\n\n\nTwo-step SEM in R/lavaan on a credit union member survey: measurement model, structural paths, indirect effects and what they mean for management.\n\n\n\n\n\n\n\n\n\n\n\n\n\nFinding the Leak in an E-commerce Funnel with BigQuery SQL\n\n\n\nSQL\n\n\nBigQuery\n\n\nGA4\n\n\nFunnel analysis\n\n\n\nBigQuery SQL on the public GA4 e-commerce sample: purchase funnel, engagement, top pages and landing-page conversion using UNNEST, CTEs, window functions and joins.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDo Macroeconomic Variables Improve Forecast Accuracy?\n\n\n\nR\n\n\nForecasting\n\n\nARIMA\n\n\nfpp3\n\n\n\nA market forecasting project testing whether adding macroeconomic predictors improves sales forecasts over univariate ARIMA and benchmark models.\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeridian CloudOps: Where the Pipeline Leaks\n\n\n\nTableau\n\n\nB2B\n\n\nBudget allocation\n\n\nChurn\n\n\n\nA B2B pipeline dashboard in Tableau: Paid Digital got the most budget but the lowest win rate (11.6%), Partner Referral the highest (38.7%), with $3.9M of pipeline at risk.\n\n\n\n\n\n\n\n\n\n\n\n\n\nNike Digital Campaign Performance Dashboard\n\n\n\nTableau\n\n\nDashboards\n\n\nCampaign analytics\n\n\n\nA Tableau dashboard of Nike digital marketing performance on a simulated dataset: $27.5M ad spend, $50.5M revenue, ROI and CAC by campaign, platform, region, device and…\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Makes a Disney Princess Popular?\n\n\n\nR\n\n\nRegression\n\n\nRandom forest\n\n\nEntertainment & merchandise\n\n\n\nAn R project linking box office, merchandise sales, critics and digital engagement (TikTok, Instagram, Google Trends) to Disney Princess popularity, using regression, random…\n\n\n\n\n\n\n\nNo matching items\n\n Back to top"
+    "text": "Every project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so anyone can rerun the numbers.\n\n\n8 projects: R, SQL, Tableau\n\n\nSQL BigQuery · GA4 export\n\n\n8,770 products modeled\n\n\n937 effect sizes reproduced\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives Review Volume at Sephora?\n\n\n\nR\n\n\nEconometrics\n\n\nBeauty retail\n\n\nReproducible report\n\n\n\nLog-linear regression on public Sephora product data: how rating, price, category and launch flags relate to the number of customer reviews a product earns.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDoes Personalization Actually Work? Reproducing a Meta-Analysis\n\n\n\nMeta-analysis\n\n\nReproducibility\n\n\nR\n\n\nCapstone\n\n\n\nAn interactive companion that explains, audits and reproduces Eisend et al. (2026), a Journal of Marketing meta-analysis of personalization in marketing communication, as…\n\n\n\n\n\n\n\n\n\n\n\n\n\nDo Great Employees Drive Member Satisfaction?\n\n\n\nR\n\n\nSEM\n\n\nlavaan\n\n\nSurvey research\n\n\n\nTwo-step SEM in R/lavaan on a credit union member survey: measurement model, structural paths, indirect effects and what they mean for management.\n\n\n\n\n\n\n\n\n\n\n\n\n\nFinding the Leak in an E-commerce Funnel with BigQuery SQL\n\n\n\nSQL\n\n\nBigQuery\n\n\nGA4\n\n\nFunnel analysis\n\n\n\nBigQuery SQL on the public GA4 e-commerce sample: purchase funnel, engagement, top pages and landing-page conversion using UNNEST, CTEs, window functions and joins.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDo Macroeconomic Variables Improve Walmart’s Sales Forecasts?\n\n\n\nR\n\n\nForecasting\n\n\nARIMA\n\n\nRetail\n\n\n\nIBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeridian CloudOps: Where the Pipeline Leaks\n\n\n\nTableau\n\n\nB2B\n\n\nBudget allocation\n\n\nChurn\n\n\n\nA B2B pipeline dashboard in Tableau: Paid Digital got the most budget but the lowest win rate (11.6%), Partner Referral the highest (38.7%), with $3.9M of pipeline at risk.\n\n\n\n\n\n\n\n\n\n\n\n\n\nNike Digital Campaign Performance Dashboard\n\n\n\nTableau\n\n\nDashboards\n\n\nCampaign analytics\n\n\n\nA Tableau dashboard of Nike digital marketing performance on a simulated dataset: $27.5M ad spend, $50.5M revenue, ROI and CAC by campaign, platform, region, device and…\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Makes a Disney Princess Popular?\n\n\n\nR\n\n\nRegression\n\n\nRandom forest\n\n\nEntertainment & merchandise\n\n\n\nAn R project linking box office, merchandise sales, critics and digital engagement (TikTok, Instagram, Google Trends) to Disney Princess popularity, using regression, random…\n\n\n\n\n\n\n\nNo matching items\n\n Back to top"
   },
   {
     "objectID": "projects/dm/ga4-channel-strategy/index.html",
@@ -590,30 +597,51 @@
   {
     "objectID": "projects/ma/macro-forecasting/index.html",
     "href": "projects/ma/macro-forecasting/index.html",
-    "title": "Do Macroeconomic Variables Improve Forecast Accuracy?",
+    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
     "section": "",
-    "text": "IBM 6520 Market Forecasting\n\n\n\nR · fpp3 · fable\n\n\n\nARIMA/SARIMA · regression with ARIMA errors · benchmarks\n\n\n\nPlanning and marketing managers"
+    "text": "IBM 6520 Market Forecasting (group project)\n\n\n\nR · fpp3 · fable\n\n\n\nWalmart store sales, Kaggle · 45 stores, 2010–2012\n\n\n\nRetail planning, supply chain and marketing managers"
   },
   {
     "objectID": "projects/ma/macro-forecasting/index.html#the-question",
     "href": "projects/ma/macro-forecasting/index.html#the-question",
-    "title": "Do Macroeconomic Variables Improve Forecast Accuracy?",
+    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
     "section": "The question",
-    "text": "The question\nForecasters often add macroeconomic indicators to a model on the assumption that more information means better forecasts. This project tests that assumption: do macro variables actually lower forecast error out of sample, or do they add noise?"
+    "text": "The question\nRetailers like Walmart see demand swing with seasons, promotions and the economy. Most forecasting models lean on past sales alone, and we wanted to know whether that leaves accuracy on the table. Do macroeconomic indicators such as CPI, unemployment and fuel price improve the accuracy of forecasting Walmart’s weekly sales?"
+  },
+  {
+    "objectID": "projects/ma/macro-forecasting/index.html#the-data",
+    "href": "projects/ma/macro-forecasting/index.html#the-data",
+    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
+    "section": "The data",
+    "text": "The data\n\n  45U.S. stores\n  3 yrsweekly sales, 2010–2012\n  8variables\n  4holidays: Super Bowl, Labor Day, Thanksgiving, Christmas\n\nThe dataset includes weekly sales, store, department, date and a holiday flag, plus temperature, fuel price, CPI, unemployment, store size and markdowns."
   },
   {
     "objectID": "projects/ma/macro-forecasting/index.html#approach",
     "href": "projects/ma/macro-forecasting/index.html#approach",
-    "title": "Do Macroeconomic Variables Improve Forecast Accuracy?",
+    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
     "section": "Approach",
-    "text": "Approach\n\n\nExplore Plots, STL decomposition, ACF\n\n\nBenchmark Naïve, seasonal naïve, drift\n\n\nUnivariate ARIMA / SARIMA\n\n\nAdd macro Regression with ARIMA errors\n\n\nCompare Out-of-sample accuracy"
+    "text": "Approach\n\n\nPrepare Clean, check missing values, aggregate\n\n\nExplore Trend, seasonality, holiday spikes, STL, ACF\n\n\nForecast Seasonal Naïve, ETS, ARIMA, ARIMAX\n\n\nEvaluate RMSE, MAE, MAPE, AIC, BIC\n\n\nInterpret Inventory, staffing, timing"
   },
   {
-    "objectID": "projects/ma/macro-forecasting/index.html#why-it-matters",
-    "href": "projects/ma/macro-forecasting/index.html#why-it-matters",
-    "title": "Do Macroeconomic Variables Improve Forecast Accuracy?",
-    "section": "Why it matters",
-    "text": "Why it matters\nA forecast is only as useful as its accuracy on data it hasn’t seen. Comparing every model against simple benchmarks on a held-out test set keeps the team from paying for complexity that doesn’t improve the plan.\nProject presentation (Canva)"
+    "objectID": "projects/ma/macro-forecasting/index.html#results",
+    "href": "projects/ma/macro-forecasting/index.html#results",
+    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
+    "section": "Results",
+    "text": "Results\n\nForecast accuracy on the test period.\n\n\n\n\n\n\n\n\n\n\n\nModel\nRMSE\nMAE\nMAPE\nAIC\nBIC\nVerdict\n\n\n\n\nSeasonal Naïve\n3.52M\n3.21M\n7.01%\n–\n–\nWeak baseline\n\n\nETS\n3.11M\n2.77M\n6.06%\n–\n–\nSlight improvement\n\n\nARIMA\n1.17M\n0.95M\n2.04%\n2236\n2243\nBest overall\n\n\nARIMAX (+ macro)\n2.52M\n2.18M\n4.76%\n4175\n4195\nMore complex, less accurate\n\n\n\n\n\nARIMA wins Lowest error on every measure (2.04% MAPE) with the best balance of accuracy and simplicity.\n\n\nMacro variables didn’t help Adding CPI, unemployment and fuel price more than doubled the error and the model complexity.\n\n\nHistory drives demand Strong yearly seasonality and holiday spikes explain weekly sales better than short-term economic shifts."
+  },
+  {
+    "objectID": "projects/ma/macro-forecasting/index.html#what-it-means-for-managers",
+    "href": "projects/ma/macro-forecasting/index.html#what-it-means-for-managers",
+    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
+    "section": "What it means for managers",
+    "text": "What it means for managers\n\nPlan inventory, warehouse distribution and labor hours with ARIMA forecasts. Forecast accuracy feeds straight into inventory cost, labor efficiency and supply-chain performance.\nStaff up before holiday peaks. Seasonal spikes are large and predictable, so logistics capacity and throughput should rise ahead of them.\nTime marketing to the season. Shoppers don’t react to macro changes week to week, so campaign timing matters more than economic headlines.\nKeep ARIMAX for the long view. Macro factors may show up over a year, so they still belong in annual financial planning, and regional managers should watch local conditions."
+  },
+  {
+    "objectID": "projects/ma/macro-forecasting/index.html#the-deck",
+    "href": "projects/ma/macro-forecasting/index.html#the-deck",
+    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
+    "section": "The deck",
+    "text": "The deck\n\n  \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n  ←1 / 15→\n\n\nOpen the original deck in Canva"
   },
   {
     "objectID": "projects/ma/nike-tableau/index.html",
