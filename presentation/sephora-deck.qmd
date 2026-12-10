@@ -1,9 +1,6 @@
 ---
-title: "Why Do Some Beauty Products Get All the Reviews?"
-subtitle: "Review-volume drivers across 8,770 Sephora products"
-author: "Simran Kaur · MS Digital Marketing & Analytics, Cal Poly Pomona"
-date: 2026-12-08
-date-format: long
+pagetitle: "Why Do Some Beauty Products Get All the Reviews? | Simran Kaur"
+description: "Reveal.js deck by Simran Kaur: review-volume drivers across 8,770 Sephora products."
 format:
   revealjs:
     theme: [default, deck-theme.scss]
@@ -31,7 +28,7 @@ format:
         @font-face { font-family: "Inter"; font-weight: 800; src: url("fonts/inter-latin-800-normal.woff2") format("woff2"); font-display: swap; }
         .reveal h2::after { background-image: url("assets/sparkles.svg"); }
         html .reveal-viewport { background: #F4E4F1 url("assets/holo.jpg") center / cover no-repeat; }
-        .reveal .slides > section.slide:not(.quarto-title-block) { background-image: url("assets/flower.svg"), url("assets/flower.svg"), radial-gradient(circle at 50% 100%, #F2A3BD99 0 230px, transparent 231px); background-repeat: no-repeat; background-size: 88px, 54px, 100% 100%; background-position: right 30px top 22px, left 26px bottom 70px, center bottom; }
+        .reveal .slides > section.slide:not(.quarto-title-block):not(.titleslide) { background-image: url("assets/flower.svg"), url("assets/flower.svg"), radial-gradient(circle at 50% 100%, #F2A3BD99 0 230px, transparent 231px); background-repeat: no-repeat; background-size: 88px, 54px, 100% 100%; background-position: right 30px top 22px, left 26px bottom 70px, center bottom; }
         .reveal .slides > section.quarto-title-block { background-image: url("assets/sparkles.svg"), url("assets/flower.svg"), url("assets/flower.svg"); background-repeat: no-repeat; background-size: 200px, 170px, 90px; background-position: right 120px top 0, right 60px bottom 0, right 300px center; }
         </style>
 resources:
@@ -64,6 +61,23 @@ theme_deck <- function(base = 20) theme_sim(base) +
         axis.text = element_text(colour = deck[["ink"]]))
 knitr::opts_chunk$set(dev = "png", dev.args = list(bg = "white"), fig.align = "center")
 ```
+
+## {.no-spark .titleslide}
+
+:::: {.columns}
+::: {.column width="47%"}
+[Why do some beauty products get all the reviews?]{.tt}
+
+[Review-volume drivers across `r comma(nrow(sephora))` Sephora products]{.tsub}
+
+[Simran Kaur · MS Digital Marketing & Analytics, Cal Poly Pomona]{.tauth}
+
+[December 8, 2026]{.tdate}
+:::
+::: {.column width="53%"}
+![](assets/title-banner.png){.tbanner fig-alt="Banner from my IBM 6510 Sephora deck: Sephora wordmark on black and white stripes with illustrated shoppers, compacts and flowers"}
+:::
+::::
 
 ## Introduction
 
