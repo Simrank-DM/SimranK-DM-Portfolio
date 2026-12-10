@@ -1,0 +1,63 @@
+---
+title: "The Curature"
+subtitle: "Brand identity and animated logo for my AI-powered design studio"
+description: "The Curature by Simran Kaur: logo, brand system and an animated logo reveal for an AI-powered design studio offering AI videos, branding, websites and design automation."
+date: 2026-12-10
+categories: [Brand identity, Logo design, Motion, AI video]
+image: ../../../images/thumbs/curature.jpg
+image-alt: "The Curature logo mark and wordmark"
+---
+
+```{=html}
+<figure class="vid-hero" style="margin:0 0 1.4rem"><video src="../../../images/video/curature-logo.mp4" poster="../../../images/video/curature-logo-poster.jpg" autoplay muted loop playsinline controls preload="metadata" style="width:100%;display:block;border-radius:22px;box-shadow:0 14px 36px #1E0A3830;background:#000" aria-label="The Curature animated logo reveal"></video><figcaption style="margin-top:.5rem;font-size:.85rem;opacity:.7">Logo reveal, 8 seconds.</figcaption></figure>
+```
+
+::: {.facts}
+::: {.fact}
+##### Project
+My own studio
+:::
+::: {.fact}
+##### Scope
+Logo · brand system · motion
+:::
+::: {.fact}
+##### Services
+AI videos · branding · websites · automation
+:::
+::: {.fact}
+##### Line
+"We create. AI elevates. You scale."
+:::
+:::
+
+## Why I built it
+
+The Curature is the studio I'm building around the work I already do: AI video, branding, websites and design automation for brands that want to move fast without looking generic. It needed an identity that felt like the future but still read clearly on a business card.
+
+## The wordmark
+
+![](../../../images/slides/curature/logo.jpg){.process-shot fig-alt="The Curature wordmark on black"}
+
+"CURATURE" is set in wide, rounded caps with "THE" spaced out above it. A few letters carry the brand: the C becomes the mark, a sphere sitting inside a curl of gradient with a four-point star beside it; the U picks up a pink glow with three dots stacked above it; the E is broken into three gradient bars. An orbit ring with a small planet loops around the middle of the word, which is the idea of the studio in one line: everything circling around one creative core.
+
+## The system
+
+![](../../../images/slides/curature/brand-board.jpg){.process-shot fig-alt="The Curature brand board: logo mark, variations, app icon, favicon, monochrome, badge, services, shape language, palette, typography and applications"}
+
+The brand board pulls everything into one place:
+
+- **Logo kit:** the C mark alone, a full lockup with "AI powered design studio," a compact version, an app icon, a favicon, monochrome versions and a round stamp.
+- **Shape language:** fluid ribbons, spheres, stars, overlapping rings and dot grids, tagged fluid, connected, intelligent and limitless.
+- **Color:** a full spectrum from violet and blue through green, yellow, orange and pink, grounded by black, greys and white.
+- **Type:** Space Grotesk, from light to bold.
+- **Applications:** business cards, a social tile, a phone screen and a tote.
+- **Services:** AI videos, branding, websites, design automation, social content and presentations, each with its own gradient icon.
+
+## The logo reveal
+
+The video opens on the logo floating over drifting smoke, then sparks gather, a burst of light hits the center of the word, and violet and teal smoke rolls in behind it before everything settles. I generated it in Adobe Firefly and kept refining the prompt until the details were right, down to where the star sits on the C. It's short enough to open a reel or sit on the homepage of the site.
+
+## What's next
+
+The website is in design in Figma now.

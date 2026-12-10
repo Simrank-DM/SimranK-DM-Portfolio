@@ -186,7 +186,7 @@
     "href": "design.html#projects",
     "title": "Design",
     "section": "Projects",
-    "text": "Projects\n\n  3D · Art direction3D Glass SeriesTwelve compositions in one glass and chrome visual system.\n  Logo · brand identityThe Petal VaultArched-window floral logo and collateral for a wedding florist.\n  Logo · mascotSlimzz BBQPig mascot logo, packaging and booth concepts for a BBQ brand.\n  CGI · Creative directionJust Herbs launch filmsAI-directed CGI films and storyboards for fragrance and lipstick.\n\n\n\nThe Curature\nLogo identity and an animated brand video for an AI-powered creative studio; website now in design in Figma.\n\n\nFORMOSI\nBrand identity, logo, motion intro, brand guidelines, a Figma website mockup and merchandise illustration for a new sub-brand.\n\n\nRoxie + Harper\nTrend-informed textile graphics, production-ready artwork with Pantone and repeats, technical flats and tech packs.\n\n\nFreelance clients\nDulce Bestia (textile design), Amber Living (branding), The Charcuterri Fella (brand identity and logo), Silverstone (jewelry photo retouching).\n\n\nIowa State University\nEditorial layouts, infographics, brochures and Instagram content for the Division of Student Affairs, within university brand standards.\n\n\nMore of my creative work lives at simrankcreative.com."
+    "text": "Projects\n\n  3D · Art direction3D Glass SeriesTwelve compositions in one glass and chrome visual system.\n  Logo · brand identityThe Petal VaultArched-window floral logo and collateral for a wedding florist.\n  Logo · mascotSlimzz BBQPig mascot logo, packaging and booth concepts for a BBQ brand.\n  Brand identity · MotionThe CuratureLogo, brand system and animated reveal for my AI design studio.\n  CGI · Creative directionJust Herbs launch filmsAI-directed CGI films and storyboards for fragrance and lipstick.\n\n\n\nFORMOSI\nBrand identity, logo, motion intro, brand guidelines, a Figma website mockup and merchandise illustration for a new sub-brand.\n\n\nRoxie + Harper\nTrend-informed textile graphics, production-ready artwork with Pantone and repeats, technical flats and tech packs.\n\n\nFreelance clients\nDulce Bestia (textile design), Amber Living (branding), The Charcuterri Fella (brand identity and logo), Silverstone (jewelry photo retouching).\n\n\nIowa State University\nEditorial layouts, infographics, brochures and Instagram content for the Division of Student Affairs, within university brand standards.\n\n\nMore of my creative work lives at simrankcreative.com."
   },
   {
     "objectID": "projects/ma/sephora-reviews/index.html",
@@ -1153,5 +1153,47 @@
     "title": "Silk Scarves",
     "section": "One square, a second product",
     "text": "One square, a second product\nThe last board takes the jewel print and turns it into a top. The square becomes a handkerchief-hem front on thin straps, with the scarf’s ends tied into a long bow at the back. I recolored the ground to golden yellow for this version so it reads as summer instead of evening. It’s the same artwork doing double duty, which is the kind of thinking I like in product development: one print, more than one thing to sell."
+  },
+  {
+    "objectID": "projects/design/curature/index.html",
+    "href": "projects/design/curature/index.html",
+    "title": "The Curature",
+    "section": "",
+    "text": "Logo reveal, 8 seconds."
+  },
+  {
+    "objectID": "projects/design/curature/index.html#why-i-built-it",
+    "href": "projects/design/curature/index.html#why-i-built-it",
+    "title": "The Curature",
+    "section": "Why I built it",
+    "text": "Why I built it\nThe Curature is the studio I’m building around the work I already do: AI video, branding, websites and design automation for brands that want to move fast without looking generic. It needed an identity that felt like the future but still read clearly on a business card."
+  },
+  {
+    "objectID": "projects/design/curature/index.html#the-wordmark",
+    "href": "projects/design/curature/index.html#the-wordmark",
+    "title": "The Curature",
+    "section": "The wordmark",
+    "text": "The wordmark\n\n“CURATURE” is set in wide, rounded caps with “THE” spaced out above it. A few letters carry the brand: the C becomes the mark, a sphere sitting inside a curl of gradient with a four-point star beside it; the U picks up a pink glow with three dots stacked above it; the E is broken into three gradient bars. An orbit ring with a small planet loops around the middle of the word, which is the idea of the studio in one line: everything circling around one creative core."
+  },
+  {
+    "objectID": "projects/design/curature/index.html#the-system",
+    "href": "projects/design/curature/index.html#the-system",
+    "title": "The Curature",
+    "section": "The system",
+    "text": "The system\n\nThe brand board pulls everything into one place:\n\nLogo kit: the C mark alone, a full lockup with “AI powered design studio,” a compact version, an app icon, a favicon, monochrome versions and a round stamp.\nShape language: fluid ribbons, spheres, stars, overlapping rings and dot grids, tagged fluid, connected, intelligent and limitless.\nColor: a full spectrum from violet and blue through green, yellow, orange and pink, grounded by black, greys and white.\nType: Space Grotesk, from light to bold.\nApplications: business cards, a social tile, a phone screen and a tote.\nServices: AI videos, branding, websites, design automation, social content and presentations, each with its own gradient icon."
+  },
+  {
+    "objectID": "projects/design/curature/index.html#the-logo-reveal",
+    "href": "projects/design/curature/index.html#the-logo-reveal",
+    "title": "The Curature",
+    "section": "The logo reveal",
+    "text": "The logo reveal\nThe video opens on the logo floating over drifting smoke, then sparks gather, a burst of light hits the center of the word, and violet and teal smoke rolls in behind it before everything settles. I generated it in Adobe Firefly and kept refining the prompt until the details were right, down to where the star sits on the C. It’s short enough to open a reel or sit on the homepage of the site."
+  },
+  {
+    "objectID": "projects/design/curature/index.html#whats-next",
+    "href": "projects/design/curature/index.html#whats-next",
+    "title": "The Curature",
+    "section": "What’s next",
+    "text": "What’s next\nThe website is in design in Figma now."
   }
 ]
