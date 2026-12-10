@@ -15,7 +15,7 @@ image: images/social-card.png
       <span class="hero-kicker">Creativity × Data × Strategy</span>
     </div>
     <div class="hero-title" role="heading" aria-level="1">Creative thinking. <em>Analytical</em> curiosity.</div>
-    <p>I'm Simran, a marketer who started as a designer and now works in data. I help fashion and beauty brands decide where to spend, what to launch and what to say, and I still direct the creative that comes out the other side.</p>
+    <p>I’m Simran Kaur, a creative thinker pursuing an M.S. in Digital Marketing &amp; Analytics at Cal Poly Pomona. With a background in apparel and design, I blend creativity, marketing strategy, data analytics, and AI to create meaningful experiences and turn insights into impactful ideas.</p>
     <div class="pillars">
       <div><i class="bi bi-palette"></i><b>Creativity</b><small>Brand design, AI video, illustration</small></div>
       <div><i class="bi bi-graph-up-arrow"></i><b>Data</b><small>GA4, SQL, R, Tableau</small></div>
