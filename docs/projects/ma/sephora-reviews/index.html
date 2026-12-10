@@ -319,33 +319,6 @@ window.Quarto = {
 </header>
 
 
-<style>
-@font-face { font-family: "AntonCover"; src: url("../../../presentation/fonts/anton-latin-400-normal.woff2") format("woff2"); font-display: swap; }
-body:has(.report-cover) #title-block-header { display: none; }
-.report-cover { position: relative; border-radius: 28px; overflow: hidden; margin: 0 0 1.6rem; padding: clamp(1.6rem, 4vw, 3.2rem); background: #F7EEF6 url("../../../presentation/assets/holo.jpg") center / cover; box-shadow: 0 14px 36px #1E0A381f; display: flex; flex-direction: column-reverse; gap: 1.2rem; }
-.report-cover .kicker { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #7A1F4E; margin-bottom: .8rem; }
-.report-cover .rc-title { font-family: "AntonCover", Impact, sans-serif; font-size: clamp(2.1rem, 4vw, 3.4rem); line-height: .98; color: #141014; text-transform: uppercase; letter-spacing: .005em; margin: 0; }
-.report-cover .rc-pill { display: inline-block; margin-top: 1rem; background: #7A1F4E; color: #fff; border-radius: 999px; padding: .45rem 1rem; font-size: .92rem; font-weight: 600; }
-.report-cover .rc-sub { margin: 1rem 0 0; color: #2b2330; font-size: 1rem; max-width: 60ch; }
-.report-cover .rc-meta { margin-top: 1.1rem; font-size: .88rem; color: #2b2330; }
-.report-cover .rc-meta b { font-weight: 700; }
-.report-cover .rc-tags { margin-top: .8rem; display: flex; flex-wrap: wrap; gap: .4rem; }
-.report-cover .rc-tags span { background: #ffffffb3; border: 1px solid #ffffff; border-radius: 999px; padding: .2rem .7rem; font-size: .78rem; font-weight: 600; color: #4b2a4a; }
-.report-cover .rc-art { width: min(100%, 560px); align-self: flex-end; }
-.report-cover .rc-art img { width: 100%; display: block; box-shadow: none !important; padding: 0 !important; border-radius: 0 !important; background: transparent !important; }
-@media (max-width: 860px) { .report-cover .rc-art { align-self: center; } }
-</style>
-<header class="report-cover">
-  <div>
-    <span class="kicker">Marketing Analytics</span>
-    <div class="rc-title" role="heading" aria-level="1">What drives review volume at Sephora?</div>
-    <span class="rc-pill">An econometric look at 8,770 beauty products</span>
-    <p class="rc-sub">How rating, price, category and launch flags relate to the number of customer reviews a product earns, with a full codebook and reproducible R code.</p>
-    <div class="rc-meta"><b>Simran Kaur</b> · MS Digital Marketing &amp; Analytics, Cal Poly Pomona · December 8, 2026</div>
-    <div class="rc-tags"><span>R</span><span>Econometrics</span><span>Beauty retail</span><span>Reproducible report</span></div>
-  </div>
-  <div class="rc-art"><img src="../../../presentation/assets/title-banner.png" alt="Sephora banner illustration with shoppers and beauty products"></div>
-</header>
 <div class="deck-intro" style="display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin:0 0 .6rem">
   <span style="font-weight:700;color:#340963">The slide deck for this study</span>
   <span><a class="btn-berry" href="../../../presentation/sephora-deck.html" target="_blank" rel="noopener">Open slides full screen ↗</a></span>
@@ -423,23 +396,23 @@ Table&nbsp;1: Codebook for the analysis dataset
 </figcaption>
 <div aria-describedby="tbl-codebook-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
-<div id="suwentobqx" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#suwentobqx table {
+<div id="spivbrdpey" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#spivbrdpey table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#suwentobqx thead, #suwentobqx tbody, #suwentobqx tfoot, #suwentobqx tr, #suwentobqx td, #suwentobqx th {
+#spivbrdpey thead, #spivbrdpey tbody, #spivbrdpey tfoot, #spivbrdpey tr, #spivbrdpey td, #spivbrdpey th {
   border-style: none;
 }
 
-#suwentobqx p {
+#spivbrdpey p {
   margin: 0;
   padding: 0;
 }
 
-#suwentobqx .gt_table {
+#spivbrdpey .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -465,12 +438,12 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-left-color: #D3D3D3;
 }
 
-#suwentobqx .gt_caption {
+#spivbrdpey .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#suwentobqx .gt_title {
+#spivbrdpey .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -482,7 +455,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-bottom-width: 0;
 }
 
-#suwentobqx .gt_subtitle {
+#spivbrdpey .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -494,7 +467,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-top-width: 0;
 }
 
-#suwentobqx .gt_heading {
+#spivbrdpey .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -506,13 +479,13 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-right-color: #D3D3D3;
 }
 
-#suwentobqx .gt_bottom_border {
+#spivbrdpey .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#suwentobqx .gt_col_headings {
+#spivbrdpey .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -527,7 +500,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-right-color: #D3D3D3;
 }
 
-#suwentobqx .gt_col_heading {
+#spivbrdpey .gt_col_heading {
   color: #FFFFFF;
   background-color: #340963;
   font-size: 100%;
@@ -547,7 +520,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   overflow-x: hidden;
 }
 
-#suwentobqx .gt_column_spanner_outer {
+#spivbrdpey .gt_column_spanner_outer {
   color: #FFFFFF;
   background-color: #340963;
   font-size: 100%;
@@ -559,15 +532,15 @@ Table&nbsp;1: Codebook for the analysis dataset
   padding-right: 4px;
 }
 
-#suwentobqx .gt_column_spanner_outer:first-child {
+#spivbrdpey .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#suwentobqx .gt_column_spanner_outer:last-child {
+#spivbrdpey .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#suwentobqx .gt_column_spanner {
+#spivbrdpey .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -579,11 +552,11 @@ Table&nbsp;1: Codebook for the analysis dataset
   width: 100%;
 }
 
-#suwentobqx .gt_spanner_row {
+#spivbrdpey .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#suwentobqx .gt_group_heading {
+#spivbrdpey .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -609,7 +582,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   text-align: left;
 }
 
-#suwentobqx .gt_empty_group_heading {
+#spivbrdpey .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -624,15 +597,15 @@ Table&nbsp;1: Codebook for the analysis dataset
   vertical-align: middle;
 }
 
-#suwentobqx .gt_from_md > :first-child {
+#spivbrdpey .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#suwentobqx .gt_from_md > :last-child {
+#spivbrdpey .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#suwentobqx .gt_row {
+#spivbrdpey .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -651,7 +624,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   overflow-x: hidden;
 }
 
-#suwentobqx .gt_stub {
+#spivbrdpey .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -664,7 +637,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   padding-right: 5px;
 }
 
-#suwentobqx .gt_stub_row_group {
+#spivbrdpey .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -678,15 +651,15 @@ Table&nbsp;1: Codebook for the analysis dataset
   vertical-align: top;
 }
 
-#suwentobqx .gt_row_group_first td {
+#spivbrdpey .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#suwentobqx .gt_row_group_first th {
+#spivbrdpey .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#suwentobqx .gt_summary_row {
+#spivbrdpey .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -696,16 +669,16 @@ Table&nbsp;1: Codebook for the analysis dataset
   padding-right: 5px;
 }
 
-#suwentobqx .gt_first_summary_row {
+#spivbrdpey .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#suwentobqx .gt_first_summary_row.thick {
+#spivbrdpey .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#suwentobqx .gt_last_summary_row {
+#spivbrdpey .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -715,7 +688,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-bottom-color: #D3D3D3;
 }
 
-#suwentobqx .gt_grand_summary_row {
+#spivbrdpey .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -725,7 +698,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   padding-right: 5px;
 }
 
-#suwentobqx .gt_first_grand_summary_row {
+#spivbrdpey .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -735,7 +708,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-top-color: #D3D3D3;
 }
 
-#suwentobqx .gt_last_grand_summary_row_top {
+#spivbrdpey .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -745,11 +718,11 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-bottom-color: #D3D3D3;
 }
 
-#suwentobqx .gt_striped {
+#spivbrdpey .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#suwentobqx .gt_table_body {
+#spivbrdpey .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -758,7 +731,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-bottom-color: #D3D3D3;
 }
 
-#suwentobqx .gt_footnotes {
+#spivbrdpey .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -772,7 +745,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-right-color: #D3D3D3;
 }
 
-#suwentobqx .gt_footnote {
+#spivbrdpey .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -781,7 +754,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   padding-right: 5px;
 }
 
-#suwentobqx .gt_sourcenotes {
+#spivbrdpey .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -795,7 +768,7 @@ Table&nbsp;1: Codebook for the analysis dataset
   border-right-color: #D3D3D3;
 }
 
-#suwentobqx .gt_sourcenote {
+#spivbrdpey .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -803,72 +776,72 @@ Table&nbsp;1: Codebook for the analysis dataset
   padding-right: 5px;
 }
 
-#suwentobqx .gt_left {
+#spivbrdpey .gt_left {
   text-align: left;
 }
 
-#suwentobqx .gt_center {
+#spivbrdpey .gt_center {
   text-align: center;
 }
 
-#suwentobqx .gt_right {
+#spivbrdpey .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#suwentobqx .gt_font_normal {
+#spivbrdpey .gt_font_normal {
   font-weight: normal;
 }
 
-#suwentobqx .gt_font_bold {
+#spivbrdpey .gt_font_bold {
   font-weight: bold;
 }
 
-#suwentobqx .gt_font_italic {
+#spivbrdpey .gt_font_italic {
   font-style: italic;
 }
 
-#suwentobqx .gt_super {
+#spivbrdpey .gt_super {
   font-size: 65%;
 }
 
-#suwentobqx .gt_footnote_marks {
+#spivbrdpey .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#suwentobqx .gt_asterisk {
+#spivbrdpey .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#suwentobqx .gt_indent_1 {
+#spivbrdpey .gt_indent_1 {
   text-indent: 5px;
 }
 
-#suwentobqx .gt_indent_2 {
+#spivbrdpey .gt_indent_2 {
   text-indent: 10px;
 }
 
-#suwentobqx .gt_indent_3 {
+#spivbrdpey .gt_indent_3 {
   text-indent: 15px;
 }
 
-#suwentobqx .gt_indent_4 {
+#spivbrdpey .gt_indent_4 {
   text-indent: 20px;
 }
 
-#suwentobqx .gt_indent_5 {
+#spivbrdpey .gt_indent_5 {
   text-indent: 25px;
 }
 
-#suwentobqx .katex-display {
+#spivbrdpey .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#suwentobqx div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#spivbrdpey div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -987,23 +960,23 @@ Table&nbsp;2: Descriptive statistics
 </figcaption>
 <div aria-describedby="tbl-desc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
-<div id="yvkvhhwjlf" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#yvkvhhwjlf table {
+<div id="jmjrnceatx" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#jmjrnceatx table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#yvkvhhwjlf thead, #yvkvhhwjlf tbody, #yvkvhhwjlf tfoot, #yvkvhhwjlf tr, #yvkvhhwjlf td, #yvkvhhwjlf th {
+#jmjrnceatx thead, #jmjrnceatx tbody, #jmjrnceatx tfoot, #jmjrnceatx tr, #jmjrnceatx td, #jmjrnceatx th {
   border-style: none;
 }
 
-#yvkvhhwjlf p {
+#jmjrnceatx p {
   margin: 0;
   padding: 0;
 }
 
-#yvkvhhwjlf .gt_table {
+#jmjrnceatx .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1029,12 +1002,12 @@ Table&nbsp;2: Descriptive statistics
   border-left-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_caption {
+#jmjrnceatx .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#yvkvhhwjlf .gt_title {
+#jmjrnceatx .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1046,7 +1019,7 @@ Table&nbsp;2: Descriptive statistics
   border-bottom-width: 0;
 }
 
-#yvkvhhwjlf .gt_subtitle {
+#jmjrnceatx .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1058,7 +1031,7 @@ Table&nbsp;2: Descriptive statistics
   border-top-width: 0;
 }
 
-#yvkvhhwjlf .gt_heading {
+#jmjrnceatx .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1070,13 +1043,13 @@ Table&nbsp;2: Descriptive statistics
   border-right-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_bottom_border {
+#jmjrnceatx .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_col_headings {
+#jmjrnceatx .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1091,7 +1064,7 @@ Table&nbsp;2: Descriptive statistics
   border-right-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_col_heading {
+#jmjrnceatx .gt_col_heading {
   color: #FFFFFF;
   background-color: #340963;
   font-size: 100%;
@@ -1111,7 +1084,7 @@ Table&nbsp;2: Descriptive statistics
   overflow-x: hidden;
 }
 
-#yvkvhhwjlf .gt_column_spanner_outer {
+#jmjrnceatx .gt_column_spanner_outer {
   color: #FFFFFF;
   background-color: #340963;
   font-size: 100%;
@@ -1123,15 +1096,15 @@ Table&nbsp;2: Descriptive statistics
   padding-right: 4px;
 }
 
-#yvkvhhwjlf .gt_column_spanner_outer:first-child {
+#jmjrnceatx .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#yvkvhhwjlf .gt_column_spanner_outer:last-child {
+#jmjrnceatx .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#yvkvhhwjlf .gt_column_spanner {
+#jmjrnceatx .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1143,11 +1116,11 @@ Table&nbsp;2: Descriptive statistics
   width: 100%;
 }
 
-#yvkvhhwjlf .gt_spanner_row {
+#jmjrnceatx .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#yvkvhhwjlf .gt_group_heading {
+#jmjrnceatx .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1173,7 +1146,7 @@ Table&nbsp;2: Descriptive statistics
   text-align: left;
 }
 
-#yvkvhhwjlf .gt_empty_group_heading {
+#jmjrnceatx .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1188,15 +1161,15 @@ Table&nbsp;2: Descriptive statistics
   vertical-align: middle;
 }
 
-#yvkvhhwjlf .gt_from_md > :first-child {
+#jmjrnceatx .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#yvkvhhwjlf .gt_from_md > :last-child {
+#jmjrnceatx .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#yvkvhhwjlf .gt_row {
+#jmjrnceatx .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1215,7 +1188,7 @@ Table&nbsp;2: Descriptive statistics
   overflow-x: hidden;
 }
 
-#yvkvhhwjlf .gt_stub {
+#jmjrnceatx .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1228,7 +1201,7 @@ Table&nbsp;2: Descriptive statistics
   padding-right: 5px;
 }
 
-#yvkvhhwjlf .gt_stub_row_group {
+#jmjrnceatx .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1242,15 +1215,15 @@ Table&nbsp;2: Descriptive statistics
   vertical-align: top;
 }
 
-#yvkvhhwjlf .gt_row_group_first td {
+#jmjrnceatx .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#yvkvhhwjlf .gt_row_group_first th {
+#jmjrnceatx .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#yvkvhhwjlf .gt_summary_row {
+#jmjrnceatx .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1260,16 +1233,16 @@ Table&nbsp;2: Descriptive statistics
   padding-right: 5px;
 }
 
-#yvkvhhwjlf .gt_first_summary_row {
+#jmjrnceatx .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_first_summary_row.thick {
+#jmjrnceatx .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#yvkvhhwjlf .gt_last_summary_row {
+#jmjrnceatx .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1279,7 +1252,7 @@ Table&nbsp;2: Descriptive statistics
   border-bottom-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_grand_summary_row {
+#jmjrnceatx .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1289,7 +1262,7 @@ Table&nbsp;2: Descriptive statistics
   padding-right: 5px;
 }
 
-#yvkvhhwjlf .gt_first_grand_summary_row {
+#jmjrnceatx .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1299,7 +1272,7 @@ Table&nbsp;2: Descriptive statistics
   border-top-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_last_grand_summary_row_top {
+#jmjrnceatx .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1309,11 +1282,11 @@ Table&nbsp;2: Descriptive statistics
   border-bottom-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_striped {
+#jmjrnceatx .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#yvkvhhwjlf .gt_table_body {
+#jmjrnceatx .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1322,7 +1295,7 @@ Table&nbsp;2: Descriptive statistics
   border-bottom-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_footnotes {
+#jmjrnceatx .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1336,7 +1309,7 @@ Table&nbsp;2: Descriptive statistics
   border-right-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_footnote {
+#jmjrnceatx .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1345,7 +1318,7 @@ Table&nbsp;2: Descriptive statistics
   padding-right: 5px;
 }
 
-#yvkvhhwjlf .gt_sourcenotes {
+#jmjrnceatx .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1359,7 +1332,7 @@ Table&nbsp;2: Descriptive statistics
   border-right-color: #D3D3D3;
 }
 
-#yvkvhhwjlf .gt_sourcenote {
+#jmjrnceatx .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1367,72 +1340,72 @@ Table&nbsp;2: Descriptive statistics
   padding-right: 5px;
 }
 
-#yvkvhhwjlf .gt_left {
+#jmjrnceatx .gt_left {
   text-align: left;
 }
 
-#yvkvhhwjlf .gt_center {
+#jmjrnceatx .gt_center {
   text-align: center;
 }
 
-#yvkvhhwjlf .gt_right {
+#jmjrnceatx .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#yvkvhhwjlf .gt_font_normal {
+#jmjrnceatx .gt_font_normal {
   font-weight: normal;
 }
 
-#yvkvhhwjlf .gt_font_bold {
+#jmjrnceatx .gt_font_bold {
   font-weight: bold;
 }
 
-#yvkvhhwjlf .gt_font_italic {
+#jmjrnceatx .gt_font_italic {
   font-style: italic;
 }
 
-#yvkvhhwjlf .gt_super {
+#jmjrnceatx .gt_super {
   font-size: 65%;
 }
 
-#yvkvhhwjlf .gt_footnote_marks {
+#jmjrnceatx .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#yvkvhhwjlf .gt_asterisk {
+#jmjrnceatx .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#yvkvhhwjlf .gt_indent_1 {
+#jmjrnceatx .gt_indent_1 {
   text-indent: 5px;
 }
 
-#yvkvhhwjlf .gt_indent_2 {
+#jmjrnceatx .gt_indent_2 {
   text-indent: 10px;
 }
 
-#yvkvhhwjlf .gt_indent_3 {
+#jmjrnceatx .gt_indent_3 {
   text-indent: 15px;
 }
 
-#yvkvhhwjlf .gt_indent_4 {
+#jmjrnceatx .gt_indent_4 {
   text-indent: 20px;
 }
 
-#yvkvhhwjlf .gt_indent_5 {
+#jmjrnceatx .gt_indent_5 {
   text-indent: 25px;
 }
 
-#yvkvhhwjlf .katex-display {
+#jmjrnceatx .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#yvkvhhwjlf div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#jmjrnceatx div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1582,23 +1555,23 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
 </figcaption>
 <div aria-describedby="tbl-model-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
-<div id="rplapakslk" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#rplapakslk table {
+<div id="lvonxmmras" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#lvonxmmras table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#rplapakslk thead, #rplapakslk tbody, #rplapakslk tfoot, #rplapakslk tr, #rplapakslk td, #rplapakslk th {
+#lvonxmmras thead, #lvonxmmras tbody, #lvonxmmras tfoot, #lvonxmmras tr, #lvonxmmras td, #lvonxmmras th {
   border-style: none;
 }
 
-#rplapakslk p {
+#lvonxmmras p {
   margin: 0;
   padding: 0;
 }
 
-#rplapakslk .gt_table {
+#lvonxmmras .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1624,12 +1597,12 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-left-color: #D3D3D3;
 }
 
-#rplapakslk .gt_caption {
+#lvonxmmras .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#rplapakslk .gt_title {
+#lvonxmmras .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1641,7 +1614,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-bottom-width: 0;
 }
 
-#rplapakslk .gt_subtitle {
+#lvonxmmras .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1653,7 +1626,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-top-width: 0;
 }
 
-#rplapakslk .gt_heading {
+#lvonxmmras .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1665,13 +1638,13 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-right-color: #D3D3D3;
 }
 
-#rplapakslk .gt_bottom_border {
+#lvonxmmras .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#rplapakslk .gt_col_headings {
+#lvonxmmras .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1686,7 +1659,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-right-color: #D3D3D3;
 }
 
-#rplapakslk .gt_col_heading {
+#lvonxmmras .gt_col_heading {
   color: #FFFFFF;
   background-color: #340963;
   font-size: 100%;
@@ -1706,7 +1679,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   overflow-x: hidden;
 }
 
-#rplapakslk .gt_column_spanner_outer {
+#lvonxmmras .gt_column_spanner_outer {
   color: #FFFFFF;
   background-color: #340963;
   font-size: 100%;
@@ -1718,15 +1691,15 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   padding-right: 4px;
 }
 
-#rplapakslk .gt_column_spanner_outer:first-child {
+#lvonxmmras .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#rplapakslk .gt_column_spanner_outer:last-child {
+#lvonxmmras .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#rplapakslk .gt_column_spanner {
+#lvonxmmras .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1738,11 +1711,11 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   width: 100%;
 }
 
-#rplapakslk .gt_spanner_row {
+#lvonxmmras .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#rplapakslk .gt_group_heading {
+#lvonxmmras .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1768,7 +1741,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   text-align: left;
 }
 
-#rplapakslk .gt_empty_group_heading {
+#lvonxmmras .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1783,15 +1756,15 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   vertical-align: middle;
 }
 
-#rplapakslk .gt_from_md > :first-child {
+#lvonxmmras .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#rplapakslk .gt_from_md > :last-child {
+#lvonxmmras .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#rplapakslk .gt_row {
+#lvonxmmras .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1810,7 +1783,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   overflow-x: hidden;
 }
 
-#rplapakslk .gt_stub {
+#lvonxmmras .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1823,7 +1796,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   padding-right: 5px;
 }
 
-#rplapakslk .gt_stub_row_group {
+#lvonxmmras .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1837,15 +1810,15 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   vertical-align: top;
 }
 
-#rplapakslk .gt_row_group_first td {
+#lvonxmmras .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#rplapakslk .gt_row_group_first th {
+#lvonxmmras .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#rplapakslk .gt_summary_row {
+#lvonxmmras .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1855,16 +1828,16 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   padding-right: 5px;
 }
 
-#rplapakslk .gt_first_summary_row {
+#lvonxmmras .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#rplapakslk .gt_first_summary_row.thick {
+#lvonxmmras .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#rplapakslk .gt_last_summary_row {
+#lvonxmmras .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1874,7 +1847,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-bottom-color: #D3D3D3;
 }
 
-#rplapakslk .gt_grand_summary_row {
+#lvonxmmras .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1884,7 +1857,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   padding-right: 5px;
 }
 
-#rplapakslk .gt_first_grand_summary_row {
+#lvonxmmras .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1894,7 +1867,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-top-color: #D3D3D3;
 }
 
-#rplapakslk .gt_last_grand_summary_row_top {
+#lvonxmmras .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1904,11 +1877,11 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-bottom-color: #D3D3D3;
 }
 
-#rplapakslk .gt_striped {
+#lvonxmmras .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#rplapakslk .gt_table_body {
+#lvonxmmras .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1917,7 +1890,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-bottom-color: #D3D3D3;
 }
 
-#rplapakslk .gt_footnotes {
+#lvonxmmras .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1931,7 +1904,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-right-color: #D3D3D3;
 }
 
-#rplapakslk .gt_footnote {
+#lvonxmmras .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1940,7 +1913,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   padding-right: 5px;
 }
 
-#rplapakslk .gt_sourcenotes {
+#lvonxmmras .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1954,7 +1927,7 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   border-right-color: #D3D3D3;
 }
 
-#rplapakslk .gt_sourcenote {
+#lvonxmmras .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1962,72 +1935,72 @@ Table&nbsp;3: OLS estimates, HC1 robust standard errors. Outcome: log(reviews). 
   padding-right: 5px;
 }
 
-#rplapakslk .gt_left {
+#lvonxmmras .gt_left {
   text-align: left;
 }
 
-#rplapakslk .gt_center {
+#lvonxmmras .gt_center {
   text-align: center;
 }
 
-#rplapakslk .gt_right {
+#lvonxmmras .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#rplapakslk .gt_font_normal {
+#lvonxmmras .gt_font_normal {
   font-weight: normal;
 }
 
-#rplapakslk .gt_font_bold {
+#lvonxmmras .gt_font_bold {
   font-weight: bold;
 }
 
-#rplapakslk .gt_font_italic {
+#lvonxmmras .gt_font_italic {
   font-style: italic;
 }
 
-#rplapakslk .gt_super {
+#lvonxmmras .gt_super {
   font-size: 65%;
 }
 
-#rplapakslk .gt_footnote_marks {
+#lvonxmmras .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#rplapakslk .gt_asterisk {
+#lvonxmmras .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#rplapakslk .gt_indent_1 {
+#lvonxmmras .gt_indent_1 {
   text-indent: 5px;
 }
 
-#rplapakslk .gt_indent_2 {
+#lvonxmmras .gt_indent_2 {
   text-indent: 10px;
 }
 
-#rplapakslk .gt_indent_3 {
+#lvonxmmras .gt_indent_3 {
   text-indent: 15px;
 }
 
-#rplapakslk .gt_indent_4 {
+#lvonxmmras .gt_indent_4 {
   text-indent: 20px;
 }
 
-#rplapakslk .gt_indent_5 {
+#lvonxmmras .gt_indent_5 {
   text-indent: 25px;
 }
 
-#rplapakslk .katex-display {
+#lvonxmmras .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#rplapakslk div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#lvonxmmras div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
