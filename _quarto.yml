@@ -72,16 +72,17 @@ website:
           - href: traffic/tracking-setup.qmd
             text: "How the Tracking Works"
     right:
-      # Add your LinkedIn here:
-      # - icon: linkedin
-      #   href: "https://www.linkedin.com/in/YOUR-HANDLE/"
-      #   aria-label: LinkedIn
+      - icon: linkedin
+        href: "https://www.linkedin.com/in/simrank09/"
+        aria-label: LinkedIn
       - icon: github
         href: "https://github.com/Simrank-DM"
         aria-label: GitHub
   page-footer:
     left: "© 2026 Simran Kaur · Built with Quarto, R and a lot of lavender"
     right:
+      - text: "LinkedIn"
+        href: "https://www.linkedin.com/in/simrank09/"
       - text: "Portfolio repo"
         href: "https://github.com/Simrank-DM/SimranK-DM-Portfolio"
       - text: "simrankcreative.com"
