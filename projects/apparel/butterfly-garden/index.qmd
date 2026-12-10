@@ -1,0 +1,96 @@
+---
+title: "Butterfly Garden"
+subtitle: "Summer 2023 girlswear collection for ages 4 to 10: textile prints, silhouettes and fabrics"
+description: "Butterfly Garden by Simran Kaur: a Summer 2023 girlswear collection for ages 4–10 with digitally hand-drawn butterfly and floral textile prints, a Pantone palette, three silhouettes, fabric choices and prints applied to style dolls."
+categories: [Apparel design, Textile prints, Kidswear, Pantone]
+image: ../../../images/thumbs/butterfly-garden.jpg
+image-alt: "Butterfly Garden collection cover"
+---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="Butterfly Garden collection boards slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/01.jpg" alt="Butterfly Garden collection boards, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/02.jpg" alt="Butterfly Garden collection boards, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/03.jpg" alt="Butterfly Garden collection boards, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/04.jpg" alt="Butterfly Garden collection boards, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/05.jpg" alt="Butterfly Garden collection boards, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/06.jpg" alt="Butterfly Garden collection boards, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/07.jpg" alt="Butterfly Garden collection boards, slide 7" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/08.jpg" alt="Butterfly Garden collection boards, slide 8" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/09.jpg" alt="Butterfly Garden collection boards, slide 9" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/10.jpg" alt="Butterfly Garden collection boards, slide 10" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/11.jpg" alt="Butterfly Garden collection boards, slide 11" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/12.jpg" alt="Butterfly Garden collection boards, slide 12" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/butterfly-garden/13.jpg" alt="Butterfly Garden collection boards, slide 13" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 13</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
+
+::: {.facts}
+::: {.fact}
+##### Season
+Summer 2023
+:::
+::: {.fact}
+##### Customer
+Girls aged 4–10 and their parents
+:::
+::: {.fact}
+##### Prints
+9 textile prints, 6 looks
+:::
+::: {.fact}
+##### Deliverables
+Mood board · palette · graphics · silhouettes · fabrics · style dolls
+:::
+:::
+
+## Inspiration
+
+Butterfly Garden starts with butterflies and blooming flowers: the whimsy of one and the color of the other. The collection is meant to feel like a child's summer adventure, with joy, freedom and curiosity in every piece.
+
+## Who it's for
+
+Girls aged 4 to 10, and the parents who buy for them. Parents want clothes that balance comfort, style and play; kids want something that feels like theirs. The collection keeps the innocence of childhood while giving a first sense of personal style.
+
+## Palette
+
+| Pantone | Color |
+|---|---|
+| 17-2031 TCX | Fuchsia Rose |
+| 18-1852 TCX | Rose Red |
+| 16-1546 TCX | Living Coral |
+| 18-3943 TCX | Blue Iris |
+| 17-4139 TCX | Azure Blue |
+| 19-3536 TCX | Amaranth Purple |
+| 15-1058 TCX | Radiant Yellow |
+
+## Textile graphics
+
+The heart of the collection is its prints. I drew the motifs digitally by hand: butterflies, orchids, lotus buds, fuchsias and small five-petal flowers, set against black dotted-line textures that ripple, stripe and diamond. From that motif library came nine prints: Enchanted Garden, Winged Whimsy, Floral Patch, Blossom Kaleidoscope, Petal Pathway, Summer Serenade, Butterfly Mosaic, Floral Flutter and Pollen Paradise. Each one is playful, age-appropriate and built to work for everyday wear and special occasions.
+
+## Silhouettes and fabrics
+
+Three silhouettes carry the prints: **frills and flare**, a **comfortable fit** with easy volume and pockets, and tiered **A-lines**. Fabrics are chosen for summer and for kids who move: cotton, cotton poplin and cotton sateen for breathable everyday pieces, and Tencel (Lyocell) and modal for a soft, silky drape on dresses.
+
+## Prints on style dolls
+
+The last boards put the prints on style dolls to test scale and placement: an all-over Butterfly Scatter, a single Minimal Motif butterfly, a Floral Bloom placement print, Enchanted Garden on a collared A-line, and a Summer Ombre stripe with patch pockets. Seeing the same print on different silhouettes shows which ones read best up close and which need a quieter garment.
