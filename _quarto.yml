@@ -8,6 +8,7 @@ project:
     - marketing-analytics.html
     - resume/Simran-Kaur-Resume.pdf
     - data/sephora_website_dataset.csv
+    - images/video/*
 
 execute:
   freeze: auto
@@ -64,6 +65,8 @@ website:
         text: Resume
       - text: "Site Analytics"
         menu:
+          - href: traffic/dashboard.qmd
+            text: "Traffic Dashboard"
           - href: traffic/traffic-report.qmd
             text: "Traffic Report"
           - href: traffic/search-seo.qmd

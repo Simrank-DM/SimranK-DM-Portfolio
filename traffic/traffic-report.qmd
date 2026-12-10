@@ -49,6 +49,10 @@ A portfolio only helps if the right people find it and keep going past the first
 - Q4. Which pages bring people in, and do they go further?
 - Q5. Do people come back?
 
+::: {.callout-tip appearance="simple"}
+**Want the numbers at a glance?** Open the [interactive traffic dashboard](dashboard.html): sessions by month, channels, sources, devices, countries, landing pages and form submissions, all in one view.
+:::
+
 ## Headline numbers
 
 ```{=html}
