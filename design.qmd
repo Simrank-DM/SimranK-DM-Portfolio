@@ -57,6 +57,12 @@ The palette and the ✦ star carry through this site, its slide deck and its cha
 
 ## Brand & client work
 
+```{=html}
+<div class="pgrid" style="margin-bottom:1.4rem">
+  <a class="pcard" href="projects/design/petal-vault/index.html"><div class="pimg"><img src="images/thumbs/petal-vault.jpg" alt="The Petal Vault" loading="lazy"></div><div class="pbody"><span class="ptag">Logo · brand identity</span><b>The Petal Vault</b><p>Arched-window floral logo and collateral for a wedding florist.</p></div></a>
+</div>
+```
+
 ::: {.grid-3}
 ::: {.card-soft}
 #### The Curature

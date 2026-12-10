@@ -1,0 +1,95 @@
+---
+title: "The Petal Vault"
+subtitle: "Logo and brand identity for a wedding, event and elopement florist"
+description: "Graphic design project by Simran Kaur: a hand-drawn arched-window floral logo for The Petal Vault, with full-color, white and black versions, a palette, and applications on cards, tags, bags, a badge, social and an arched brochure."
+date: 2026-12-09
+categories: [Logo design, Brand identity, Illustration, Packaging]
+image: ../../../images/thumbs/petal-vault.jpg
+image-alt: "The Petal Vault logo over a tropical bouquet"
+---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="The Petal Vault brand boards slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/01.jpg" alt="The Petal Vault brand boards, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/02.jpg" alt="The Petal Vault brand boards, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/03.jpg" alt="The Petal Vault brand boards, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/04.jpg" alt="The Petal Vault brand boards, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/05.jpg" alt="The Petal Vault brand boards, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/06.jpg" alt="The Petal Vault brand boards, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/07.jpg" alt="The Petal Vault brand boards, slide 7" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/08.jpg" alt="The Petal Vault brand boards, slide 8" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/09.jpg" alt="The Petal Vault brand boards, slide 9" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/petal-vault/10.jpg" alt="The Petal Vault brand boards, slide 10" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 10</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
+
+::: {.facts}
+::: {.fact}
+##### Project
+Graphic design · logo design
+:::
+::: {.fact}
+##### Scope
+Logo · brand palette · collateral
+:::
+::: {.fact}
+##### Deliverables
+Logo versions · palette · 6 applications
+:::
+::: {.fact}
+##### Tagline
+"From petals to perfection"
+:::
+:::
+
+## The brief
+
+A florist that does weddings, events and elopements needs a mark that feels handmade and romantic but still holds up when it's tiny on a gift tag or huge on an event sign. The name already does a lot of work: a *vault* is something that protects what's precious, so the logo needed a frame.
+
+## The mark
+
+Two hand-drawn lilies grow out of a single stem inside an arched window. The arch is the "vault": it reads as a doorway, a chapel window and a keepsake frame all at once. The flowers break out of the top of the arch, so the mark never feels boxed in. The wordmark is a heavy, friendly display face in small caps, with "Wedding, Event, & Elopement Florist" as a quiet tagline underneath.
+
+## Versions
+
+- **Full color:** pink lilies and green leaves on a sky-blue arch with a bold black outline, like stained glass.
+- **White cut-out:** the flowers are knocked out of a white arch so the photo behind shows through, for use over imagery.
+- **Black:** a black arch with blush flowers, for light backgrounds and print.
+
+## Palette
+
+| Swatch | RGB |
+|---|---|
+| Olive | 138 · 152 · 86 |
+| Leaf green | 54 · 134 · 64 |
+| Lily pink | 218 · 101 · 144 |
+| Blush | 233 · 177 · 194 |
+
+The palette board pairs these with a tropical bouquet: soft greens like eucalyptus and fern, pinks like protea and ginger, and a sky blue for the arch.
+
+## Applications
+
+Business card on a woven texture, a "from / to" gift tag, a sage shopping bag, a mirrored pill-shaped badge, a social profile with an image grid, and a six-panel arched accordion brochure that walks couples through the process: inquire, proposal, contract and deposit, final review, and photos and reviews.
+
+## What I'd take into marketing work
+
+A brand system only works if it flexes. Designing one mark that survives on a 1-inch tag, a phone screen and a full-bleed photo is the same discipline as keeping a campaign consistent across channels.
