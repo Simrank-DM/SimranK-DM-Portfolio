@@ -71,8 +71,6 @@ website:
             text: "Traffic Report"
           - href: traffic/search-seo.qmd
             text: "Search & SEO"
-          - href: traffic/tracking-setup.qmd
-            text: "How the Tracking Works"
     right:
       - icon: linkedin
         href: "https://www.linkedin.com/in/simrank09/"

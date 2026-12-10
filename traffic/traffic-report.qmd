@@ -185,7 +185,7 @@ Ten form submissions in a year sounds healthy until you read them: several are c
 - **Fix the form:** add spam filtering and point the contact form at recruiters.
 - **Put LinkedIn to work:** link the portfolio in my LinkedIn profile and Featured section, and share each new project there.
 - **Search-ready pages:** every page on this site has its own title, description and social preview card ([Search & SEO](search-seo.qmd)).
-- **Measure what matters:** GA4 on this site will track resume downloads and outbound clicks to GitHub and LinkedIn, so I can see whether visits turn into actions, not just page views ([How the tracking works](tracking-setup.qmd)).
+- **Measure what matters:** GA4 on this site will track resume downloads and outbound clicks to GitHub and LinkedIn, so I can see whether visits turn into actions, not just page views.
 
 Targets for the first six months: a returning-visitor share above 10%, social above 10% of sessions, and a bounce rate under 60%.
 
