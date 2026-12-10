@@ -46,7 +46,8 @@ A portfolio only helps if the right people find it and keep going past the first
 - Q1. How much traffic does the site get, and when?
 - Q2. Which channels bring visitors?
 - Q3. What devices and locations do visitors use?
-- Q4. Do people come back?
+- Q4. Which pages bring people in, and do they go further?
+- Q5. Do people come back?
 
 ## Headline numbers
 
@@ -133,16 +134,51 @@ p1 + p2
 
 Desktop carried 60% of sessions (106) and mobile 40% (71), so the mobile layout matters almost as much as the desktop one. Three quarters of sessions came from the United States, and within the US, California led with 61, close to home. New York was second with 18. Wix couldn't place 41 US sessions in a state. Brazil, Armenia, China, the UAE, Mexico and Canada each sent a handful.
 
+## What visitors look at
+
+```{r}
+#| label: fig-landing
+#| fig-cap: "Where visits start: share of entries by landing page on simrankcreative.com (Wix Behavior Overview)."
+#| fig-width: 10
+#| fig-height: 3.8
+land <- wix("landing.csv")
+land |>
+  mutate(page = fct_reorder(page, share), top = share == max(share)) |>
+  ggplot(aes(share, page, fill = top)) +
+  geom_col(width = .7, show.legend = FALSE) +
+  geom_text(aes(label = paste0(percent(share, accuracy = 1), ifelse(is.na(views), "", paste0(" · ", views, " views")))),
+            hjust = -.08, size = 3.6, colour = sim_pal[["ink"]]) +
+  scale_fill_manual(values = c(`TRUE` = sim_pal[["purple"]], `FALSE` = sim_pal[["berry"]])) +
+  scale_x_continuous(labels = percent, expand = expansion(mult = c(0, .3))) +
+  labs(x = "Share of entries", y = NULL) + theme_sim()
+```
+
+Half of all visits start on one page, and the blog is the second biggest door in at 24%. That's a useful surprise: writing brings in more first visits than the portfolio or apparel pages. Contact (7%), apparel management (5%) and the portfolio page (4%) follow.
+
+The path after that first page is short. Of the visitors who landed on the top page, 71 (81%) left without opening a second one. The few who kept going moved to analytics projects (3), apparel management (2) and the resume (2). Wix's path view shows almost no one getting to a third page.
+
+## Contact form
+
+| | |
+|---|---|
+| Total submissions | 10 on the original form, 0 on the newer form |
+| Where they came from | Direct 5 · Google search partners 3 · Google 1 · quietscene.com 1 |
+
+Ten form submissions in a year sounds healthy until you read them: several are clearly vendor pitches or spam (one poses as a "Wix Security Response Team"). The form works as a lead channel, but it needs spam filtering and a clearer purpose, like "Hiring? Let's talk."
+
 ## Insights
 
-1. **Visitors don't come back.** Returning visitors were 0%. Most people looked once, often at a single page (75% bounce rate), and left.
+1. **Visitors don't come back, and rarely go deeper.** Returning visitors were 0%, the bounce rate was 75%, and 81% of people who landed on the top page never opened a second page.
 2. **I am the main traffic source.** Direct and course links make up most visits, so traffic rises when I'm actively applying or sharing and falls when I stop.
 3. **Search and social are almost untapped.** Organic search is a small but steady stream that can grow with better page titles and descriptions, and social, at 1%, is the biggest gap.
-4. **When people stay, they stay long.** The August and October sessions show that visitors who get past the first page spend real time.
+4. **Writing pulls people in.** The blog is the second most common landing page, so articles do real work for discovery.
+5. **When people stay, they stay long.** The August and October sessions show that visitors who get past the first page spend real time.
 
 ## What I'm changing
 
-- **Give people a reason to come back:** project pages with full case studies, plus new work added regularly, instead of a single gallery.
+- **Give people a reason to come back and click on:** project pages with full case studies, "next project" links, and new work added regularly, instead of a single gallery.
+- **Keep writing:** the blog already brings in a quarter of first visits, so it gets a proper place in this site's navigation.
+- **Fix the form:** add spam filtering and point the contact form at recruiters.
 - **Put LinkedIn to work:** link the portfolio in my LinkedIn profile and Featured section, and share each new project there.
 - **Search-ready pages:** every page on this site has its own title, description and social preview card ([Search & SEO](search-seo.qmd)).
 - **Measure what matters:** GA4 on this site will track resume downloads and outbound clicks to GitHub and LinkedIn, so I can see whether visits turn into actions, not just page views ([How the tracking works](tracking-setup.qmd)).

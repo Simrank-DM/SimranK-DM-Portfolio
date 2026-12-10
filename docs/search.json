@@ -81,7 +81,7 @@
     "href": "traffic/traffic-report.html#why-track-a-portfolio",
     "title": "Who Visits My Portfolio?",
     "section": "Why track a portfolio?",
-    "text": "Why track a portfolio?\nA portfolio only helps if the right people find it and keep going past the first page. So I treat mine like a small product: how many people come, where they come from, what device they’re on, and whether they come back. This report uses a full year of real data from my existing portfolio, simrankcreative.com, to set a baseline before this new site goes live.\nQuestions this report answers\n\nQ1. How much traffic does the site get, and when?\nQ2. Which channels bring visitors?\nQ3. What devices and locations do visitors use?\nQ4. Do people come back?"
+    "text": "Why track a portfolio?\nA portfolio only helps if the right people find it and keep going past the first page. So I treat mine like a small product: how many people come, where they come from, what device they’re on, and whether they come back. This report uses a full year of real data from my existing portfolio, simrankcreative.com, to set a baseline before this new site goes live.\nQuestions this report answers\n\nQ1. How much traffic does the site get, and when?\nQ2. Which channels bring visitors?\nQ3. What devices and locations do visitors use?\nQ4. Which pages bring people in, and do they go further?\nQ5. Do people come back?"
   },
   {
     "objectID": "traffic/traffic-report.html#headline-numbers",
@@ -116,14 +116,14 @@
     "href": "traffic/traffic-report.html#insights",
     "title": "Who Visits My Portfolio?",
     "section": "Insights",
-    "text": "Insights\n\nVisitors don’t come back. Returning visitors were 0%. Most people looked once, often at a single page (75% bounce rate), and left.\nI am the main traffic source. Direct and course links make up most visits, so traffic rises when I’m actively applying or sharing and falls when I stop.\nSearch and social are almost untapped. Organic search is a small but steady stream that can grow with better page titles and descriptions, and social, at 1%, is the biggest gap.\nWhen people stay, they stay long. The August and October sessions show that visitors who get past the first page spend real time."
+    "text": "Insights\n\nVisitors don’t come back, and rarely go deeper. Returning visitors were 0%, the bounce rate was 75%, and 81% of people who landed on the top page never opened a second page.\nI am the main traffic source. Direct and course links make up most visits, so traffic rises when I’m actively applying or sharing and falls when I stop.\nSearch and social are almost untapped. Organic search is a small but steady stream that can grow with better page titles and descriptions, and social, at 1%, is the biggest gap.\nWriting pulls people in. The blog is the second most common landing page, so articles do real work for discovery.\nWhen people stay, they stay long. The August and October sessions show that visitors who get past the first page spend real time."
   },
   {
     "objectID": "traffic/traffic-report.html#what-im-changing",
     "href": "traffic/traffic-report.html#what-im-changing",
     "title": "Who Visits My Portfolio?",
     "section": "What I’m changing",
-    "text": "What I’m changing\n\nGive people a reason to come back: project pages with full case studies, plus new work added regularly, instead of a single gallery.\nPut LinkedIn to work: link the portfolio in my LinkedIn profile and Featured section, and share each new project there.\nSearch-ready pages: every page on this site has its own title, description and social preview card (Search & SEO).\nMeasure what matters: GA4 on this site will track resume downloads and outbound clicks to GitHub and LinkedIn, so I can see whether visits turn into actions, not just page views (How the tracking works).\n\nTargets for the first six months: a returning-visitor share above 10%, social above 10% of sessions, and a bounce rate under 60%."
+    "text": "What I’m changing\n\nGive people a reason to come back and click on: project pages with full case studies, “next project” links, and new work added regularly, instead of a single gallery.\nKeep writing: the blog already brings in a quarter of first visits, so it gets a proper place in this site’s navigation.\nFix the form: add spam filtering and point the contact form at recruiters.\nPut LinkedIn to work: link the portfolio in my LinkedIn profile and Featured section, and share each new project there.\nSearch-ready pages: every page on this site has its own title, description and social preview card (Search & SEO).\nMeasure what matters: GA4 on this site will track resume downloads and outbound clicks to GitHub and LinkedIn, so I can see whether visits turn into actions, not just page views (How the tracking works).\n\nTargets for the first six months: a returning-visitor share above 10%, social above 10% of sessions, and a bounce rate under 60%."
   },
   {
     "objectID": "traffic/traffic-report.html#next-ga4-on-this-site",
@@ -985,5 +985,19 @@
     "title": "Illustration",
     "section": "From sketch to screen",
     "text": "From sketch to screen\n\n\nSketch Pencil or digital thumbnails\n\n\nRefine Line, color, texture\n\n\nAdapt Print, textile or screen specs\n\n\nAnimate Motion for invites and social\n\n\nSee my 3D glass series on the Design page, and more creative work at simrankcreative.com."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#what-visitors-look-at",
+    "href": "traffic/traffic-report.html#what-visitors-look-at",
+    "title": "Who Visits My Portfolio?",
+    "section": "What visitors look at",
+    "text": "What visitors look at\n\n\n\n\n\n\n\n\nFigure 4: Where visits start: share of entries by landing page on simrankcreative.com (Wix Behavior Overview).\n\n\n\n\n\nHalf of all visits start on one page, and the blog is the second biggest door in at 24%. That’s a useful surprise: writing brings in more first visits than the portfolio or apparel pages. Contact (7%), apparel management (5%) and the portfolio page (4%) follow.\nThe path after that first page is short. Of the visitors who landed on the top page, 71 (81%) left without opening a second one. The few who kept going moved to analytics projects (3), apparel management (2) and the resume (2). Wix’s path view shows almost no one getting to a third page."
+  },
+  {
+    "objectID": "traffic/traffic-report.html#contact-form",
+    "href": "traffic/traffic-report.html#contact-form",
+    "title": "Who Visits My Portfolio?",
+    "section": "Contact form",
+    "text": "Contact form\n\n\n\n\n\n\n\nTotal submissions\n10 on the original form, 0 on the newer form\n\n\nWhere they came from\nDirect 5 · Google search partners 3 · Google 1 · quietscene.com 1\n\n\n\nTen form submissions in a year sounds healthy until you read them: several are clearly vendor pitches or spam (one poses as a “Wix Security Response Team”). The form works as a lead channel, but it needs spam filtering and a clearer purpose, like “Hiring? Let’s talk.”"
   }
 ]
