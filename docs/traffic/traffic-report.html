@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Traffic analytics for Simran Kaur’s portfolio: GA4 data exported to BigQuery, analyzed in SQL and R, with a Looker Studio dashboard.">
+<meta name="description" content="Website traffic analytics for Simran Kaur’s portfolio: 177 sessions from 132 visitors on simrankcreative.com (Nov 2025 – Nov 2026) broken down by month, channel, device and location, with insights and a GA4 plan for this Quarto site.">
 
-<title>Who Visits This Portfolio? – Simran Kaur</title>
+<title>Who Visits My Portfolio? – Simran Kaur</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -106,14 +106,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Instrument+Serif:ital@1&amp;display=swap" rel="stylesheet">
 
 
-<meta property="og:title" content="Who Visits This Portfolio? – Simran Kaur">
-<meta property="og:description" content="Traffic analytics for Simran Kaur’s portfolio: GA4 data exported to BigQuery, analyzed in SQL and R, with a Looker Studio dashboard.">
+<meta property="og:title" content="Who Visits My Portfolio? – Simran Kaur">
+<meta property="og:description" content="Website traffic analytics for Simran Kaur’s portfolio: 177 sessions from 132 visitors on simrankcreative.com (Nov 2025 – Nov 2026) broken down by month, channel, device and location, with insights and a GA4 plan for this Quarto site.">
 <meta property="og:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/traffic/data:,">
 <meta property="og:site_name" content="Simran Kaur | Marketing Analytics Portfolio">
 <meta property="og:locale" content="en_US">
 <meta property="og:image:alt" content="Simran Kaur logo">
-<meta name="twitter:title" content="Who Visits This Portfolio? – Simran Kaur">
-<meta name="twitter:description" content="Traffic analytics for Simran Kaur’s portfolio: GA4 data exported to BigQuery, analyzed in SQL and R, with a Looker Studio dashboard.">
+<meta name="twitter:title" content="Who Visits My Portfolio? – Simran Kaur">
+<meta name="twitter:description" content="Website traffic analytics for Simran Kaur’s portfolio: 177 sessions from 132 visitors on simrankcreative.com (Nov 2025 – Nov 2026) broken down by month, channel, device and location, with insights and a GA4 plan for this Quarto site.">
 <meta name="twitter:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/traffic/data:,">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image:alt" content="Simran Kaur logo">
@@ -193,7 +193,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <ul class="dropdown-menu" aria-labelledby="nav-menu-site-analytics">    
         <li>
     <a class="dropdown-item" href="../traffic/traffic-report.html">
- <span class="dropdown-text">Traffic Report (GA4)</span></a>
+ <span class="dropdown-text">Traffic Report</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../traffic/search-seo.html">
@@ -236,11 +236,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#headline-numbers" id="toc-headline-numbers" class="nav-link" data-scroll-target="#headline-numbers">Headline numbers</a></li>
   <li><a href="#traffic-over-time" id="toc-traffic-over-time" class="nav-link" data-scroll-target="#traffic-over-time">Traffic over time</a></li>
   <li><a href="#where-visitors-come-from" id="toc-where-visitors-come-from" class="nav-link" data-scroll-target="#where-visitors-come-from">Where visitors come from</a></li>
-  <li><a href="#most-viewed-pages" id="toc-most-viewed-pages" class="nav-link" data-scroll-target="#most-viewed-pages">Most-viewed pages</a></li>
-  <li><a href="#key-events" id="toc-key-events" class="nav-link" data-scroll-target="#key-events">Key events</a></li>
-  <li><a href="#looker-studio-dashboard" id="toc-looker-studio-dashboard" class="nav-link" data-scroll-target="#looker-studio-dashboard">Looker Studio dashboard</a></li>
-  <li><a href="#insights-and-next-steps" id="toc-insights-and-next-steps" class="nav-link" data-scroll-target="#insights-and-next-steps">Insights and next steps</a></li>
-  <li><a href="#how-the-data-is-pulled" id="toc-how-the-data-is-pulled" class="nav-link" data-scroll-target="#how-the-data-is-pulled">How the data is pulled</a></li>
+  <li><a href="#devices-and-locations" id="toc-devices-and-locations" class="nav-link" data-scroll-target="#devices-and-locations">Devices and locations</a></li>
+  <li><a href="#insights" id="toc-insights" class="nav-link" data-scroll-target="#insights">Insights</a></li>
+  <li><a href="#what-im-changing" id="toc-what-im-changing" class="nav-link" data-scroll-target="#what-im-changing">What I’m changing</a></li>
+  <li><a href="#next-ga4-on-this-site" id="toc-next-ga4-on-this-site" class="nav-link" data-scroll-target="#next-ga4-on-this-site">Next: GA4 on this site</a></li>
   </ul>
 </nav>
 </nav>
@@ -253,13 +252,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Who Visits This Portfolio?</h1>
-<p class="subtitle lead">GA4 traffic and engagement report for this website</p>
+<h1 class="title">Who Visits My Portfolio?</h1>
+<p class="subtitle lead">A year of real traffic on simrankcreative.com, and the tracking plan for this site</p>
 </div>
 
 <div>
   <div class="description">
-    Traffic analytics for Simran Kaur’s portfolio: GA4 data exported to BigQuery, analyzed in SQL and R, with a Looker Studio dashboard.
+    Website traffic analytics for Simran Kaur’s portfolio: 177 sessions from 132 visitors on simrankcreative.com (Nov 2025 – Nov 2026) broken down by month, channel, device and location, with insights and a GA4 plan for this Quarto site.
   </div>
 </div>
 
@@ -277,94 +276,156 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <div class="facts">
-<section id="property" class="level5 fact">
-<h5 class="anchored" data-anchor-id="property">Property</h5>
-<p>This site (GA4)</p>
+<section id="site" class="level5 fact">
+<h5 class="anchored" data-anchor-id="site">Site</h5>
+<p>simrankcreative.com (my Wix portfolio)</p>
 </section>
-<section id="pipeline" class="level5 fact">
-<h5 class="anchored" data-anchor-id="pipeline">Pipeline</h5>
-<p>GA4 → BigQuery → R / Looker Studio</p>
+<section id="source" class="level5 fact">
+<h5 class="anchored" data-anchor-id="source">Source</h5>
+<p>Wix Analytics, exported by hand</p>
 </section>
 <section id="period" class="level5 fact">
 <h5 class="anchored" data-anchor-id="period">Period</h5>
-<p>Collection starting</p>
+<p>Nov 15, 2025 – Nov 30, 2026</p>
 </section>
-<section id="audience" class="level5 fact">
-<h5 class="anchored" data-anchor-id="audience">Audience</h5>
-<p>Me, and anyone reviewing my work</p>
+<section id="next" class="level5 fact">
+<h5 class="anchored" data-anchor-id="next">Next</h5>
+<p>GA4 on this Quarto site</p>
 </section>
 </div>
 <section id="why-track-a-portfolio" class="level2">
 <h2 class="anchored" data-anchor-id="why-track-a-portfolio">Why track a portfolio?</h2>
-<p>A portfolio only helps if the right people find it and reach the resume or the projects. This page treats the site like a small product: where do visitors come from, which projects do they open, and how many reach a key action like downloading my resume or clicking through to GitHub.</p>
+<p>A portfolio only helps if the right people find it and keep going past the first page. So I treat mine like a small product: how many people come, where they come from, what device they’re on, and whether they come back. This report uses a full year of real data from my existing portfolio, simrankcreative.com, to set a baseline before this new site goes live.</p>
 <p><strong>Questions this report answers</strong></p>
 <ul>
-<li>Q1. How much traffic does the site get, and how engaged is it?</li>
-<li>Q2. Which channels bring visitors: direct links from applications, search, LinkedIn or referrals?</li>
-<li>Q3. Which pages and projects get the most attention?</li>
-<li>Q4. What share of sessions reaches a key event (resume download, outbound click to GitHub or LinkedIn)?</li>
+<li>Q1. How much traffic does the site get, and when?</li>
+<li>Q2. Which channels bring visitors?</li>
+<li>Q3. What devices and locations do visitors use?</li>
+<li>Q4. Do people come back?</li>
 </ul>
 </section>
 <section id="headline-numbers" class="level2">
 <h2 class="anchored" data-anchor-id="headline-numbers">Headline numbers</h2>
-<div class="placeholder"><b>Coming soon: KPI tiles (users, sessions, engagement rate, key-event rate)</b><br>These fill in automatically once <code>data/ga4-site/daily.csv</code> is exported from BigQuery and the page is re-rendered.</div>
+<div class="grid-4">
+<div class="card-soft stat"><span class="num">177</span><span class="lbl">site sessions</span></div>
+<div class="card-soft stat"><span class="num">132</span><span class="lbl">unique visitors</span></div>
+<div class="card-soft stat"><span class="num">285</span><span class="lbl">page views (1.6 per session)</span></div>
+<div class="card-soft stat"><span class="num">75%</span><span class="lbl">bounce rate · 3m 30s avg. session</span></div>
+</div>
+<p>Every one of the 132 visitors was new. Nobody came back during the year, which is the clearest finding in the whole report.</p>
 </section>
 <section id="traffic-over-time" class="level2">
 <h2 class="anchored" data-anchor-id="traffic-over-time">Traffic over time</h2>
-<div class="placeholder"><b>Coming soon: Daily sessions and engaged sessions</b><br>A line chart of sessions per day, with application and presentation dates marked so spikes can be traced to what caused them.</div>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-monthly" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-monthly-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="traffic-report_files/figure-html/fig-monthly-1.png" class="img-fluid figure-img" width="1600">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-monthly-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Sessions and page views by month on simrankcreative.com. November 2025 starts on the 15th.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>The first six weeks did most of the work: November 15 through December brought 77 sessions, 44% of the year. Traffic then faded to almost nothing from February to June (22 sessions in five months) and picked up again from July to October. Those later visits were fewer but deeper. Average sessions ran over 8 minutes in August and 9.5 minutes in October, compared with seconds in the quiet months.</p>
 </section>
 <section id="where-visitors-come-from" class="level2">
 <h2 class="anchored" data-anchor-id="where-visitors-come-from">Where visitors come from</h2>
-<div class="placeholder"><b>Coming soon: Sessions and engagement by source / medium</b><br>Bars for each channel (direct, LinkedIn, Google organic, GitHub, referrals) with engagement rate labels.</div>
-</section>
-<section id="most-viewed-pages" class="level2">
-<h2 class="anchored" data-anchor-id="most-viewed-pages">Most-viewed pages</h2>
-<div id="tbl-pages" class="cell quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl quarto-uncaptioned" id="tbl-pages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;1
-</figcaption>
-<div aria-describedby="tbl-pages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="placeholder"><b>Coming soon: Top pages table</b><br>Views, users and average engagement time for each page, so I can see which projects hold attention and which get skipped.</div>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-sources" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-sources-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="traffic-report_files/figure-html/fig-sources-1.png" class="img-fluid figure-img" width="1600">
 </div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sources-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Sessions by traffic source. Colour shows the channel category.
+</figcaption>
 </figure>
 </div>
-</section>
-<section id="key-events" class="level2">
-<h2 class="anchored" data-anchor-id="key-events">Key events</h2>
-<div id="tbl-events" class="cell quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl quarto-uncaptioned" id="tbl-events-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;2
-</figcaption>
-<div aria-describedby="tbl-events-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="placeholder"><b>Coming soon: Key-event conversion</b><br>Resume PDF downloads (<code>file_download</code>), outbound clicks to GitHub and LinkedIn (<code>click</code>), and deck opens, as a share of sessions.</div>
 </div>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Channel</th>
+<th>Sessions</th>
+<th>Share</th>
+<th>Visitors</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Direct</td>
+<td>124</td>
+<td>70%</td>
+<td>91</td>
+</tr>
+<tr class="even">
+<td>Referral</td>
+<td>28</td>
+<td>16%</td>
+<td>17</td>
+</tr>
+<tr class="odd">
+<td>Organic search</td>
+<td>23</td>
+<td>13%</td>
+<td>23</td>
+</tr>
+<tr class="even">
+<td>Organic social</td>
+<td>2</td>
+<td>1%</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>Seven in ten sessions were direct, which mostly means people typing the URL or opening a link I sent in an application, a resume or an email. Search brought 23 visitors (Google 17, Bing 6), and the 6 sessions from canvas.cpp.edu most likely came from links I shared in my Cal Poly Pomona courses. Social media brought just 2 sessions all year, even though LinkedIn is where recruiters look.</p>
+</section>
+<section id="devices-and-locations" class="level2">
+<h2 class="anchored" data-anchor-id="devices-and-locations">Devices and locations</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-geo" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-geo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="traffic-report_files/figure-html/fig-geo-1.png" class="img-fluid figure-img" width="1600">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-geo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Left: sessions by country (top 12). Right: US sessions by state, where Wix could tell.
+</figcaption>
 </figure>
 </div>
+</div>
+</div>
+<p>Desktop carried 60% of sessions (106) and mobile 40% (71), so the mobile layout matters almost as much as the desktop one. Three quarters of sessions came from the United States, and within the US, California led with 61, close to home. New York was second with 18. Wix couldn’t place 41 US sessions in a state. Brazil, Armenia, China, the UAE, Mexico and Canada each sent a handful.</p>
 </section>
-<section id="looker-studio-dashboard" class="level2">
-<h2 class="anchored" data-anchor-id="looker-studio-dashboard">Looker Studio dashboard</h2>
-<!-- Paste your Looker Studio embed URL into src, then delete the placeholder div below. -->
-<!-- <div class="deck-frame" style="aspect-ratio:4/3"><iframe src="https://lookerstudio.google.com/embed/reporting/REPORT-ID/page/PAGE-ID" title="Portfolio traffic dashboard" allowfullscreen></iframe></div> -->
-<div class="placeholder"><b>Coming soon: interactive Looker Studio dashboard</b><br>Traffic, channels and key events with a date filter, connected straight to the BigQuery export.</div>
+<section id="insights" class="level2">
+<h2 class="anchored" data-anchor-id="insights">Insights</h2>
+<ol type="1">
+<li><strong>Visitors don’t come back.</strong> Returning visitors were 0%. Most people looked once, often at a single page (75% bounce rate), and left.</li>
+<li><strong>I am the main traffic source.</strong> Direct and course links make up most visits, so traffic rises when I’m actively applying or sharing and falls when I stop.</li>
+<li><strong>Search and social are almost untapped.</strong> Organic search is a small but steady stream that can grow with better page titles and descriptions, and social, at 1%, is the biggest gap.</li>
+<li><strong>When people stay, they stay long.</strong> The August and October sessions show that visitors who get past the first page spend real time.</li>
+</ol>
 </section>
-<section id="insights-and-next-steps" class="level2">
-<h2 class="anchored" data-anchor-id="insights-and-next-steps">Insights and next steps</h2>
-<div class="callout callout-style-simple callout-note">
-<div class="callout-body d-flex">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-body-container">
-<p>Written once enough data has built up. With a new personal site, traffic will be small, so I’ll keep this descriptive and won’t read much into day-to-day swings.</p>
-</div>
-</div>
-</div>
+<section id="what-im-changing" class="level2">
+<h2 class="anchored" data-anchor-id="what-im-changing">What I’m changing</h2>
+<ul>
+<li><strong>Give people a reason to come back:</strong> project pages with full case studies, plus new work added regularly, instead of a single gallery.</li>
+<li><strong>Put LinkedIn to work:</strong> link the portfolio in my LinkedIn profile and Featured section, and share each new project there.</li>
+<li><strong>Search-ready pages:</strong> every page on this site has its own title, description and social preview card (<a href="../traffic/search-seo.html">Search &amp; SEO</a>).</li>
+<li><strong>Measure what matters:</strong> GA4 on this site will track resume downloads and outbound clicks to GitHub and LinkedIn, so I can see whether visits turn into actions, not just page views (<a href="../traffic/tracking-setup.html">How the tracking works</a>).</li>
+</ul>
+<p>Targets for the first six months: a returning-visitor share above 10%, social above 10% of sessions, and a bounce rate under 60%.</p>
 </section>
-<section id="how-the-data-is-pulled" class="level2">
-<h2 class="anchored" data-anchor-id="how-the-data-is-pulled">How the data is pulled</h2>
-<p>The SQL below runs on the GA4 BigQuery export for this site and writes the CSVs this page reads. Replace <code>PROJECT.analytics_XXXXXXX</code> with the export dataset.</p>
+<section id="next-ga4-on-this-site" class="level2">
+<h2 class="anchored" data-anchor-id="next-ga4-on-this-site">Next: GA4 on this site</h2>
+<p>Once this Quarto site launches, GA4 will collect its traffic and export it to BigQuery. The queries below turn the raw events into the same tables this report uses: daily traffic, channels, top pages and key events. Once a few months of data build up, this page will compare the new site against the simrankcreative.com baseline above.</p>
 <div class="callout callout-style-simple callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -499,7 +560,7 @@ pages.csv and key_events.csv
   </div>
   <div class="rail-sep"></div>
   <div class="rail-group">
-    <a data-href="traffic/traffic-report.html" data-tip="Traffic Report (GA4)" aria-label="Traffic Report"><i class="bi bi-bar-chart-line"></i></a>
+    <a data-href="traffic/traffic-report.html" data-tip="Traffic Report" aria-label="Traffic Report"><i class="bi bi-bar-chart-line"></i></a>
     <a data-href="traffic/search-seo.html" data-tip="Search &amp; SEO" aria-label="Search and SEO"><i class="bi bi-search"></i></a>
     <a data-href="traffic/tracking-setup.html" data-tip="How the Tracking Works" aria-label="Tracking setup"><i class="bi bi-diagram-3"></i></a>
   </div>

@@ -1,7 +1,7 @@
 ---
-title: "Who Visits This Portfolio?"
-subtitle: "GA4 traffic and engagement report for this website"
-description: "Traffic analytics for Simran Kaur's portfolio: GA4 data exported to BigQuery, analyzed in SQL and R, with a Looker Studio dashboard."
+title: "Who Visits My Portfolio?"
+subtitle: "A year of real traffic on simrankcreative.com, and the tracking plan for this site"
+description: "Website traffic analytics for Simran Kaur's portfolio: 177 sessions from 132 visitors on simrankcreative.com (Nov 2025 – Nov 2026) broken down by month, channel, device and location, with insights and a GA4 plan for this Quarto site."
 toc: true
 toc-location: left
 toc-title: "On this page"
@@ -12,151 +12,146 @@ toc-title: "On this page"
 #| include: false
 here_path <- function(p) file.path(Sys.getenv("QUARTO_PROJECT_DIR", ".."), p)
 source(here_path("R/theme_sim.R"))
-ga <- function(f) here_path(file.path("data/ga4-site", f))
-has <- function(f) file.exists(ga(f))
-read_ga <- function(f) readr::read_csv(ga(f), show_col_types = FALSE)
-placeholder <- function(what, how) {
-  knitr::asis_output(sprintf('<div class="placeholder"><b>Coming soon: %s</b><br>%s</div>', what, how))
-}
-daily <- if (has("daily.csv")) read_ga("daily.csv") else NULL
+wix <- function(f) readr::read_csv(here_path(file.path("data/wix-site", f)), show_col_types = FALSE)
+monthly <- wix("monthly.csv"); cats <- wix("categories.csv"); src <- wix("sources.csv")
+dev <- wix("devices.csv"); ctry <- wix("countries.csv"); st <- wix("us_states.csv")
+tot_s <- sum(monthly$sessions); tot_pv <- sum(monthly$page_views)
 ```
 
 ::: {.facts}
 ::: {.fact}
-##### Property
-This site (GA4)
+##### Site
+simrankcreative.com (my Wix portfolio)
 :::
 ::: {.fact}
-##### Pipeline
-GA4 → BigQuery → R / Looker Studio
+##### Source
+Wix Analytics, exported by hand
 :::
 ::: {.fact}
 ##### Period
-`r if (is.null(daily)) "Collection starting" else paste(format(min(daily$date), "%b %d"), "–", format(max(daily$date), "%b %d, %Y"))`
+Nov 15, 2025 – Nov 30, 2026
 :::
 ::: {.fact}
-##### Audience
-Me, and anyone reviewing my work
+##### Next
+GA4 on this Quarto site
 :::
 :::
 
 ## Why track a portfolio?
 
-A portfolio only helps if the right people find it and reach the resume or the projects. This page treats the site like a small product: where do visitors come from, which projects do they open, and how many reach a key action like downloading my resume or clicking through to GitHub.
+A portfolio only helps if the right people find it and keep going past the first page. So I treat mine like a small product: how many people come, where they come from, what device they're on, and whether they come back. This report uses a full year of real data from my existing portfolio, simrankcreative.com, to set a baseline before this new site goes live.
 
 **Questions this report answers**
 
-- Q1. How much traffic does the site get, and how engaged is it?
-- Q2. Which channels bring visitors: direct links from applications, search, LinkedIn or referrals?
-- Q3. Which pages and projects get the most attention?
-- Q4. What share of sessions reaches a key event (resume download, outbound click to GitHub or LinkedIn)?
+- Q1. How much traffic does the site get, and when?
+- Q2. Which channels bring visitors?
+- Q3. What devices and locations do visitors use?
+- Q4. Do people come back?
 
 ## Headline numbers
 
-```{r}
-#| label: kpis
-#| results: asis
-if (is.null(daily)) {
-  placeholder("KPI tiles (users, sessions, engagement rate, key-event rate)",
-              "These fill in automatically once <code>data/ga4-site/daily.csv</code> is exported from BigQuery and the page is re-rendered.")
-} else {
-  k <- daily |> summarise(users = sum(users), sessions = sum(sessions),
-                          eng = sum(engaged_sessions) / sum(sessions), pv = sum(page_views))
-  cat(sprintf('<div class="grid-4">
-<div class="card-soft stat"><span class="num">%s</span><span class="lbl">users</span></div>
-<div class="card-soft stat"><span class="num">%s</span><span class="lbl">sessions</span></div>
-<div class="card-soft stat"><span class="num">%s</span><span class="lbl">engagement rate</span></div>
-<div class="card-soft stat"><span class="num">%s</span><span class="lbl">page views</span></div></div>',
-    comma(k$users), comma(k$sessions), percent(k$eng, accuracy = 1), comma(k$pv)))
-}
+```{=html}
+<div class="grid-4">
+<div class="card-soft stat"><span class="num">177</span><span class="lbl">site sessions</span></div>
+<div class="card-soft stat"><span class="num">132</span><span class="lbl">unique visitors</span></div>
+<div class="card-soft stat"><span class="num">285</span><span class="lbl">page views (1.6 per session)</span></div>
+<div class="card-soft stat"><span class="num">75%</span><span class="lbl">bounce rate · 3m 30s avg. session</span></div>
+</div>
 ```
+
+Every one of the 132 visitors was new. Nobody came back during the year, which is the clearest finding in the whole report.
 
 ## Traffic over time
 
 ```{r}
-#| label: fig-daily
+#| label: fig-monthly
+#| fig-cap: "Sessions and page views by month on simrankcreative.com. November 2025 starts on the 15th."
 #| fig-width: 10
-#| fig-height: 4
-#| results: asis
-if (is.null(daily)) {
-  placeholder("Daily sessions and engaged sessions",
-              "A line chart of sessions per day, with application and presentation dates marked so spikes can be traced to what caused them.")
-} else {
-  daily |> pivot_longer(c(sessions, engaged_sessions)) |>
-    ggplot(aes(date, value, colour = name)) + geom_line(linewidth = 1.1) +
-    scale_colour_manual(values = c(sessions = sim_pal[["lav"]], engaged_sessions = sim_pal[["purple"]]),
-                        labels = c("Engaged sessions", "Sessions")) +
-    labs(x = NULL, y = "Per day") + theme_sim()
-}
+#| fig-height: 4.2
+monthly |>
+  mutate(lab = format(month, "%b\n%y")) |>
+  ggplot(aes(month)) +
+  geom_col(aes(y = page_views, fill = "Page views"), width = 22) +
+  geom_col(aes(y = sessions, fill = "Sessions"), width = 12) +
+  geom_text(aes(y = page_views, label = page_views), vjust = -.5, size = 3.4, colour = sim_pal[["muted"]]) +
+  scale_fill_manual(values = c("Page views" = sim_pal[["lav"]], "Sessions" = sim_pal[["purple"]])) +
+  scale_x_date(date_breaks = "1 month", date_labels = "%b\n%y", expand = expansion(add = 12)) +
+  scale_y_continuous(expand = expansion(mult = c(0, .12))) +
+  labs(x = NULL, y = NULL) + theme_sim()
 ```
+
+The first six weeks did most of the work: November 15 through December brought 77 sessions, 44% of the year. Traffic then faded to almost nothing from February to June (22 sessions in five months) and picked up again from July to October. Those later visits were fewer but deeper. Average sessions ran over 8 minutes in August and 9.5 minutes in October, compared with seconds in the quiet months.
 
 ## Where visitors come from
 
 ```{r}
-#| label: fig-channels
+#| label: fig-sources
+#| fig-cap: "Sessions by traffic source. Colour shows the channel category."
 #| fig-width: 10
-#| fig-height: 4.5
-#| results: asis
-if (!has("channels.csv")) {
-  placeholder("Sessions and engagement by source / medium",
-              "Bars for each channel (direct, LinkedIn, Google organic, GitHub, referrals) with engagement rate labels.")
-} else {
-  read_ga("channels.csv") |>
-    mutate(channel = fct_reorder(paste(source, "/", medium), sessions),
-           rate = engaged_sessions / sessions) |>
-    ggplot(aes(sessions, channel)) + geom_col(fill = sim_pal["purple"], width = .7) +
-    geom_text(aes(label = percent(rate, accuracy = 1)), hjust = -.2, fontface = "bold", colour = sim_pal["berry"]) +
-    scale_x_continuous(expand = expansion(mult = c(0, .15))) +
-    labs(x = "Sessions", y = NULL, subtitle = "Label = engagement rate") + theme_sim()
-}
+#| fig-height: 4
+src |>
+  mutate(source = fct_reorder(source, sessions),
+         category = factor(category, levels = c("Direct", "Referral", "Organic search", "Organic social"))) |>
+  ggplot(aes(sessions, source, fill = category)) +
+  geom_col(width = .7) +
+  geom_text(aes(label = sessions), hjust = -.3, fontface = "bold", colour = sim_pal[["ink"]]) +
+  scale_fill_manual(values = c(Direct = sim_pal[["purple"]], Referral = sim_pal[["berry"]],
+                               `Organic search` = sim_pal[["lav"]], `Organic social` = sim_pal[["powder"]])) +
+  scale_x_continuous(expand = expansion(mult = c(0, .1))) +
+  labs(x = "Sessions", y = NULL) + theme_sim()
 ```
 
-## Most-viewed pages
+| Channel | Sessions | Share | Visitors |
+|---|---|---|---|
+| Direct | 124 | 70% | 91 |
+| Referral | 28 | 16% | 17 |
+| Organic search | 23 | 13% | 23 |
+| Organic social | 2 | 1% | 2 |
+
+Seven in ten sessions were direct, which mostly means people typing the URL or opening a link I sent in an application, a resume or an email. Search brought 23 visitors (Google 17, Bing 6), and the 6 sessions from canvas.cpp.edu most likely came from links I shared in my Cal Poly Pomona courses. Social media brought just 2 sessions all year, even though LinkedIn is where recruiters look.
+
+## Devices and locations
 
 ```{r}
-#| label: tbl-pages
-#| results: asis
-if (!has("pages.csv")) {
-  placeholder("Top pages table",
-              "Views, users and average engagement time for each page, so I can see which projects hold attention and which get skipped.")
-} else {
-  read_ga("pages.csv") |> arrange(desc(views)) |> head(12) |>
-    mutate(avg_engagement_sec = round(avg_engagement_sec)) |>
-    rename(Page = page_path, Views = views, Users = users, `Avg. engaged sec` = avg_engagement_sec) |>
-    knitr::kable() |> print()
-}
+#| label: fig-geo
+#| fig-cap: "Left: sessions by country (top 12). Right: US sessions by state, where Wix could tell."
+#| fig-width: 10
+#| fig-height: 4.6
+library(patchwork)
+p1 <- ctry |> mutate(country = fct_reorder(country, sessions)) |>
+  ggplot(aes(sessions, country)) + geom_col(fill = sim_pal[["purple"]], width = .7) +
+  geom_text(aes(label = sessions), hjust = -.3, size = 3.4) +
+  scale_x_continuous(expand = expansion(mult = c(0, .15))) + labs(x = "Sessions", y = NULL) + theme_sim(12)
+p2 <- st |> mutate(state = fct_reorder(state, sessions),
+                   unk = state == "Unknown") |>
+  ggplot(aes(sessions, state, fill = unk)) + geom_col(width = .7, show.legend = FALSE) +
+  geom_text(aes(label = sessions), hjust = -.3, size = 3.4) +
+  scale_fill_manual(values = c(`FALSE` = sim_pal[["berry"]], `TRUE` = sim_pal[["lav"]])) +
+  scale_x_continuous(expand = expansion(mult = c(0, .15))) + labs(x = "US sessions", y = NULL) + theme_sim(12)
+p1 + p2
 ```
 
-## Key events
+Desktop carried 60% of sessions (106) and mobile 40% (71), so the mobile layout matters almost as much as the desktop one. Three quarters of sessions came from the United States, and within the US, California led with 61, close to home. New York was second with 18. Wix couldn't place 41 US sessions in a state. Brazil, Armenia, China, the UAE, Mexico and Canada each sent a handful.
 
-```{r}
-#| label: tbl-events
-#| results: asis
-if (!has("key_events.csv")) {
-  placeholder("Key-event conversion",
-              "Resume PDF downloads (<code>file_download</code>), outbound clicks to GitHub and LinkedIn (<code>click</code>), and deck opens, as a share of sessions.")
-} else {
-  read_ga("key_events.csv") |> knitr::kable() |> print()
-}
-```
+## Insights
 
-## Looker Studio dashboard
+1. **Visitors don't come back.** Returning visitors were 0%. Most people looked once, often at a single page (75% bounce rate), and left.
+2. **I am the main traffic source.** Direct and course links make up most visits, so traffic rises when I'm actively applying or sharing and falls when I stop.
+3. **Search and social are almost untapped.** Organic search is a small but steady stream that can grow with better page titles and descriptions, and social, at 1%, is the biggest gap.
+4. **When people stay, they stay long.** The August and October sessions show that visitors who get past the first page spend real time.
 
-```{=html}
-<!-- Paste your Looker Studio embed URL into src, then delete the placeholder div below. -->
-<!-- <div class="deck-frame" style="aspect-ratio:4/3"><iframe src="https://lookerstudio.google.com/embed/reporting/REPORT-ID/page/PAGE-ID" title="Portfolio traffic dashboard" allowfullscreen></iframe></div> -->
-<div class="placeholder"><b>Coming soon: interactive Looker Studio dashboard</b><br>Traffic, channels and key events with a date filter, connected straight to the BigQuery export.</div>
-```
+## What I'm changing
 
-## Insights and next steps
+- **Give people a reason to come back:** project pages with full case studies, plus new work added regularly, instead of a single gallery.
+- **Put LinkedIn to work:** link the portfolio in my LinkedIn profile and Featured section, and share each new project there.
+- **Search-ready pages:** every page on this site has its own title, description and social preview card ([Search & SEO](search-seo.qmd)).
+- **Measure what matters:** GA4 on this site will track resume downloads and outbound clicks to GitHub and LinkedIn, so I can see whether visits turn into actions, not just page views ([How the tracking works](tracking-setup.qmd)).
 
-::: {.callout-note appearance="simple"}
-Written once enough data has built up. With a new personal site, traffic will be small, so I'll keep this descriptive and won't read much into day-to-day swings.
-:::
+Targets for the first six months: a returning-visitor share above 10%, social above 10% of sessions, and a bounce rate under 60%.
 
-## How the data is pulled
+## Next: GA4 on this site
 
-The SQL below runs on the GA4 BigQuery export for this site and writes the CSVs this page reads. Replace `PROJECT.analytics_XXXXXXX` with the export dataset.
+Once this Quarto site launches, GA4 will collect its traffic and export it to BigQuery. The queries below turn the raw events into the same tables this report uses: daily traffic, channels, top pages and key events. Once a few months of data build up, this page will compare the new site against the simrankcreative.com baseline above.
 
 ::: {.callout-tip collapse="true" appearance="simple"}
 ## daily.csv: users, sessions, engagement by day

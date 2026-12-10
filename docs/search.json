@@ -72,72 +72,65 @@
   {
     "objectID": "traffic/traffic-report.html",
     "href": "traffic/traffic-report.html",
-    "title": "Who Visits This Portfolio?",
+    "title": "Who Visits My Portfolio?",
     "section": "",
-    "text": "This site (GA4)\n\n\n\nGA4 → BigQuery → R / Looker Studio\n\n\n\nCollection starting\n\n\n\nMe, and anyone reviewing my work"
+    "text": "simrankcreative.com (my Wix portfolio)\n\n\n\nWix Analytics, exported by hand\n\n\n\nNov 15, 2025 – Nov 30, 2026\n\n\n\nGA4 on this Quarto site"
   },
   {
     "objectID": "traffic/traffic-report.html#why-track-a-portfolio",
     "href": "traffic/traffic-report.html#why-track-a-portfolio",
-    "title": "Who Visits This Portfolio?",
+    "title": "Who Visits My Portfolio?",
     "section": "Why track a portfolio?",
-    "text": "Why track a portfolio?\nA portfolio only helps if the right people find it and reach the resume or the projects. This page treats the site like a small product: where do visitors come from, which projects do they open, and how many reach a key action like downloading my resume or clicking through to GitHub.\nQuestions this report answers\n\nQ1. How much traffic does the site get, and how engaged is it?\nQ2. Which channels bring visitors: direct links from applications, search, LinkedIn or referrals?\nQ3. Which pages and projects get the most attention?\nQ4. What share of sessions reaches a key event (resume download, outbound click to GitHub or LinkedIn)?"
+    "text": "Why track a portfolio?\nA portfolio only helps if the right people find it and keep going past the first page. So I treat mine like a small product: how many people come, where they come from, what device they’re on, and whether they come back. This report uses a full year of real data from my existing portfolio, simrankcreative.com, to set a baseline before this new site goes live.\nQuestions this report answers\n\nQ1. How much traffic does the site get, and when?\nQ2. Which channels bring visitors?\nQ3. What devices and locations do visitors use?\nQ4. Do people come back?"
   },
   {
     "objectID": "traffic/traffic-report.html#headline-numbers",
     "href": "traffic/traffic-report.html#headline-numbers",
-    "title": "Who Visits This Portfolio?",
+    "title": "Who Visits My Portfolio?",
     "section": "Headline numbers",
-    "text": "Headline numbers\nComing soon: KPI tiles (users, sessions, engagement rate, key-event rate)These fill in automatically once data/ga4-site/daily.csv is exported from BigQuery and the page is re-rendered."
+    "text": "Headline numbers\n\n177site sessions\n132unique visitors\n285page views (1.6 per session)\n75%bounce rate · 3m 30s avg. session\n\nEvery one of the 132 visitors was new. Nobody came back during the year, which is the clearest finding in the whole report."
   },
   {
     "objectID": "traffic/traffic-report.html#traffic-over-time",
     "href": "traffic/traffic-report.html#traffic-over-time",
-    "title": "Who Visits This Portfolio?",
+    "title": "Who Visits My Portfolio?",
     "section": "Traffic over time",
-    "text": "Traffic over time\nComing soon: Daily sessions and engaged sessionsA line chart of sessions per day, with application and presentation dates marked so spikes can be traced to what caused them."
+    "text": "Traffic over time\n\n\n\n\n\n\n\n\nFigure 1: Sessions and page views by month on simrankcreative.com. November 2025 starts on the 15th.\n\n\n\n\n\nThe first six weeks did most of the work: November 15 through December brought 77 sessions, 44% of the year. Traffic then faded to almost nothing from February to June (22 sessions in five months) and picked up again from July to October. Those later visits were fewer but deeper. Average sessions ran over 8 minutes in August and 9.5 minutes in October, compared with seconds in the quiet months."
   },
   {
     "objectID": "traffic/traffic-report.html#where-visitors-come-from",
     "href": "traffic/traffic-report.html#where-visitors-come-from",
-    "title": "Who Visits This Portfolio?",
+    "title": "Who Visits My Portfolio?",
     "section": "Where visitors come from",
-    "text": "Where visitors come from\nComing soon: Sessions and engagement by source / mediumBars for each channel (direct, LinkedIn, Google organic, GitHub, referrals) with engagement rate labels."
+    "text": "Where visitors come from\n\n\n\n\n\n\n\n\nFigure 2: Sessions by traffic source. Colour shows the channel category.\n\n\n\n\n\n\n\n\nChannel\nSessions\nShare\nVisitors\n\n\n\n\nDirect\n124\n70%\n91\n\n\nReferral\n28\n16%\n17\n\n\nOrganic search\n23\n13%\n23\n\n\nOrganic social\n2\n1%\n2\n\n\n\nSeven in ten sessions were direct, which mostly means people typing the URL or opening a link I sent in an application, a resume or an email. Search brought 23 visitors (Google 17, Bing 6), and the 6 sessions from canvas.cpp.edu most likely came from links I shared in my Cal Poly Pomona courses. Social media brought just 2 sessions all year, even though LinkedIn is where recruiters look."
   },
   {
-    "objectID": "traffic/traffic-report.html#most-viewed-pages",
-    "href": "traffic/traffic-report.html#most-viewed-pages",
-    "title": "Who Visits This Portfolio?",
-    "section": "Most-viewed pages",
-    "text": "Most-viewed pages\n\n\n\nTable 1\n\n\nComing soon: Top pages tableViews, users and average engagement time for each page, so I can see which projects hold attention and which get skipped."
+    "objectID": "traffic/traffic-report.html#devices-and-locations",
+    "href": "traffic/traffic-report.html#devices-and-locations",
+    "title": "Who Visits My Portfolio?",
+    "section": "Devices and locations",
+    "text": "Devices and locations\n\n\n\n\n\n\n\n\nFigure 3: Left: sessions by country (top 12). Right: US sessions by state, where Wix could tell.\n\n\n\n\n\nDesktop carried 60% of sessions (106) and mobile 40% (71), so the mobile layout matters almost as much as the desktop one. Three quarters of sessions came from the United States, and within the US, California led with 61, close to home. New York was second with 18. Wix couldn’t place 41 US sessions in a state. Brazil, Armenia, China, the UAE, Mexico and Canada each sent a handful."
   },
   {
-    "objectID": "traffic/traffic-report.html#key-events",
-    "href": "traffic/traffic-report.html#key-events",
-    "title": "Who Visits This Portfolio?",
-    "section": "Key events",
-    "text": "Key events\n\n\n\nTable 2\n\n\nComing soon: Key-event conversionResume PDF downloads (file_download), outbound clicks to GitHub and LinkedIn (click), and deck opens, as a share of sessions."
+    "objectID": "traffic/traffic-report.html#insights",
+    "href": "traffic/traffic-report.html#insights",
+    "title": "Who Visits My Portfolio?",
+    "section": "Insights",
+    "text": "Insights\n\nVisitors don’t come back. Returning visitors were 0%. Most people looked once, often at a single page (75% bounce rate), and left.\nI am the main traffic source. Direct and course links make up most visits, so traffic rises when I’m actively applying or sharing and falls when I stop.\nSearch and social are almost untapped. Organic search is a small but steady stream that can grow with better page titles and descriptions, and social, at 1%, is the biggest gap.\nWhen people stay, they stay long. The August and October sessions show that visitors who get past the first page spend real time."
   },
   {
-    "objectID": "traffic/traffic-report.html#looker-studio-dashboard",
-    "href": "traffic/traffic-report.html#looker-studio-dashboard",
-    "title": "Who Visits This Portfolio?",
-    "section": "Looker Studio dashboard",
-    "text": "Looker Studio dashboard\n\n\nComing soon: interactive Looker Studio dashboardTraffic, channels and key events with a date filter, connected straight to the BigQuery export."
+    "objectID": "traffic/traffic-report.html#what-im-changing",
+    "href": "traffic/traffic-report.html#what-im-changing",
+    "title": "Who Visits My Portfolio?",
+    "section": "What I’m changing",
+    "text": "What I’m changing\n\nGive people a reason to come back: project pages with full case studies, plus new work added regularly, instead of a single gallery.\nPut LinkedIn to work: link the portfolio in my LinkedIn profile and Featured section, and share each new project there.\nSearch-ready pages: every page on this site has its own title, description and social preview card (Search & SEO).\nMeasure what matters: GA4 on this site will track resume downloads and outbound clicks to GitHub and LinkedIn, so I can see whether visits turn into actions, not just page views (How the tracking works).\n\nTargets for the first six months: a returning-visitor share above 10%, social above 10% of sessions, and a bounce rate under 60%."
   },
   {
-    "objectID": "traffic/traffic-report.html#insights-and-next-steps",
-    "href": "traffic/traffic-report.html#insights-and-next-steps",
-    "title": "Who Visits This Portfolio?",
-    "section": "Insights and next steps",
-    "text": "Insights and next steps\n\n\n\n\n\n\nWritten once enough data has built up. With a new personal site, traffic will be small, so I’ll keep this descriptive and won’t read much into day-to-day swings."
-  },
-  {
-    "objectID": "traffic/traffic-report.html#how-the-data-is-pulled",
-    "href": "traffic/traffic-report.html#how-the-data-is-pulled",
-    "title": "Who Visits This Portfolio?",
-    "section": "How the data is pulled",
-    "text": "How the data is pulled\nThe SQL below runs on the GA4 BigQuery export for this site and writes the CSVs this page reads. Replace PROJECT.analytics_XXXXXXX with the export dataset.\n\n\n\n\n\n\ndaily.csv: users, sessions, engagement by day\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    PARSE_DATE('%Y%m%d', event_date) AS date,\n    user_pseudo_id,\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged,\n    event_name\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n)\nSELECT\n  date,\n  COUNT(DISTINCT user_pseudo_id)                        AS users,\n  COUNT(DISTINCT session_key)                           AS sessions,\n  COUNT(DISTINCT IF(engaged = '1', session_key, NULL))  AS engaged_sessions,\n  COUNTIF(event_name = 'page_view')                     AS page_views\nFROM ev\nGROUP BY date\nORDER BY date;\n\n\n\n\n\n\n\n\n\nchannels.csv: sessions by first source / medium\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    event_timestamp,\n    collected_traffic_source.manual_source AS src,\n    collected_traffic_source.manual_medium AS med,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n),\nsessions AS (\n  SELECT session_key,\n    ARRAY_AGG(STRUCT(src, med) IGNORE NULLS ORDER BY event_timestamp LIMIT 1)[SAFE_OFFSET(0)] AS t,\n    LOGICAL_OR(engaged = '1') AS is_engaged\n  FROM ev GROUP BY session_key\n)\nSELECT IFNULL(t.src, '(direct)') AS source, IFNULL(t.med, '(none)') AS medium,\n       COUNT(*) AS sessions, COUNTIF(is_engaged) AS engaged_sessions\nFROM sessions GROUP BY 1, 2 ORDER BY sessions DESC;\n\n\n\n\n\n\n\n\n\npages.csv and key_events.csv\n\n\n\n\n\n-- pages.csv\nSELECT\n  REGEXP_EXTRACT((SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location'),\n                 r'github\\.io(/[^?#]*)') AS page_path,\n  COUNTIF(event_name = 'page_view') AS views,\n  COUNT(DISTINCT user_pseudo_id) AS users,\n  SAFE_DIVIDE(SUM((SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'engagement_time_msec')) / 1000,\n              COUNT(DISTINCT user_pseudo_id)) AS avg_engagement_sec\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nGROUP BY page_path ORDER BY views DESC;\n\n-- key_events.csv\nSELECT\n  CASE\n    WHEN event_name = 'file_download' THEN 'Resume download'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%github%' THEN 'GitHub click'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%linkedin%' THEN 'LinkedIn click'\n  END AS key_event,\n  COUNT(*) AS events, COUNT(DISTINCT user_pseudo_id) AS users\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nWHERE event_name IN ('file_download', 'click')\nGROUP BY key_event HAVING key_event IS NOT NULL;"
+    "objectID": "traffic/traffic-report.html#next-ga4-on-this-site",
+    "href": "traffic/traffic-report.html#next-ga4-on-this-site",
+    "title": "Who Visits My Portfolio?",
+    "section": "Next: GA4 on this site",
+    "text": "Next: GA4 on this site\nOnce this Quarto site launches, GA4 will collect its traffic and export it to BigQuery. The queries below turn the raw events into the same tables this report uses: daily traffic, channels, top pages and key events. Once a few months of data build up, this page will compare the new site against the simrankcreative.com baseline above.\n\n\n\n\n\n\ndaily.csv: users, sessions, engagement by day\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    PARSE_DATE('%Y%m%d', event_date) AS date,\n    user_pseudo_id,\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged,\n    event_name\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n)\nSELECT\n  date,\n  COUNT(DISTINCT user_pseudo_id)                        AS users,\n  COUNT(DISTINCT session_key)                           AS sessions,\n  COUNT(DISTINCT IF(engaged = '1', session_key, NULL))  AS engaged_sessions,\n  COUNTIF(event_name = 'page_view')                     AS page_views\nFROM ev\nGROUP BY date\nORDER BY date;\n\n\n\n\n\n\n\n\n\nchannels.csv: sessions by first source / medium\n\n\n\n\n\nWITH ev AS (\n  SELECT\n    CONCAT(user_pseudo_id, '-', CAST((SELECT value.int_value FROM UNNEST(event_params)\n                                      WHERE key = 'ga_session_id') AS STRING)) AS session_key,\n    event_timestamp,\n    collected_traffic_source.manual_source AS src,\n    collected_traffic_source.manual_medium AS med,\n    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'session_engaged') AS engaged\n  FROM `PROJECT.analytics_XXXXXXX.events_*`\n),\nsessions AS (\n  SELECT session_key,\n    ARRAY_AGG(STRUCT(src, med) IGNORE NULLS ORDER BY event_timestamp LIMIT 1)[SAFE_OFFSET(0)] AS t,\n    LOGICAL_OR(engaged = '1') AS is_engaged\n  FROM ev GROUP BY session_key\n)\nSELECT IFNULL(t.src, '(direct)') AS source, IFNULL(t.med, '(none)') AS medium,\n       COUNT(*) AS sessions, COUNTIF(is_engaged) AS engaged_sessions\nFROM sessions GROUP BY 1, 2 ORDER BY sessions DESC;\n\n\n\n\n\n\n\n\n\npages.csv and key_events.csv\n\n\n\n\n\n-- pages.csv\nSELECT\n  REGEXP_EXTRACT((SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location'),\n                 r'github\\.io(/[^?#]*)') AS page_path,\n  COUNTIF(event_name = 'page_view') AS views,\n  COUNT(DISTINCT user_pseudo_id) AS users,\n  SAFE_DIVIDE(SUM((SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'engagement_time_msec')) / 1000,\n              COUNT(DISTINCT user_pseudo_id)) AS avg_engagement_sec\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nGROUP BY page_path ORDER BY views DESC;\n\n-- key_events.csv\nSELECT\n  CASE\n    WHEN event_name = 'file_download' THEN 'Resume download'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%github%' THEN 'GitHub click'\n    WHEN event_name = 'click' AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'link_domain') LIKE '%linkedin%' THEN 'LinkedIn click'\n  END AS key_event,\n  COUNT(*) AS events, COUNT(DISTINCT user_pseudo_id) AS users\nFROM `PROJECT.analytics_XXXXXXX.events_*`\nWHERE event_name IN ('file_download', 'click')\nGROUP BY key_event HAVING key_event IS NOT NULL;"
   },
   {
     "objectID": "marketing.html",
