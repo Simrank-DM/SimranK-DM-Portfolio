@@ -1,0 +1,92 @@
+---
+title: "The Chai Shop"
+subtitle: "Hand-drawn illustration and brand identity for a chai brand"
+description: "Brand identity by Simran Kaur for The Chai Shop: a hand-drawn illustration of a kettle pouring spiced chai through lotus vines, a lotus wordmark, a spice pattern, and concept boards for packaging, takeaway, a gift box and a pop-up counter."
+date: 2026-12-10
+categories: [Brand identity, Illustration, Logo design, Packaging]
+image: ../../../images/thumbs/chai-shop.jpg
+image-alt: "The Chai Shop illustration: a kettle pouring chai through lotus vines into a glass"
+---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="The Chai Shop brand boards slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/chai-shop/01.jpg" alt="The Chai Shop brand boards, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/chai-shop/02.jpg" alt="The Chai Shop brand boards, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/chai-shop/03.jpg" alt="The Chai Shop brand boards, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/chai-shop/04.jpg" alt="The Chai Shop brand boards, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/chai-shop/05.jpg" alt="The Chai Shop brand boards, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/chai-shop/06.jpg" alt="The Chai Shop brand boards, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/chai-shop/07.jpg" alt="The Chai Shop brand boards, slide 7" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/chai-shop/08.jpg" alt="The Chai Shop brand boards, slide 8" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/chai-shop/09.jpg" alt="The Chai Shop brand boards, slide 9" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 9</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
+
+::: {.facts}
+::: {.fact}
+##### Project
+Logo design · brand identity
+:::
+::: {.fact}
+##### Scope
+Illustration · wordmark · pattern
+:::
+::: {.fact}
+##### Applications
+Packaging · takeaway · gift box · pop-up
+:::
+::: {.fact}
+##### Motifs
+Lotus · kettle · spices
+:::
+:::
+
+## The brief
+
+Chai is a ritual more than a drink. It's the dented kettle on the stove, the cutting-chai glass, the smell of cardamom and ginger before it's even poured. The Chai Shop needed a brand that carried that feeling, warm and a little nostalgic, but polished enough to sit on a gift box or a shelf of retail packs.
+
+## The illustration
+
+The hero artwork is a full hand-drawn scene. A steel kettle with a pink lotus painted on its side tips over and pours a splash of chai that bursts into star anise, cardamom, cloves and turmeric, landing in a tilted cutting-chai glass. Lotus vines wrap around everything, the handle, the glass, the splash, so the whole piece reads as one loop instead of separate objects. I kept the line work black and the shading soft so it prints well on kraft paper as well as white.
+
+## The wordmark
+
+The logo pairs "The Chai Shop" in a heavy, condensed sans with a single lotus on a curling stem that tucks under the first letters, with one bud hanging below. The bold type keeps it legible from across a counter; the lotus keeps it from feeling cold. It sits in a rounded pill for tags and stickers, and works on its own over photography.
+
+## The pattern
+
+The spices from the splash get their own life as a scattered repeat: star anise, cardamom pods, cloves and turmeric root on cream. It wraps cups, lines gift boxes, covers tissue paper and runs along the front of the counter, so even a plain kraft bag feels on-brand once the pattern sleeve goes on.
+
+## Concept boards
+
+I mocked the identity into the places a chai brand actually lives:
+
+- **Retail packaging:** kraft tea bags with the illustration as a label and a wordmark seal, a white shopping bag, and a stand-up pouch.
+- **Takeaway:** cups with a pattern sleeve, a pulp cup carrier, lotus napkins, wrapped orders and oval stickers.
+- **Gift box:** three patterned tins inside a cream box, with the full illustration printed under the lid and a magenta ribbon.
+- **Pop-up counter:** a wooden kiosk with olive and magenta trim, the illustration as the centerpiece, shelves of packs and tins, and the spice pattern across the front.
+
+These are concept mockups to show how the system scales, not photos of a finished build.
+
+## What I'd take into marketing work
+
+One strong illustration can do a lot of work. Here the same drawing becomes a label, a gift-box reveal and a wall mural, and the spices it's made of become the pattern. That's the same thinking as a campaign system: build one hero asset, then break it into pieces that each still say the brand.
