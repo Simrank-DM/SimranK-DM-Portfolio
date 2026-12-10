@@ -45,12 +45,12 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - text: Marketing
+      - href: marketing.qmd#digital-marketing
+        text: Digital Marketing
+      - text: Marketing Analytics
         menu:
           - href: marketing.qmd#marketing-analytics
-            text: Marketing Analytics
-          - href: marketing.qmd#digital-marketing
-            text: Digital Marketing
+            text: "All analytics projects"
           - href: projects/ma/cep-personalization/index.qmd
             text: "Capstone (CEP)"
       - href: design.qmd
@@ -63,7 +63,9 @@ website:
         text: "Writing & Blog"
       - href: resume.qmd
         text: Resume
-      - text: "Site Analytics"
+      - href: presentation.qmd
+        text: "Beauty Reviews Deck"
+      - text: "Website Traffic Analytics"
         menu:
           - href: traffic/traffic-report.qmd
             text: "Traffic Report"

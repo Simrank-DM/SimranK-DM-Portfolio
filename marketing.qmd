@@ -96,7 +96,7 @@ I work where creative meets performance: picking channels with data, directing c
     if(!panels.some(p=>p.id===id)) id=panels[0].id;
     panels.forEach(p=>p.hidden=p.id!==id);
     tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.tab===id));
-    if(push) history.replaceState(null,'','#'+id);
+    if(push){ history.replaceState(null,'','#'+id); dispatchEvent(new HashChangeEvent('hashchange')); }
   };
   tabs.forEach(t=>t.onclick=()=>show(t.dataset.tab,true));
   show(location.hash.slice(1),false);
