@@ -5,7 +5,7 @@ description: "Resume of Simran Kaur: MS Digital Marketing & Analytics (Cal Poly 
 ---
 
 ```{=html}
-<p><a class="btn-berry" href="resume/Simran-Kaur-Resume.pdf" download>Download PDF</a> <a class="btn-ghost" href="mailto:Simrankdesigns@gmail.com">Simrankdesigns@gmail.com</a> <a class="btn-ghost" href="https://www.linkedin.com/in/simrank09/">LinkedIn</a> <a class="btn-ghost" href="https://github.com/Simrank-DM">GitHub</a> <a class="btn-ghost" href="https://simrankcreative.com">simrankcreative.com</a></p>
+<p><a class="btn-berry" href="resume/Simran-Kaur-Resume.pdf" download>Download PDF</a> <a class="btn-ghost" href="mailto:simrankmarketing@gmail.com">simrankmarketing@gmail.com</a> <a class="btn-ghost" href="https://www.linkedin.com/in/simrank09/">LinkedIn</a> <a class="btn-ghost" href="https://github.com/Simrank-DM">GitHub</a> <a class="btn-ghost" href="https://simrankcreative.com">simrankcreative.com</a></p>
 ```
 
 ## Summary
