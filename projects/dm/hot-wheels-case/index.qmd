@@ -1,0 +1,102 @@
+---
+title: "Hot Wheels Hits the Road to Reach Its Fans"
+subtitle: "Case presentation: keeping a 50-year-old toy brand in the fast lane when kids' attention moves to screens"
+description: "A consumer psychology case analysis of Hot Wheels in 2018: the business problem, 4 Ps, digital practice, competitors, SWOT, brand community and nostalgia theory, a proposed 2 × 2 experiment, and two recommendations for Mattel."
+date: 2026-10-12
+categories: [Consumer psychology, Brand strategy, Experiment design, Toys]
+image: ../../../images/thumbs/hot-wheels.jpg
+image-alt: "Title slide: Hot Wheels Hits the Road to Reach Its Fans"
+---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="Hot Wheels case deck slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/01.jpg" alt="Hot Wheels case deck, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/02.jpg" alt="Hot Wheels case deck, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/03.jpg" alt="Hot Wheels case deck, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/04.jpg" alt="Hot Wheels case deck, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/05.jpg" alt="Hot Wheels case deck, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/06.jpg" alt="Hot Wheels case deck, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/07.jpg" alt="Hot Wheels case deck, slide 7" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/08.jpg" alt="Hot Wheels case deck, slide 8" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/09.jpg" alt="Hot Wheels case deck, slide 9" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/10.jpg" alt="Hot Wheels case deck, slide 10" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/11.jpg" alt="Hot Wheels case deck, slide 11" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/12.jpg" alt="Hot Wheels case deck, slide 12" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/13.jpg" alt="Hot Wheels case deck, slide 13" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/14.jpg" alt="Hot Wheels case deck, slide 14" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/15.jpg" alt="Hot Wheels case deck, slide 15" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/16.jpg" alt="Hot Wheels case deck, slide 16" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/17.jpg" alt="Hot Wheels case deck, slide 17" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/18.jpg" alt="Hot Wheels case deck, slide 18" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/19.jpg" alt="Hot Wheels case deck, slide 19" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/20.jpg" alt="Hot Wheels case deck, slide 20" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/21.jpg" alt="Hot Wheels case deck, slide 21" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/hot-wheels/22.jpg" alt="Hot Wheels case deck, slide 22" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 22</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
+
+::: {.facts}
+::: {.fact}
+##### Course
+IBM 6200 Online Consumer Psychology & Behaviors
+:::
+::: {.fact}
+##### Case
+Schmidt, *The New York Times*, May 20, 2018
+:::
+::: {.fact}
+##### Format
+Team case presentation, Oct 12, 2026
+:::
+::: {.fact}
+##### Theory
+Brand community · nostalgic bonding
+:::
+:::
+
+## The problem
+
+Hot Wheels has sold more than 6 billion cars since 1968 and is the best-selling toy in the world, but by 2018 the path that turned a kid into a lifelong fan was breaking. Kids under eight were spending 48 minutes a day on mobile devices, up from 5 in 2011. Saturday-morning TV no longer reached them, Toys R Us was closing all of its U.S. stores, and Mattel had just posted a $1.1B loss. The brand's energy lived with adult collectors in the Red Line Club and at fan conventions, not with the next generation.
+
+## Analytics objectives
+
+| | Objective | Data | Method | KPI |
+|---|---|---|---|---|
+| AO1 | Quantify the sales lift from Legends Tour stops | Retailer point-of-sale data | Difference-in-differences | % incremental unit sales per stop |
+| AO2 | Find which messages turn fans into engaged community members | Online experiment, N ≈ 400 | 2 × 2 ANOVA with mediation | Change in purchase intent and sign-up rate |
+
+## How I read the case
+
+Three audiences, one positioning: kids are the players, parents are the payers, and adult collectors are the advocates. The digital ecosystem in 2018 served collectors well (the collector site, the Red Line Club, social reveals of Legends Tour builds) and offered little that met kids on their screens. LEGO showed that fan co-creation can run online all year; Hot Wheels only did it on tour.
+
+Two theories frame the research. **Brand community** (Muniz & O'Guinn, 2001) explains why collectors are the brand's biggest asset and why that asset isn't reaching kids. **Nostalgic bonding** (Holbrook & Schindler, 2003) explains the other route in: parents decide what screen-absorbed kids get, and their own childhood cars are the bridge to the next generation.
+
+## Proposed study
+
+A 2 × 2 online experiment with about 400 U.S. adults (parents of kids 4–12 and adult collectors). Ads cross **nostalgic vs. performance appeal** with a **co-create vs. shop-now call to action**, followed by a Qualtrics survey. Purchase intention and community engagement are the outcomes, evoked nostalgia and sense of community are mediators, and segment (parent vs. collector) is the moderator. The expected-results chart in the deck is illustrative, not data.
+
+## Recommendations
+
+1. **Make the Legends Tour an always-on online community.** Open year-round design submissions, livestream the judging, let fans vote on YouTube and TikTok, and use QR codes at every stop to turn attendees into registered members. KPIs: sign-ups per stop, submissions, voting participation, repeat visits.
+2. **Lead with "pass it on" for parents, and meet kids on screens.** Run nostalgic family creative on Instagram, Facebook and YouTube, and pair physical cars with digital play. KPIs: brand lift on purchase intent, attach rate of app-linked cars.
+
+A bonus comparison with Barbie makes the point: a blockbuster moment spikes demand, but a community sustains it. In 2025, North American gross billings for Barbie fell 11% to $651M while Hot Wheels rose 3% to $761M.

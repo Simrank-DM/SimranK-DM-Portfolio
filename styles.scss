@@ -532,3 +532,4 @@ body:has(.cat-banner) #title-block-header { display: none; }
 @media (max-width: 520px) { .pgrid, .pgrid.g3 { grid-template-columns: 1fr; } .cat-banner { aspect-ratio: 4/3; } .cat-over { padding: 1.3rem; } .pimg { aspect-ratio: auto; } }
 .pcard .pimg { background: #fff; }
 .pcard .pimg img[src*="thumbs/"][src$=".png"] { object-fit: contain; padding: 14px !important; }
+.pgrid.g3 .pcard { aspect-ratio: 16/10; }

@@ -4,9 +4,48 @@ subtitle: "R analysis of 300 entries and 36 features, 1937–2021"
 description: "An R project linking box office, merchandise sales, critics and digital engagement (TikTok, Instagram, Google Trends) to Disney Princess popularity, using regression, random forest and clustering."
 date: 2025-12-10
 categories: [R, Regression, Random forest, Entertainment & merchandise]
-image: ../../../images/thumbs/disney.png
-image-alt: "Disney Princess analysis summary"
+image: ../../../images/thumbs/disney.jpg
+image-alt: "Title slide: A data-driven look at Disney box office, merch and social standing"
 ---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="Disney Princess term project deck slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/disney/01.jpg" alt="Disney Princess term project deck, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/02.jpg" alt="Disney Princess term project deck, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/03.jpg" alt="Disney Princess term project deck, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/04.jpg" alt="Disney Princess term project deck, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/05.jpg" alt="Disney Princess term project deck, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/06.jpg" alt="Disney Princess term project deck, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/07.jpg" alt="Disney Princess term project deck, slide 7" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/08.jpg" alt="Disney Princess term project deck, slide 8" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/09.jpg" alt="Disney Princess term project deck, slide 9" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/10.jpg" alt="Disney Princess term project deck, slide 10" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/11.jpg" alt="Disney Princess term project deck, slide 11" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/12.jpg" alt="Disney Princess term project deck, slide 12" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/13.jpg" alt="Disney Princess term project deck, slide 13" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/14.jpg" alt="Disney Princess term project deck, slide 14" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/disney/15.jpg" alt="Disney Princess term project deck, slide 15" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 15</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
 
 ::: {.facts}
 ::: {.fact}
@@ -15,31 +54,49 @@ IBM 5910 Statistics & Data Analysis
 :::
 ::: {.fact}
 ##### Tools
-R · tidyverse
+R · tidyverse · randomForest · cluster
 :::
 ::: {.fact}
 ##### Data
-300 entries × 36 features
+Disney Princess Popularity Dataset (Kaggle), 300 rows × 36 features
 :::
 ::: {.fact}
 ##### Methods
-Regression · random forest · clustering
+Regression · random forest · K-means · trend analysis
 :::
 :::
 
 ## The question
 
-What drives a princess's popularity and commercial success: the film, the merchandise, the critics or the internet? The dataset covers 300 Disney Princess entries across 36 features from 1937 to 2021, combining box-office performance, merchandise sales, critical ratings and digital engagement from TikTok, Instagram and Google search trends.
+What drives a princess's popularity and commercial success: the film, the merchandise, the critics or the internet? Princesses shape how kids understand gender roles, identity and social norms, and they are also one of the clearest cases in entertainment marketing of which traits turn into box office, merchandise and brand value.
 
-## What it shows
+## Research questions
 
-The analysis traces how cultural change, technology and global expansion shaped the franchise over eight decades, and how popularity today shows up as social engagement and merchandise rather than box office alone. That link between screen, social and shelf is the same one fashion and beauty brands manage when a product goes viral.
+1. What predicts high box office revenue?
+2. What makes a princess "iconic"?
+3. How have princesses changed from 1937 to 2021?
+4. What drives merchandise sales and social media engagement?
 
-## Methods
+## Approach
 
-- Data cleaning and feature engineering across the film, commercial and social variables
-- Regression to estimate which factors move popularity and merchandise sales
-- Random forest to rank variable importance without assuming linear effects
-- Clustering to group princesses into commercial profiles
+Exploratory analysis and visualization in R, linear regression for box office and merchandise relationships, a random forest to rank feature importance, a composite popularity score (merchandise, social media and box office, normalized), K-means clustering to find princess archetypes, and decade-level trend analysis.
 
-[Project presentation (Canva)](https://canva.link/1wp8emujwnlgxsj) · [Written report](https://livecsupomona-my.sharepoint.com/:w:/g/personal/simrankaur_cpp_edu/IQB30DPtJw8WTpgsASde8S1RAY3N5PNBnaT-BugOwsXZ-RE)
+## What I found
+
+- **Box office:** revenue varies widely, with some films passing $1B, and average box office by decade peaks in the 2020s. Era and release context matter: modern films benefit from global distribution, streaming ecosystems and bigger merchandising channels.
+- **Iconic is a continuum:** official princesses have a slightly higher median popularity score, but the overlap is large, and characters outside the official line such as Elsa and Moana often outperform official icons.
+- **Popularity over time:** scores rise from the 1930s to a peak in the 1990s Renaissance, then dip in the 2010s.
+- **Traits:** about half of princesses now show each major trait (magic, fighting villains, romance, animal sidekicks), and popularity is similar across hair colors, so story depth and representation matter more than appearance.
+- **Merch vs. social:** TikTok, Instagram and Google search activity predict popularity better than merchandise count. More merchandise does not guarantee viral traction.
+- **Four archetypes:** K-means separates Modern Powerhouses, Legacy Icons, Digital/Niche Favorites and Under-Marketed Characters.
+
+## Recommendations
+
+1. Put merchandise investment behind princesses with strong social traction and high popularity scores.
+2. Expand product lines for Modern Powerhouses and Legacy Icons, where merch demand is consistently strong.
+3. Revitalize under-merchandised princesses with rising digital engagement through limited editions and trend-aligned collections.
+4. Use social data to time product drops around viral TikTok and Instagram moments.
+
+The data has limits: incomplete global merchandise and streaming-era metrics, no advertising spend, and social metrics that keep moving. Next steps would be sentiment analysis of fan discussion and time-series work on merchandise and engagement after release.
+
+[Written report](https://livecsupomona-my.sharepoint.com/:w:/g/personal/simrankaur_cpp_edu/IQB30DPtJw8WTpgsASde8S1RAY3N5PNBnaT-BugOwsXZ-RE)

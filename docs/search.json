@@ -546,6 +546,48 @@
     "text": "Research\n\n  Capstone · Meta-analysisDoes personalization actually work?Capstone: reproducing a 2026 Journal of Marketing meta-analysis.\n  Reveal.jsBeauty reviews deckA Reveal.js presentation of the extended Sephora analysis."
   },
   {
+    "objectID": "projects/dm/hot-wheels-case/index.html",
+    "href": "projects/dm/hot-wheels-case/index.html",
+    "title": "Hot Wheels Hits the Road to Reach Its Fans",
+    "section": "",
+    "text": "‹\n  ›\n  1 / 22 Full screen"
+  },
+  {
+    "objectID": "projects/dm/hot-wheels-case/index.html#the-problem",
+    "href": "projects/dm/hot-wheels-case/index.html#the-problem",
+    "title": "Hot Wheels Hits the Road to Reach Its Fans",
+    "section": "The problem",
+    "text": "The problem\nHot Wheels has sold more than 6 billion cars since 1968 and is the best-selling toy in the world, but by 2018 the path that turned a kid into a lifelong fan was breaking. Kids under eight were spending 48 minutes a day on mobile devices, up from 5 in 2011. Saturday-morning TV no longer reached them, Toys R Us was closing all of its U.S. stores, and Mattel had just posted a $1.1B loss. The brand’s energy lived with adult collectors in the Red Line Club and at fan conventions, not with the next generation."
+  },
+  {
+    "objectID": "projects/dm/hot-wheels-case/index.html#analytics-objectives",
+    "href": "projects/dm/hot-wheels-case/index.html#analytics-objectives",
+    "title": "Hot Wheels Hits the Road to Reach Its Fans",
+    "section": "Analytics objectives",
+    "text": "Analytics objectives\n\n\n\n\n\n\n\n\n\n\n\nObjective\nData\nMethod\nKPI\n\n\n\n\nAO1\nQuantify the sales lift from Legends Tour stops\nRetailer point-of-sale data\nDifference-in-differences\n% incremental unit sales per stop\n\n\nAO2\nFind which messages turn fans into engaged community members\nOnline experiment, N ≈ 400\n2 × 2 ANOVA with mediation\nChange in purchase intent and sign-up rate"
+  },
+  {
+    "objectID": "projects/dm/hot-wheels-case/index.html#how-i-read-the-case",
+    "href": "projects/dm/hot-wheels-case/index.html#how-i-read-the-case",
+    "title": "Hot Wheels Hits the Road to Reach Its Fans",
+    "section": "How I read the case",
+    "text": "How I read the case\nThree audiences, one positioning: kids are the players, parents are the payers, and adult collectors are the advocates. The digital ecosystem in 2018 served collectors well (the collector site, the Red Line Club, social reveals of Legends Tour builds) and offered little that met kids on their screens. LEGO showed that fan co-creation can run online all year; Hot Wheels only did it on tour.\nTwo theories frame the research. Brand community (Muniz & O’Guinn, 2001) explains why collectors are the brand’s biggest asset and why that asset isn’t reaching kids. Nostalgic bonding (Holbrook & Schindler, 2003) explains the other route in: parents decide what screen-absorbed kids get, and their own childhood cars are the bridge to the next generation."
+  },
+  {
+    "objectID": "projects/dm/hot-wheels-case/index.html#proposed-study",
+    "href": "projects/dm/hot-wheels-case/index.html#proposed-study",
+    "title": "Hot Wheels Hits the Road to Reach Its Fans",
+    "section": "Proposed study",
+    "text": "Proposed study\nA 2 × 2 online experiment with about 400 U.S. adults (parents of kids 4–12 and adult collectors). Ads cross nostalgic vs. performance appeal with a co-create vs. shop-now call to action, followed by a Qualtrics survey. Purchase intention and community engagement are the outcomes, evoked nostalgia and sense of community are mediators, and segment (parent vs. collector) is the moderator. The expected-results chart in the deck is illustrative, not data."
+  },
+  {
+    "objectID": "projects/dm/hot-wheels-case/index.html#recommendations",
+    "href": "projects/dm/hot-wheels-case/index.html#recommendations",
+    "title": "Hot Wheels Hits the Road to Reach Its Fans",
+    "section": "Recommendations",
+    "text": "Recommendations\n\nMake the Legends Tour an always-on online community. Open year-round design submissions, livestream the judging, let fans vote on YouTube and TikTok, and use QR codes at every stop to turn attendees into registered members. KPIs: sign-ups per stop, submissions, voting participation, repeat visits.\nLead with “pass it on” for parents, and meet kids on screens. Run nostalgic family creative on Instagram, Facebook and YouTube, and pair physical cars with digital play. KPIs: brand lift on purchase intent, attach rate of app-linked cars.\n\nA bonus comparison with Barbie makes the point: a blockbuster moment spikes demand, but a community sustains it. In 2025, North American gross billings for Barbie fell 11% to $651M while Hot Wheels rose 3% to $761M."
+  },
+  {
     "objectID": "projects/dm/ai-cgi-creative/index.html",
     "href": "projects/dm/ai-cgi-creative/index.html",
     "title": "AI & CGI Creative for a D2C Beauty Brand",
@@ -599,28 +641,42 @@
     "href": "projects/ma/disney-princess/index.html",
     "title": "What Makes a Disney Princess Popular?",
     "section": "",
-    "text": "IBM 5910 Statistics & Data Analysis\n\n\n\nR · tidyverse\n\n\n\n300 entries × 36 features\n\n\n\nRegression · random forest · clustering"
+    "text": "‹\n  ›\n  1 / 15 Full screen"
   },
   {
     "objectID": "projects/ma/disney-princess/index.html#the-question",
     "href": "projects/ma/disney-princess/index.html#the-question",
     "title": "What Makes a Disney Princess Popular?",
     "section": "The question",
-    "text": "The question\nWhat drives a princess’s popularity and commercial success: the film, the merchandise, the critics or the internet? The dataset covers 300 Disney Princess entries across 36 features from 1937 to 2021, combining box-office performance, merchandise sales, critical ratings and digital engagement from TikTok, Instagram and Google search trends."
+    "text": "The question\nWhat drives a princess’s popularity and commercial success: the film, the merchandise, the critics or the internet? Princesses shape how kids understand gender roles, identity and social norms, and they are also one of the clearest cases in entertainment marketing of which traits turn into box office, merchandise and brand value."
   },
   {
-    "objectID": "projects/ma/disney-princess/index.html#what-it-shows",
-    "href": "projects/ma/disney-princess/index.html#what-it-shows",
+    "objectID": "projects/ma/disney-princess/index.html#research-questions",
+    "href": "projects/ma/disney-princess/index.html#research-questions",
     "title": "What Makes a Disney Princess Popular?",
-    "section": "What it shows",
-    "text": "What it shows\nThe analysis traces how cultural change, technology and global expansion shaped the franchise over eight decades, and how popularity today shows up as social engagement and merchandise rather than box office alone. That link between screen, social and shelf is the same one fashion and beauty brands manage when a product goes viral."
+    "section": "Research questions",
+    "text": "Research questions\n\nWhat predicts high box office revenue?\nWhat makes a princess “iconic”?\nHow have princesses changed from 1937 to 2021?\nWhat drives merchandise sales and social media engagement?"
   },
   {
-    "objectID": "projects/ma/disney-princess/index.html#methods-1",
-    "href": "projects/ma/disney-princess/index.html#methods-1",
+    "objectID": "projects/ma/disney-princess/index.html#approach",
+    "href": "projects/ma/disney-princess/index.html#approach",
     "title": "What Makes a Disney Princess Popular?",
-    "section": "Methods",
-    "text": "Methods\n\nData cleaning and feature engineering across the film, commercial and social variables\nRegression to estimate which factors move popularity and merchandise sales\nRandom forest to rank variable importance without assuming linear effects\nClustering to group princesses into commercial profiles\n\nProject presentation (Canva) · Written report"
+    "section": "Approach",
+    "text": "Approach\nExploratory analysis and visualization in R, linear regression for box office and merchandise relationships, a random forest to rank feature importance, a composite popularity score (merchandise, social media and box office, normalized), K-means clustering to find princess archetypes, and decade-level trend analysis."
+  },
+  {
+    "objectID": "projects/ma/disney-princess/index.html#what-i-found",
+    "href": "projects/ma/disney-princess/index.html#what-i-found",
+    "title": "What Makes a Disney Princess Popular?",
+    "section": "What I found",
+    "text": "What I found\n\nBox office: revenue varies widely, with some films passing $1B, and average box office by decade peaks in the 2020s. Era and release context matter: modern films benefit from global distribution, streaming ecosystems and bigger merchandising channels.\nIconic is a continuum: official princesses have a slightly higher median popularity score, but the overlap is large, and characters outside the official line such as Elsa and Moana often outperform official icons.\nPopularity over time: scores rise from the 1930s to a peak in the 1990s Renaissance, then dip in the 2010s.\nTraits: about half of princesses now show each major trait (magic, fighting villains, romance, animal sidekicks), and popularity is similar across hair colors, so story depth and representation matter more than appearance.\nMerch vs. social: TikTok, Instagram and Google search activity predict popularity better than merchandise count. More merchandise does not guarantee viral traction.\nFour archetypes: K-means separates Modern Powerhouses, Legacy Icons, Digital/Niche Favorites and Under-Marketed Characters."
+  },
+  {
+    "objectID": "projects/ma/disney-princess/index.html#recommendations",
+    "href": "projects/ma/disney-princess/index.html#recommendations",
+    "title": "What Makes a Disney Princess Popular?",
+    "section": "Recommendations",
+    "text": "Recommendations\n\nPut merchandise investment behind princesses with strong social traction and high popularity scores.\nExpand product lines for Modern Powerhouses and Legacy Icons, where merch demand is consistently strong.\nRevitalize under-merchandised princesses with rising digital engagement through limited editions and trend-aligned collections.\nUse social data to time product drops around viral TikTok and Instagram moments.\n\nThe data has limits: incomplete global merchandise and streaming-era metrics, no advertising spend, and social metrics that keep moving. Next steps would be sentiment analysis of fan discussion and time-series work on merchandise and engagement after release.\nWritten report"
   },
   {
     "objectID": "projects/ma/cep-personalization/index.html",
@@ -809,7 +865,7 @@
     "href": "digital-marketing.html#strategy",
     "title": "Digital Marketing",
     "section": "Strategy",
-    "text": "Strategy\n\n  GA4 · Channel strategyWhere should the holiday budget go?Paid search converted at less than half the rate of organic; partner referrals did best.\n  Social · CampaignSocial media strategy for a nonprofitChannel audit, SWOT, content pillars and a Giving Tuesday campaign for TRI."
+    "text": "Strategy\n\n  Case · Consumer psychologyHot Wheels Hits the Road to Reach Its FansBrand community, nostalgia and a 2 × 2 experiment to win kids back from screens.\n  GA4 · Channel strategyWhere should the holiday budget go?Paid search converted at less than half the rate of organic; partner referrals did best.\n  Social · CampaignSocial media strategy for a nonprofitChannel audit, SWOT, content pillars and a Giving Tuesday campaign for TRI."
   },
   {
     "objectID": "digital-marketing.html#creative",
