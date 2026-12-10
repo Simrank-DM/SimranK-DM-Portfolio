@@ -64,6 +64,10 @@ image-alt: "Title slide: AI-Assisted Evidence Synthesis for Marketing Decisions"
 </script>
 ```
 
+```{=html}
+<p style="margin:.2rem 0 1.4rem"><a class="btn-berry" href="https://gabrielarq1.github.io/CEP--Group-8/CEP-F26/Group8-CEP-F26.html" target="_blank" rel="noopener">Read the full CEP report ↗</a></p>
+```
+
 ::: {.facts}
 ::: {.fact}
 ##### Team
@@ -115,7 +119,9 @@ The end goal is a playbook a café owner can use: does personalizing work, will 
 
 Next: draw ~20 development and ~20 held-out test articles, tune rules on development only, then freeze methods and test once in March 2027. The dashboard alpha and marketing plan follow in spring, with the campaign live in summer.
 
-[Group 8 proposal site](https://gabrielarq1.github.io/CEP--Group-8/CEP-F26/Group8-CEP-F26.html)
+```{=html}
+<p><a class="btn-ghost" href="https://gabrielarq1.github.io/CEP--Group-8/CEP-F26/Group8-CEP-F26.html" target="_blank" rel="noopener">Group 8 CEP report site ↗</a></p>
+```
 
 ## Companion: reproducing the anchor meta-analysis
 

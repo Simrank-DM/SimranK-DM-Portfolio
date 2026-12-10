@@ -214,7 +214,7 @@
     "href": "projects/ma/cep-personalization/index.html",
     "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
     "section": "",
-    "text": "‹\n  ›\n  1 / 32 Full screen"
+    "text": "‹\n  ›\n  1 / 32 Full screen\nRead the full CEP report ↗"
   },
   {
     "objectID": "projects/ma/cep-personalization/index.html#the-problem",
@@ -242,7 +242,7 @@
     "href": "projects/ma/cep-personalization/index.html#early-results",
     "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
     "section": "Early results",
-    "text": "Early results\n\nBenchmark checked: our prepared file reproduces the paper’s 1,536 effects, 290 studies and κ = .857.\nLab 7, hand vs. AI on one article: 6 effects hand-coded first, then Codex coded a blank copy. 103 of 114 fields matched, and all 11 differences were settled on the printed page.\nLab 8, auditing supplied codes: all four of us re-checked four coding decisions. Two of the four look wrong, both moderators, and the split case is exactly the kind of disagreement CALIPER turns into a written rule.\nCompetitive gap: AI persona and research tools are fast, but none of the six we reviewed test their answers against human coding. That proof is TBFI’s point of difference.\n\nNext: draw ~20 development and ~20 held-out test articles, tune rules on development only, then freeze methods and test once in March 2027. The dashboard alpha and marketing plan follow in spring, with the campaign live in summer.\nGroup 8 proposal site"
+    "text": "Early results\n\nBenchmark checked: our prepared file reproduces the paper’s 1,536 effects, 290 studies and κ = .857.\nLab 7, hand vs. AI on one article: 6 effects hand-coded first, then Codex coded a blank copy. 103 of 114 fields matched, and all 11 differences were settled on the printed page.\nLab 8, auditing supplied codes: all four of us re-checked four coding decisions. Two of the four look wrong, both moderators, and the split case is exactly the kind of disagreement CALIPER turns into a written rule.\nCompetitive gap: AI persona and research tools are fast, but none of the six we reviewed test their answers against human coding. That proof is TBFI’s point of difference.\n\nNext: draw ~20 development and ~20 held-out test articles, tune rules on development only, then freeze methods and test once in March 2027. The dashboard alpha and marketing plan follow in spring, with the campaign live in summer.\nGroup 8 CEP report site ↗"
   },
   {
     "objectID": "projects/ma/cep-personalization/index.html#companion-reproducing-the-anchor-meta-analysis",
