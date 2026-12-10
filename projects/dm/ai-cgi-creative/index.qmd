@@ -38,6 +38,12 @@ D2C beauty brands launch often and need a lot of creative for every launch: a he
 
 The Diva line has three scents, each with its own personality: **Boss Babe, Desi Girl and Drama Queen**. I built the film with no human talent at all. The bottle is the only protagonist, and each scent gets its own world, lighting and camera language, so the three feel like one family with three moods.
 
+```{=html}
+<figure style="margin:0 auto 1.4rem;max-width:360px"><video src="../../../images/video/diva-boss-babe.mp4" poster="../../../images/video/diva-boss-babe-poster.jpg" autoplay muted loop playsinline controls preload="metadata" style="width:100%;display:block;border-radius:22px;box-shadow:0 14px 36px #1E0A3830;background:#000" aria-label="Diva Boss Babe launch film by Just Herbs"></video><figcaption style="margin-top:.5rem;font-size:.85rem;opacity:.7;text-align:center">Boss Babe, 16-second vertical film. Tap for sound.</figcaption></figure>
+```
+
+The Boss Babe film is all cool blue light and water. It opens on bubbles rising past driftwood with the Just Herbs name, cuts to slow macro passes across the glass bottle and its chrome cap, then moves through the ingredients as their own shots: wood sticks resting in water, a single white lily dripping onto a lit surface. The bottle comes back sitting on wood and lilies, then on an open lily, and finally on driftwood under a shaft of light before the film closes on the logo. Every shot is vertical and built for Reels and Stories.
+
 ::: {.grid-3}
 ::: {.card-soft}
 #### Boss Babe
@@ -113,7 +119,7 @@ Hooks are judged on the first seconds, the body on what happens after:
 
 ## Same workflow, second client: The Curature
 
-I applied the same AI-assisted workflow to freelance work for **The Curature**, an AI-powered creative studio: I developed its logo identity and produced an animated brand video, and I'm now designing the studio's website in Figma with Claude and Fable 5.
+I applied the same AI-assisted workflow to **The Curature**, an AI-powered design studio: I developed its logo identity and produced an animated logo reveal ([see the project](../../design/curature/index.html)), and I'm now designing the studio's website in Figma with Claude and Fable 5.
 
 ## What I took away
 
