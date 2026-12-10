@@ -32,28 +32,7 @@
     "href": "traffic/search-seo.html",
     "title": "Search & SEO",
     "section": "",
-    "text": "A sitemap.xml is built on every render, and robots.txt points search engines to it.\n\n\n\nEvery page has its own title and a short description written for the search result.\n\n\n\nOpen Graph and Twitter tags, so a link shared on LinkedIn shows a proper preview.\n\n\n\nCharts and images carry alt text for screen readers and image search.\n\n\n\nPlain HTML on GitHub Pages: no database, quick loads, works on phones.\n\n\n\nProjects link to related projects, and the report and deck link to each other."
-  },
-  {
-    "objectID": "traffic/search-seo.html#whats-already-in-place",
-    "href": "traffic/search-seo.html#whats-already-in-place",
-    "title": "Search & SEO",
-    "section": "",
-    "text": "A sitemap.xml is generated on every render from site-url, and robots.txt points crawlers to it. Every page has a clean, descriptive URL.\n\n\n\nEach page has its own &lt;title&gt; and meta description written for the search result, not just the page heading.\n\n\n\nOpen Graph and Twitter card tags, with a branded preview image, so links shared on LinkedIn or in an application show a proper card.\n\n\n\nEvery chart and photo has alt text, which helps screen readers and image search.\n\n\n\nQuarto builds plain HTML hosted on GitHub Pages: no database, quick loads, mobile-friendly layouts.\n\n\n\nProjects link to related projects, the report links to the deck, and the deck links back, so crawlers and readers find more of the site."
-  },
-  {
-    "objectID": "traffic/search-seo.html#target-searches",
-    "href": "traffic/search-seo.html#target-searches",
-    "title": "Search & SEO",
-    "section": "Target searches",
-    "text": "Target searches\nThe site is written for people searching my name plus the role I want, so the copy repeats those terms naturally on the pages that matter.\n\n\n\n\n\n\n\nSearch intent\nPage it should land on\n\n\n\n\n“Simran Kaur marketing analyst”\nHome\n\n\n“Simran Kaur resume”\nResume\n\n\n“Sephora reviews regression” / “beauty product reviews analysis”\nSephora report and deck\n\n\n“GA4 BigQuery funnel SQL”\nGA4 funnel project\n\n\n“personalization meta-analysis reproduction”\nCapstone project"
-  },
-  {
-    "objectID": "traffic/search-seo.html#search-console",
-    "href": "traffic/search-seo.html#search-console",
-    "title": "Search & SEO",
-    "section": "Search Console",
-    "text": "Search Console\nComing soon: Search Console resultsImpressions, clicks, CTR and average position by query and by page, once Google has indexed the site and collected a few weeks of data.\nSetup checklist\n\nVerify the site in Google Search Console (HTML tag or file method on GitHub Pages)\nSubmit sitemap.xml\nLink Search Console to the GA4 property so search queries show next to traffic\nRequest indexing for the Home, Resume and Sephora pages\nAfter 2–4 weeks: compare CTR by position and rewrite descriptions for pages with impressions but few clicks"
+    "text": "What a recruiter sees in Google\nEach page has its own title and description written for the search result. These are the real ones from the site.\n\n\n  \n    simran kaur marketing analyst\n    Simran Kaursimrank-dm.github.io › SimranK-DM-Portfolio\n    Marketing Analyst for Fashion & Beauty Brands – Simran Kaur\n    Portfolio of Simran Kaur, MS Digital Marketing & Analytics student at Cal Poly Pomona: GA4, BigQuery SQL, R econometrics and creative strategy for fashion and beauty brands.\n  \n  \n    simran kaur resume\n    Simran Kaursimrank-dm.github.io › SimranK-DM-Portfolio › resume\n    Resume – Simran Kaur\n    Resume of Simran Kaur: MS Digital Marketing & Analytics (Cal Poly Pomona), Bachelor’s in Graphic Design (Iowa State). Experience in performance creative, social media strategy, e-commerce and analytics.\n  \n  \n    sephora product reviews analysis\n    Simran Kaursimrank-dm.github.io › … › sephora-reviews\n    What Drives Review Volume at Sephora? – Simran Kaur\n    Log-linear regression on public Sephora product data: how rating, price, category and launch flags relate to the number of customer reviews a product earns.\n  \n  \n    ga4 bigquery funnel sql\n    Simran Kaursimrank-dm.github.io › … › ga4-sql-funnel\n    Finding the Leak in an E-commerce Funnel with BigQuery SQL – Simran Kaur\n    BigQuery SQL on the public GA4 e-commerce sample: purchase funnel, engagement, top pages and landing-page conversion using UNNEST, CTEs, window functions and joins.\n  \n\n\n\n  \n    What a shared link looks like\n    Open Graph and Twitter tags give every page a preview card on LinkedIn, Slack or in a message.\n    \n      \n      Marketing Analyst for Fashion & Beauty Brands – Simran Kaursimrank-dm.github.io\n    \n  \n  \n    Behind the scenes\n    What makes those results possible.\n    \n      ✓Sitemap and robots.txt rebuilt on every render, so search engines find every page.\n      ✓A title and description on every page, written for the search result.\n      ✓Alt text on charts and images, for screen readers and image search.\n      ✓Fast static pages that work on phones.\n      ✓Internal links between related projects, the report and the deck.\n    \n  \n\n\n\n\n Back to top"
   },
   {
     "objectID": "index.html",
@@ -1202,19 +1181,5 @@
     "title": "Illustration",
     "section": "From sketch to screen",
     "text": "From sketch to screen\n\n\nSketch Pencil or digital thumbnails\n\n\nRefine Line, color, texture\n\n\nAdapt Print, textile or screen specs\n\n\nAnimate Motion for invites and social\n\n\nSee my 3D glass series on the Design page, and more creative work at simrankcreative.com."
-  },
-  {
-    "objectID": "traffic/search-seo.html#whats-in-place",
-    "href": "traffic/search-seo.html#whats-in-place",
-    "title": "Search & SEO",
-    "section": "",
-    "text": "A sitemap.xml is built on every render, and robots.txt points search engines to it.\n\n\n\nEvery page has its own title and a short description written for the search result.\n\n\n\nOpen Graph and Twitter tags, so a link shared on LinkedIn shows a proper preview.\n\n\n\nCharts and images carry alt text for screen readers and image search.\n\n\n\nPlain HTML on GitHub Pages: no database, quick loads, works on phones.\n\n\n\nProjects link to related projects, and the report and deck link to each other."
-  },
-  {
-    "objectID": "traffic/search-seo.html#searches-i-want-to-show-up-for",
-    "href": "traffic/search-seo.html#searches-i-want-to-show-up-for",
-    "title": "Search & SEO",
-    "section": "Searches I want to show up for",
-    "text": "Searches I want to show up for\n\n\n\nSearch\nPage\n\n\n\n\nSimran Kaur marketing analyst\nHome\n\n\nSimran Kaur resume\nResume\n\n\nSephora product reviews analysis\nSephora report and deck\n\n\nGA4 BigQuery funnel SQL\nGA4 funnel project"
   }
 ]

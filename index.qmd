@@ -1,5 +1,5 @@
 ---
-pagetitle: "Simran Kaur | Marketing Analyst for Fashion & Beauty Brands"
+pagetitle: "Marketing Analyst for Fashion & Beauty Brands"
 description: "Portfolio of Simran Kaur, MS Digital Marketing & Analytics student at Cal Poly Pomona: GA4, BigQuery SQL, R econometrics and creative strategy for fashion and beauty brands."
 page-layout: full
 image: images/social-card.png
