@@ -646,44 +646,65 @@
   {
     "objectID": "projects/ma/cep-personalization/index.html",
     "href": "projects/ma/cep-personalization/index.html",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
     "section": "",
-    "text": "AO4 lead: evidence update & decision dashboard\n\n\n\nR · metafor · Python · Quarto\n\n\n\nAuthors’ Harvard Dataverse packet\n\n\n\nTBFI, marketing researchers, CMOs"
+    "text": "‹\n  ›\n  1 / 32 Full screen"
   },
   {
-    "objectID": "projects/ma/cep-personalization/index.html#context",
-    "href": "projects/ma/cep-personalization/index.html#context",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
-    "section": "Context",
-    "text": "Context\nMy MSDM capstone team is working with the Tarkington Business Futures Institute (TBFI) at Cal Poly Pomona on an AI-assisted meta-analysis of personalization in marketing, using the CALIPER workflow. The anchor study is Eisend, Niewiadomska and van Noort (2026) in the Journal of Marketing. Before updating that evidence with AI-assisted coding, we needed to know the published results hold up. I own the fourth analysis objective (AO4): the evidence update and the decision dashboard that turns it into something a marketer can use."
+    "objectID": "projects/ma/cep-personalization/index.html#the-problem",
+    "href": "projects/ma/cep-personalization/index.html#the-problem",
+    "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
+    "section": "The problem",
+    "text": "The problem\nSmall businesses in the San Gabriel Valley decide how to personalize emails, ads and websites every week, but they can’t pay for a custom study. The answers already exist in hundreds of published experiments, written for academics rather than managers, and pulling them together in a meta-analysis takes trained coders months. TBFI, a new applied-research institute at Cal Poly Pomona, wants answers that are fast enough to keep up with clients and trustworthy enough to put in front of them. Our team builds and tests the evidence engine behind that.\nThe anchor is Eisend, Niewiadomska and van Noort (2026) in the Journal of Marketing: 1,536 effect sizes from 290 studies on personalization. Its human coders agreed at κ = .857, and their posted values on Harvard Dataverse are the benchmark every AI result is scored against."
   },
   {
-    "objectID": "projects/ma/cep-personalization/index.html#what-i-built",
-    "href": "projects/ma/cep-personalization/index.html#what-i-built",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
-    "section": "What I built",
-    "text": "What I built\nAn interactive companion site that explains the paper, lets you explore every study and effect size, and reproduces the published tables from the authors’ own data.\n\n\n937 effect sizes on persuasion\n\n\nr = .231 average persuasion effect\n\n\n120 / 120 moderator coefficients reproduced\n\n\n6 misprints found in published tables\n\n\n\n\nDownload Fetch and checksum the Dataverse files\n\n\nAudit Data dictionary, reconciliation, coder agreement\n\n\nReproduce Authors’ R models with metafor 4.4\n\n\nCompare Published vs. reproduced, row by row\n\n\nExplain Explorer, results pages, applications"
+    "objectID": "projects/ma/cep-personalization/index.html#objectives",
+    "href": "projects/ma/cep-personalization/index.html#objectives",
+    "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
+    "section": "Objectives",
+    "text": "Objectives\n\n\n\n\n\n\n\n\n\n\nQuestion\nLead\nBenchmark\n\n\n\n\nAO1\nHow accurately can AI extract effect sizes and test statistics?\nAll three\nAuthors’ final Dataverse values\n\n\nAO2\nCan CALIPER revise codebook rules so AI assigns outcomes as accurately as humans?\nGabriela\nCoder 1, coder 2 and final codes (κ .857)\n\n\nAO3\nDo AI coding errors change the meta-analysis conclusions?\nYushan\nPublished pooled effects and moderators\n\n\nAO4\nCan AI screening find post-cutoff studies as completely as humans, and can consultants answer client questions with the dashboard?\nSimran\nConsensus of 4 students + TBFI RA; dashboard answer key\n\n\n\nThese serve three project objectives: validate the AI-assisted workflow (PO1), turn the evidence into a consultant dashboard and playbook (PO2), and run a digital marketing plan that promotes the playbook to SGV businesses (PO3)."
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#my-part-ao4",
+    "href": "projects/ma/cep-personalization/index.html#my-part-ao4",
+    "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
+    "section": "My part: AO4",
+    "text": "My part: AO4\nAO4 has two halves. Evidence update: copy the anchor paper’s eligibility rules, log a fresh search, remove studies already included, then have AI and four independent human screeners screen the same titles and abstracts. Recall comes first, because a missed study is gone for good while an extra one gets caught at full text. Agreement is reported with Krippendorff’s α, and the result is a PRISMA flow diagram of new eligible studies. Decision support: an updated evidence map, a dashboard (Looker Studio or Streamlit), a walkthrough with TBFI staff scored on tasks answered correctly, and a consultant playbook on which tactics work, for whom and in which channels.\nThe end goal is a playbook a café owner can use: does personalizing work, will customers find it creepy, what should I personalize on, and what should I try this week."
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#early-results",
+    "href": "projects/ma/cep-personalization/index.html#early-results",
+    "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
+    "section": "Early results",
+    "text": "Early results\n\nBenchmark checked: our prepared file reproduces the paper’s 1,536 effects, 290 studies and κ = .857.\nLab 7, hand vs. AI on one article: 6 effects hand-coded first, then Codex coded a blank copy. 103 of 114 fields matched, and all 11 differences were settled on the printed page.\nLab 8, auditing supplied codes: all four of us re-checked four coding decisions. Two of the four look wrong, both moderators, and the split case is exactly the kind of disagreement CALIPER turns into a written rule.\nCompetitive gap: AI persona and research tools are fast, but none of the six we reviewed test their answers against human coding. That proof is TBFI’s point of difference.\n\nNext: draw ~20 development and ~20 held-out test articles, tune rules on development only, then freeze methods and test once in March 2027. The dashboard alpha and marketing plan follow in spring, with the campaign live in summer.\nGroup 8 proposal site"
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#companion-reproducing-the-anchor-meta-analysis",
+    "href": "projects/ma/cep-personalization/index.html#companion-reproducing-the-anchor-meta-analysis",
+    "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
+    "section": "Companion: reproducing the anchor meta-analysis",
+    "text": "Companion: reproducing the anchor meta-analysis\nBefore updating the evidence with AI, I checked that the published results hold up. I built an interactive companion site that explains the paper, lets you explore every study and effect size, and reproduces the published tables from the authors’ own data.\n\n\n937 effect sizes on persuasion\n\n\nr = .231 average persuasion effect\n\n\n120 / 120 moderator coefficients reproduced\n\n\n6 misprints found in published tables\n\n\n\n\nDownload Fetch and checksum the Dataverse files\n\n\nAudit Data dictionary, reconciliation, coder agreement\n\n\nReproduce Authors’ R models with metafor 4.4\n\n\nCompare Published vs. reproduced, row by row\n\n\nExplain Explorer, results pages, applications"
   },
   {
     "objectID": "projects/ma/cep-personalization/index.html#what-the-evidence-says",
     "href": "projects/ma/cep-personalization/index.html#what-the-evidence-says",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
     "section": "What the evidence says",
     "text": "What the evidence says\n\nHeadline findings, reproduced from the authors’ data.\n\n\n\n\n\n\n\nQuestion\nAnswer\nHow sure\n\n\n\n\nDoes personalization improve persuasion?\nYes, r = .231 across 937 effect sizes\nStrong: reproduced exactly\n\n\nDoes it backfire on average?\nNo, r = .024 (p = .42) across 188 effect sizes\nModerate: fewer studies\n\n\nWhich outcomes move most?\nCredibility, loyalty, positive affect, perceived value\nSome rest on 12–22 studies"
   },
   {
     "objectID": "projects/ma/cep-personalization/index.html#reproducibility-result",
     "href": "projects/ma/cep-personalization/index.html#reproducibility-result",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
     "section": "Reproducibility result",
     "text": "Reproducibility result\nRunning the authors’ scripts on their data reproduces Table 6 (25 of 26 rows exactly; the 26th has a transposed digit in the PDF), all 120 moderator coefficients in Table 7, Table 8 within ±.003, and Table 9. Every number on the companion site carries a provenance label (Reported, Dataverse, Reproduced, Calculated or Interpretation) so a reader always knows where it came from."
   },
   {
     "objectID": "projects/ma/cep-personalization/index.html#why-it-matters-for-marketers",
     "href": "projects/ma/cep-personalization/index.html#why-it-matters-for-marketers",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "title": "AI-Assisted Evidence Synthesis for Marketing Decisions",
     "section": "Why it matters for marketers",
-    "text": "Why it matters for marketers\n\nPersonalization works on average, so the question is how to personalize, not whether to.\nThe “creepy” backlash is real for some people and some contexts, but it does not cancel the benefit on average.\nTrust-related outcomes (credibility, loyalty) respond most, which argues for personalization that feels helpful rather than surveillant.\n\n\n\n\n\n\n\nOnly public material is shown here: the published paper, the authors’ public Dataverse packet and my own code. Team and client data from the capstone stays private until TBFI clears it.\n\n\n\nCompanion site · Guide to the CEP project · Source on GitHub"
+    "text": "Why it matters for marketers\n\nPersonalization works on average, so the question is how to personalize, not whether to.\nThe “creepy” backlash is real for some people and some contexts, but it does not cancel the benefit on average.\nTrust-related outcomes (credibility, loyalty) respond most, which argues for personalization that feels helpful rather than surveillant.\n\n\n\n\n\n\n\nThe companion uses only public material: the published paper, the authors’ public Dataverse packet and my own code. Full-text PDFs and client data stay private.\n\n\n\nCompanion site · Guide to the CEP project · Source on GitHub"
   },
   {
     "objectID": "projects/ma/walmart-forecasting/index.html",

@@ -49,7 +49,7 @@ Every project here starts with a business question and ends with a recommendatio
 
 ```{=html}
 <div class="pgrid">
-  <a class="pcard" href="projects/ma/cep-personalization/index.html"><div class="pimg"><img src="images/thumbs/cep.png" alt="Does personalization actually work?" loading="lazy"></div><div class="pbody"><span class="ptag">Capstone · Meta-analysis</span><b>Does personalization actually work?</b><p>Capstone: reproducing a 2026 Journal of Marketing meta-analysis.</p></div></a>
+  <a class="pcard" href="projects/ma/cep-personalization/index.html"><div class="pimg"><img src="images/thumbs/cep.jpg" alt="Does personalization actually work?" loading="lazy"></div><div class="pbody"><span class="ptag">Capstone · Meta-analysis</span><b>Does personalization actually work?</b><p>Capstone: reproducing a 2026 Journal of Marketing meta-analysis.</p></div></a>
   <a class="pcard" href="presentation.html"><div class="pimg"><img src="images/thumbs/sephora.png" alt="Beauty reviews deck" loading="lazy"></div><div class="pbody"><span class="ptag">Reveal.js</span><b>Beauty reviews deck</b><p>A Reveal.js presentation of the extended Sephora analysis.</p></div></a>
 </div>
 ```
