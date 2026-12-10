@@ -16,14 +16,6 @@ Marketing analytics professional pursuing an M.S. in Digital Marketing & Analyti
 
 ::: {.timeline}
 ::: {.item}
-[Freelance · via GetSeamless.ai]{.when}
-
-#### Creative Production & Performance Marketing · Just Herbs (D2C Ayurvedic beauty)
-- Directed AI-generated CGI launch films for the Diva fragrance line and a lipstick collection, from storyboard and shot design to image-to-video generation
-- Write performance creative for skincare products: ad scripts, hook sets and video concept decks, including Hinglish copy
-- Built a repeatable AI video workflow (ChatGPT, Claude, Higgsfield) that keeps generated shots visually consistent
-:::
-::: {.item}
 [Aug 2025 – Dec 2025]{.when}
 
 #### Marketing Intern · Trauma Resource Institute
