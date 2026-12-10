@@ -20,10 +20,7 @@ Fashion is where my design and analytics paths meet. I studied International App
 ```{=html}
 <div class="pgrid">
   <a class="pcard" href="projects/apparel/butterfly-garden/index.html"><div class="pimg"><img src="images/thumbs/butterfly-garden.jpg" alt="Butterfly Garden girlswear collection" loading="lazy"></div><div class="pbody"><span class="ptag">Collection · Textile prints</span><b>Butterfly Garden</b><p>Summer 2023 girlswear, ages 4–10: nine hand-drawn prints.</p></div></a>
-  <a class="pcard" href="#product-development-textile-design"><div class="pimg"><img src="images/design/translucent-petal-mobile-sm.jpg" alt="Roxie + Harper textile graphics" loading="lazy"></div><div class="pbody"><span class="ptag">Textile design</span><b>Roxie + Harper textile graphics</b><p>Trend-led prints, production-ready repeats, technical flats and tech packs.</p></div></a>
-  <a class="pcard" href="#custom-apparel-run-as-a-business"><div class="pimg"><img src="images/design/pastel-disk-stacks-sm.jpg" alt="Custom apparel stores" loading="lazy"></div><div class="pbody"><span class="ptag">Product · E-commerce</span><b>Custom apparel stores</b><p>Customized apparel and shoes sold across nine channels since 2021.</p></div></a>
   <a class="pcard" href="illustration.html"><div class="pimg"><img src="images/illustration/twilight-violet-sm.jpg" alt="SymK! character series" loading="lazy"></div><div class="pbody"><span class="ptag">Illustration</span><b>SymK! character series</b><p>Thirteen fashion illustrations: outfits, prints and jewelry in one series.</p></div></a>
-  <a class="pcard" href="#product-development-textile-design"><div class="pimg"><img src="images/design/blue-glass-frame-pink-star-sm.jpg" alt="Dulce Bestia textile design" loading="lazy"></div><div class="pbody"><span class="ptag">Textile design</span><b>Dulce Bestia textile design</b><p>Freelance pattern design for an independent label.</p></div></a>
 </div>
 ```
 
