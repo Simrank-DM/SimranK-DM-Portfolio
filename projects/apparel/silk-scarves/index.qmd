@@ -1,0 +1,79 @@
+---
+title: "Silk Scarves"
+subtitle: "Two printed silk scarves, from square to gift box to a scarf top"
+description: "Silk scarf design by Simran Kaur: a symmetrical jewel-tone ornamental scarf and a black scarf with neon rainbow line florals, shown on a rail, up close, in navy gift boxes, and remade as a tie-back scarf top."
+date: 2026-12-10
+categories: [Apparel design, Textile prints, Accessories, Packaging]
+image: ../../../images/thumbs/silk-scarves.jpg
+image-alt: "Two silk scarves hanging on a rail: a jewel-tone ornamental print and a black scarf with neon florals"
+---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="Silk scarf collection boards slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/silk-scarves/01.jpg" alt="Silk scarf collection boards, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/silk-scarves/02.jpg" alt="Silk scarf collection boards, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/silk-scarves/03.jpg" alt="Silk scarf collection boards, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/silk-scarves/04.jpg" alt="Silk scarf collection boards, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/silk-scarves/05.jpg" alt="Silk scarf collection boards, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/silk-scarves/06.jpg" alt="Silk scarf collection boards, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/silk-scarves/07.jpg" alt="Silk scarf collection boards, slide 7" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 7</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
+
+::: {.facts}
+::: {.fact}
+##### Product
+Square silk scarves
+:::
+::: {.fact}
+##### Prints
+Jewel ornament · neon line florals
+:::
+::: {.fact}
+##### Shown as
+Rail · close-up · gift box · scarf top
+:::
+::: {.fact}
+##### Deliverables
+2 placement prints · 7 mockups
+:::
+:::
+
+## Two moods, one format
+
+I wanted a pair that could sit side by side and feel like opposites. One is rich and traditional, the other is loud and electric. Same square, same layered border, completely different energy.
+
+## The jewel scarf
+
+This one is built around a single mirrored motif in the center: a lotus-like burst of petals, paisley drops and feathered leaves that folds out in all four directions. I drew it on emerald green and kept every shape outlined in gold so the colors never bleed into each other: violet and cobalt in the core, hot pink and coral in the petals, turquoise and mint where it opens up. The border is two stripes, orange inside cobalt, which frames all that detail and makes the hem look finished when it's tied.
+
+## The neon scarf
+
+For the second one I took the same kind of florals, paisleys and leaves and stripped them down to line only. They sit on black so the outlines glow, and the color runs through the whole square like a spectrum, from red and orange at the top through yellow, green and cyan into blue and purple at the bottom. Instead of one centerpiece, the motifs are scattered so it looks good however it's folded. The border switches to cobalt and magenta to match the cool end of the gradient.
+
+## Seeing it as a product
+
+A print only proves itself once it's on something. So I put both scarves through the same set of mockups: hanging on a rail against navy and against grey to check how the colors hold on different backgrounds, a tight close-up to see the satin sheen and the rolled hem, and both scarves folded into navy gift boxes with a gold band, the way they'd actually be sold.
+
+## One square, a second product
+
+The last board takes the jewel print and turns it into a top. The square becomes a handkerchief-hem front on thin straps, with the scarf's ends tied into a long bow at the back. I recolored the ground to golden yellow for this version so it reads as summer instead of evening. It's the same artwork doing double duty, which is the kind of thinking I like in product development: one print, more than one thing to sell.
