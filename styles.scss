@@ -567,3 +567,4 @@ body:has(.cat-banner) #title-block-header { display: none; }
 .sp-lab { display: block; font-size: .72rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: $berry; margin-bottom: .4rem; }
 .sp-lab:empty { display: none; }
 .tools.wide { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); }
+.process-shot img, img.process-shot { border-radius: 18px; box-shadow: 0 14px 36px #1E0A3824; }

@@ -91,6 +91,14 @@ The prints are the heart of this collection, and everything else was built aroun
 
 From one motif library I built nine prints, each with its own personality. **Winged Whimsy** is light and scattered, **Floral Patch** is a cheerful tile, **Enchanted Garden** and **Butterfly Mosaic** play the bright motifs against black graphic texture, and **Summer Serenade** and **Pollen Paradise** are soft ombré stripes for when an outfit needs to calm down. Having that range means the collection can go from everyday play to a birthday party without losing its look.
 
+## Inside the Illustrator file
+
+![My working file in Adobe Illustrator: the board artboards stacked on the left, the motif library in the middle, and the repeat tiles taking shape on the right.](../../../images/slides/butterfly-garden/process-illustrator.jpg){.process-shot fig-alt="Adobe Illustrator workspace for Butterfly Garden showing artboards, butterfly and floral motifs, dotted-line textures, palette swatches and a garment template"}
+
+This is what the collection looks like before it's tidy. Every board lives as an artboard down the left side, so I can see the whole story while I work. In the middle sits the motif library: each butterfly, orchid, lotus bud and fuchsia drawn once as its own vector, ready to be recolored, scaled and reused. The black dotted-line textures sit nearby, because most prints pair a bright motif with one of them.
+
+Building from one library is what keeps nine prints feeling like one collection. I pull motifs from the same set, lock them to the palette swatches, and drop the finished repeat onto a garment template to check scale before it ever reaches a style doll.
+
 ## Shape and fabric
 
 Prints this busy need simple shapes, so I kept the silhouettes easy: **frills and flare** for twirl, a **comfortable fit** with room and pockets for running around, and tiered **A-lines** for dressier days.
