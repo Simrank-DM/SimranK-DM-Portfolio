@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - robots.txt
+    - images/bg-iridescent.jpg
     - digital-marketing.html
     - marketing-analytics.html
     - resume/Simran-Kaur-Resume.pdf
