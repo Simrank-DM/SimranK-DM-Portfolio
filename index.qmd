@@ -40,7 +40,7 @@ image: images/social-card.png
 
   <section class="b-card b-dark s6">
     <h3 style="color:#fff">About me</h3>
-    <p>Hi, I’m Simran! A creative at heart and an analytical thinker by curiosity. My journey from apparel and design to digital marketing and analytics has shaped my passion for understanding people, brands, and the stories behind data. I aspire to build a career where creativity, strategy, and AI come together to make a meaningful impact.</p>
+    <p>I am a creative at heart and an analytical thinker by curiosity. My journey from apparel and design to digital marketing and analytics has shaped my passion for understanding people, brands, and the stories behind data. I aspire to build a career where creativity, strategy, and AI come together to make a meaningful impact.</p>
     <p>I aim to build a career at the intersection of <b style="color:#F6CDE5">brand strategy, consumer insights, marketing analytics, and AI</b>, combining creative thinking with data-driven decision-making to drive business growth.</p>
     <a class="side-link" href="resume.html">Resume <span>→</span></a>
   </section>
