@@ -50,8 +50,6 @@ website:
             text: Marketing Analytics
           - href: marketing.qmd#digital-marketing
             text: Digital Marketing
-          - href: presentation.qmd
-            text: "Beauty Reviews Deck (Reveal.js)"
           - href: projects/ma/cep-personalization/index.qmd
             text: "Capstone (CEP)"
       - href: design.qmd
