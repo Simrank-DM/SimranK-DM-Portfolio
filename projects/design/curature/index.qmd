@@ -1,6 +1,6 @@
 ---
 title: "The Curature"
-subtitle: "Brand identity and animated logo for my AI-powered design studio"
+subtitle: "Brand identity and animated logo for an AI-powered design studio"
 description: "The Curature by Simran Kaur: logo, brand system and an animated logo reveal for an AI-powered design studio offering AI videos, branding, websites and design automation."
 date: 2026-12-10
 categories: [Brand identity, Logo design, Motion, AI video]
@@ -14,8 +14,8 @@ image-alt: "The Curature logo mark and wordmark"
 
 ::: {.facts}
 ::: {.fact}
-##### Project
-My own studio
+##### Client
+The Curature, an independent studio
 :::
 ::: {.fact}
 ##### Scope
@@ -31,15 +31,15 @@ AI videos · branding · websites · automation
 :::
 :::
 
-## Why I built it
+## The brief
 
-The Curature is the studio I'm building around the work I already do: AI video, branding, websites and design automation for brands that want to move fast without looking generic. It needed an identity that felt like the future but still read clearly on a business card.
+The Curature is an independent, AI-powered design studio offering AI video, branding, websites and design automation for brands that want to move fast without looking generic. It needed an identity that felt like the future but still read clearly on a business card.
 
 ## The wordmark
 
 ![](../../../images/slides/curature/logo.jpg){.process-shot fig-alt="The Curature wordmark on black"}
 
-"CURATURE" is set in wide, rounded caps with "THE" spaced out above it. A few letters carry the brand: the C becomes the mark, a sphere sitting inside a curl of gradient with a four-point star beside it; the U picks up a pink glow with three dots stacked above it; the E is broken into three gradient bars. An orbit ring with a small planet loops around the middle of the word, which is the idea of the studio in one line: everything circling around one creative core.
+"CURATURE" is set in wide, rounded caps with "THE" spaced out above it. A few letters carry the brand: the C becomes the mark, a sphere sitting inside a curl of gradient with a four-point star beside it; the U picks up a pink glow with three dots stacked above it; the E is broken into three gradient bars. An orbit ring with a small planet loops around the middle of the word, which sums up the studio in one line: everything circling around one creative core.
 
 ## The system
 
