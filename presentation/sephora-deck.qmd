@@ -16,17 +16,31 @@ format:
     controls-layout: bottom-right
     menu: { side: left }
     code-line-numbers: true
-    highlight-style: github
+    highlight-style: a11y
     preview-links: auto
     width: 1600
     height: 900
     embed-resources: false
+    include-in-header:
+      text: |
+        <style>
+        @font-face { font-family: "Anton"; src: url("fonts/anton-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+        @font-face { font-family: "Inter"; font-weight: 400; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+        @font-face { font-family: "Inter"; font-weight: 600; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); font-display: swap; }
+        @font-face { font-family: "Inter"; font-weight: 700; src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); font-display: swap; }
+        @font-face { font-family: "Inter"; font-weight: 800; src: url("fonts/inter-latin-800-normal.woff2") format("woff2"); font-display: swap; }
+        .reveal h2::after { background-image: url("assets/sparkles.svg"); }
+        html .reveal-viewport { background: #F4E4F1 url("assets/holo.jpg") center / cover no-repeat; }
+        .reveal .slides > section.slide:not(.quarto-title-block) { background-image: url("assets/flower.svg"), url("assets/flower.svg"), radial-gradient(circle at 50% 100%, #F2A3BD99 0 230px, transparent 231px); background-repeat: no-repeat; background-size: 88px, 54px, 100% 100%; background-position: right 30px top 22px, left 26px bottom 70px, center bottom; }
+        .reveal .slides > section.quarto-title-block { background-image: url("assets/sparkles.svg"), url("assets/flower.svg"), url("assets/flower.svg"); background-repeat: no-repeat; background-size: 200px, 170px, 90px; background-position: right 120px top 0, right 60px bottom 0, right 300px center; }
+        </style>
+resources:
+  - fonts/*.woff2
+  - assets/*
 execute:
   echo: false
   warning: false
   message: false
-title-slide-attributes:
-  data-background-gradient: "linear-gradient(115deg, #F6CDE5, #C8B6EA 52%, #BDDDED)"
 ---
 
 ```{r}
@@ -40,10 +54,49 @@ m <- lm(log_reviews ~ rating + I(rating^2) + log_price + online_only + exclusive
           limited_edition + mini + own_label + group, data = sephora)
 b <- coef(m); peak <- -b[["rating"]] / (2 * b[["I(rating^2)"]])
 gap <- function(x) percent(1 - exp(b[[x]]), accuracy = 1)
-knitr::opts_chunk$set(dev = "png", dev.args = list(bg = "#FCF9FD"), fig.align = "center")
+rob <- coeftest(m, vcov = vcovHC(m, type = "HC1"))
+deck <- c(wine = "#7B2346", rose = "#D9577F", blush = "#F3B6C8", lav = "#C8B6EA", ink = "#141114", muted = "#5b5160")
+theme_deck <- function(base = 20) theme_sim(base) +
+  theme(plot.background = element_rect(fill = "white", colour = NA),
+        panel.background = element_rect(fill = "white", colour = NA),
+        panel.grid.major = element_line(colour = "#F3B6C866", linewidth = .4),
+        plot.title = element_text(colour = deck[["ink"]], face = "bold"),
+        axis.text = element_text(colour = deck[["ink"]]))
+knitr::opts_chunk$set(dev = "png", dev.args = list(bg = "white"), fig.align = "center")
 ```
 
-## Reviews are a beauty brand's shelf talker
+## Introduction
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.card}
+[Research topic]{.pill}
+
+- Reviews are a beauty brand's shelf talker: shoppers read the count before the stars.
+- Sales aren't public, so **review count** stands in for how much attention a product gets.
+- Data: the Kaggle scrape of every product on Sephora's site, `r comma(nrow(sephora))` products after cleaning.
+
+[Research question]{.pill .rose}
+
+Which product traits line up with a bigger review base: **rating, price, launch format or category?**
+:::
+:::
+::: {.column width="50%"}
+::: {.card}
+[Key variables]{.pill}
+
+<table class="vars">
+<tr><th>Outcome (Y)</th><td>log(review count), so effects read as % differences</td></tr>
+<tr><th>Rating</th><td>Average stars, with a squared term for curvature</td></tr>
+<tr><th>Price</th><td>log(price in USD), read as an elasticity</td></tr>
+<tr><th>Launch format</th><td>Online-only, Sephora exclusive, limited edition, mini / travel, Sephora Collection</td></tr>
+<tr><th>Category</th><td>140+ site categories grouped into 8; skincare is the reference</td></tr>
+</table>
+:::
+:::
+::::
+
+## The review gap
 
 ::: {.tiles}
 ::: {.tile}
@@ -57,29 +110,22 @@ knitr::opts_chunk$set(dev = "png", dev.args = list(bg = "#FCF9FD"), fig.align = 
 :::
 :::
 
-::: {.callout-berry .fragment}
-Most products sit near the median, so a review gap is what shoppers actually see. **Which levers close it?**
+::: {.callout-rose .fragment}
+Most products sit near the median, so a review gap is what shoppers actually see on the shelf. **Which levers close it?**
 :::
 
 ::: notes
 Audience: brand marketing and merchandising managers selling through Sephora. Reviews are social proof. The spread is huge, so the question is what lines up with a product building a review base.
 :::
 
-## Three questions
+## Data preparation
 
-::: {.incremental}
-- **Rating:** do better-rated products collect more reviews?
-- **Price:** do premium products get fewer reviews?
-- **Launch format:** online-only, exclusive, limited edition, mini — which ones fall behind?
-:::
-
-[Outcome: log(review count). OLS with robust (HC1) standard errors, category held constant.]{.small .fragment}
-
-## From raw scrape to model-ready data
-
+:::: {.columns}
+::: {.column width="60%"}
+::: {.card .flush}
 ```{.r code-line-numbers="2|3|4-5|7-9|10"}
 sephora <- raw %>%
-  filter(number_of_reviews > 0, rating > 0, price > 0) %>%   # 9,168 -> 8,770 rows
+  filter(number_of_reviews > 0, rating > 0, price > 0) %>%   # 9,168 -> 8,770
   transmute(
     reviews = number_of_reviews, log_reviews = log(reviews),
     rating, log_price = log(price),
@@ -89,52 +135,87 @@ sephora <- raw %>%
     limited_edition = limited_edition == 1,
     mini = str_detect(tolower(paste(name, size)), "mini|travel"))
 ```
+:::
+:::
+::: {.column width="40%"}
+::: {.card}
+[Dataset information]{.pill}
 
-[Full cleaning script and codebook live in the [reproducible report](../projects/ma/sephora-reviews/index.qmd).]{.small}
+- Source: "All Products Available on Sephora Website" (Kaggle, 2020)
+- Cross-sectional, scraped from sephora.com
+- Dropped products with no reviews, rating or price: 9,168 → `r comma(nrow(sephora))`
+- Model: OLS with robust (HC1) standard errors, category held constant
 
-## Review counts need a log scale
+[Full cleaning script and codebook in the [reproducible report](../projects/ma/sephora-reviews/index.qmd).]{.small}
+:::
+:::
+::::
 
+## Distribution of reviews
+
+:::: {.columns}
+::: {.column width="62%"}
+::: {.card .flush}
 ```{r}
-#| fig-width: 15
-#| fig-height: 6
-p1 <- ggplot(sephora, aes(reviews)) + geom_histogram(bins = 60, fill = sim_pal["lav"], colour = "white") +
-  labs(x = "Reviews", y = "Products", title = "Raw: a long right tail") + theme_sim(20)
-p2 <- ggplot(sephora, aes(log_reviews)) + geom_histogram(bins = 40, fill = sim_pal["purple"], colour = "white") +
-  labs(x = "log(reviews)", y = NULL, title = "Logged: close to symmetric") + theme_sim(20)
+#| fig-width: 10
+#| fig-height: 5.6
+p1 <- ggplot(sephora, aes(reviews)) + geom_histogram(bins = 60, fill = deck["rose"], colour = "white") +
+  labs(x = "Reviews", y = "Products", title = "Raw: a long right tail") + theme_deck(18)
+p2 <- ggplot(sephora, aes(log_reviews)) + geom_histogram(bins = 40, fill = deck["wine"], colour = "white") +
+  labs(x = "log(reviews)", y = NULL, title = "Logged: close to symmetric") + theme_deck(18)
 p1 + p2
 ```
+:::
+:::
+::: {.column width="38%"}
+::: {.card}
+[log(reviews)]{.lab}
 
-[Logging also means each coefficient reads as a **percentage difference** in reviews.]{.small}
+```{r}
+#| results: asis
+cat(sprintf('<div class="chips"><div class="chip"><b>%.2f</b><span>mean</span></div><div class="chip"><b>%.2f</b><span>median</span></div><div class="chip"><b>%.2f</b><span>SD</span></div></div>',
+            mean(sephora$log_reviews), median(sephora$log_reviews), sd(sephora$log_reviews)))
+```
+
+- A handful of "superstar" products collect huge counts; most get modest feedback.
+- Logging pulls in the tail so outliers don't drive the model.
+- Each coefficient now reads as a **percentage difference** in reviews.
+:::
+:::
+::::
 
 ## The 5-star paradox
 
 :::: {.columns}
-::: {.column width="64%"}
+::: {.column width="62%"}
+::: {.card .flush}
 ```{r}
 #| fig-width: 10
-#| fig-height: 6.6
+#| fig-height: 6.2
 sephora |>
   mutate(band = cut(rating, c(0, 3, 3.5, 4, 4.5, 4.99, 5), include.lowest = TRUE,
                     labels = c("≤3.0", "3.0–3.5", "3.5–4.0", "4.0–4.5", "4.5–4.99", "5.0"))) |>
   group_by(band) |> summarise(med = median(reviews)) |>
   ggplot(aes(band, med, fill = band == "4.0–4.5")) + geom_col(width = .72) +
-  geom_text(aes(label = med), vjust = -.4, size = 7, fontface = "bold", colour = sim_pal["purple"]) +
-  scale_fill_manual(values = c(`TRUE` = sim_pal[["berry"]], `FALSE` = sim_pal[["lav"]]), guide = "none") +
+  geom_text(aes(label = med), vjust = -.4, size = 7, fontface = "bold", colour = deck["ink"]) +
+  scale_fill_manual(values = c(`TRUE` = deck[["wine"]], `FALSE` = deck[["blush"]]), guide = "none") +
   scale_y_continuous(expand = expansion(mult = c(0, .15))) +
-  labs(x = "Average rating", y = "Median reviews") + theme_sim(20)
+  labs(x = "Average rating", y = "Median reviews") + theme_deck(20)
 ```
 :::
-::: {.column width="36%"}
-::: {.fragment}
+:::
+::: {.column width="38%"}
+::: {.card}
+[Key analytical insights]{.pill}
+
+[Sweet spot]{.lab}
 Review volume **peaks near `r round(peak, 1)` stars**, then drops.
-:::
 
-::: {.fragment}
-A perfect 5.0 usually means **only a few reviews**. With small samples, averages hit the extremes.
-:::
+[The 5.0 paradox]{.lab .fragment}
+[A perfect 5.0 usually means **only a few reviews**. With small samples, averages hit the extremes.]{.fragment}
 
-::: {.callout-berry .fragment}
-Read stars and review count together.
+[Takeaway]{.lab .fragment}
+[Read stars and review count together.]{.fragment}
 :::
 :::
 ::::
@@ -143,15 +224,17 @@ Read stars and review count together.
 This is the most counterintuitive result. The model's quadratic rating term puts the peak around 4 stars. It's a measurement effect, not proof that higher ratings hurt.
 :::
 
-## Launch format matters more than price
+## Regression results
 
+:::: {.columns}
+::: {.column width="64%"}
+::: {.card .flush}
 ::: {.panel-tabset}
-### Chart
+### Launch format
 
 ```{r}
-#| fig-width: 15
-#| fig-height: 6.2
-rob <- coeftest(m, vcov = vcovHC(m, type = "HC1"))
+#| fig-width: 10.4
+#| fig-height: 5.4
 res <- tidy(rob, conf.int = TRUE) |>
   filter(term %in% c("online_onlyTRUE", "exclusiveTRUE", "limited_editionTRUE", "miniTRUE", "own_labelTRUE")) |>
   mutate(term = recode(term, online_onlyTRUE = "Online-only", exclusiveTRUE = "Sephora exclusive",
@@ -159,27 +242,27 @@ res <- tidy(rob, conf.int = TRUE) |>
                        own_labelTRUE = "Sephora Collection"),
          across(c(estimate, conf.low, conf.high), ~ exp(.x) - 1), term = fct_reorder(term, estimate))
 ggplot(res, aes(estimate, term)) +
-  geom_vline(xintercept = 0, linetype = 2, colour = sim_pal["muted"]) +
-  geom_segment(aes(x = 0, xend = estimate, yend = term), colour = sim_pal["lav"], linewidth = 3) +
+  geom_vline(xintercept = 0, linetype = 2, colour = deck["muted"]) +
+  geom_segment(aes(x = 0, xend = estimate, yend = term), colour = deck["blush"], linewidth = 3) +
   geom_point(aes(colour = estimate > 0), size = 7) +
-  geom_text(aes(label = percent(estimate, accuracy = 1)), nudge_y = .32, size = 6.5, fontface = "bold", colour = sim_pal["ink"]) +
-  scale_colour_manual(values = c(`TRUE` = sim_pal[["berry"]], `FALSE` = sim_pal[["purple"]]), guide = "none") +
+  geom_text(aes(label = percent(estimate, accuracy = 1)), nudge_y = .32, size = 6.5, fontface = "bold", colour = deck["ink"]) +
+  scale_colour_manual(values = c(`TRUE` = deck[["rose"]], `FALSE` = deck[["wine"]]), guide = "none") +
   scale_x_continuous(labels = percent, limits = c(-.85, .25)) +
-  labs(x = "Difference in reviews vs. comparable products", y = NULL) + theme_sim(20)
+  labs(x = "Difference in reviews vs. comparable products", y = NULL) + theme_deck(19)
 ```
 
 ### Price
 
 ```{r}
-#| fig-width: 15
-#| fig-height: 6.2
+#| fig-width: 10.4
+#| fig-height: 5.4
 sephora |> group_by(price_tier) |> summarise(med = median(reviews)) |>
-  ggplot(aes(price_tier, med)) + geom_col(fill = sim_pal["powder"], width = .6) +
-  geom_text(aes(label = med), vjust = -.4, size = 7, fontface = "bold", colour = sim_pal["purple"]) +
+  ggplot(aes(price_tier, med)) + geom_col(fill = deck["rose"], width = .6) +
+  geom_text(aes(label = med), vjust = -.4, size = 7, fontface = "bold", colour = deck["ink"]) +
   scale_y_continuous(expand = expansion(mult = c(0, .15))) +
   labs(x = NULL, y = "Median reviews",
        subtitle = sprintf("Model elasticity: %.2f, so 10%% higher price ≈ %s fewer reviews", b[["log_price"]],
-                          percent(abs(b[["log_price"]]) * .1, accuracy = .1))) + theme_sim(20)
+                          percent(abs(b[["log_price"]]) * .1, accuracy = .1))) + theme_deck(19)
 ```
 
 ### Model table
@@ -190,80 +273,157 @@ tidy(rob) |> filter(term != "(Intercept)") |>
   select(Term = term, Estimate = estimate, `Robust SE` = std.error, p = p.value) |>
   gt() |> fmt_number(c(Estimate, `Robust SE`), decimals = 3) |>
   fmt(p, fns = \(x) ifelse(x < .001, "<.001", sprintf("%.3f", x))) |>
-  tab_options(table.font.size = px(17), data_row.padding = px(3), column_labels.background.color = "#340963") |>
+  tab_options(table.font.size = px(15), data_row.padding = px(2), column_labels.background.color = "#7B2346") |>
   tab_source_note(sprintf("N = %s · R² = %.2f · reference: Skincare", comma(nobs(m)), summary(m)$r.squared))
 ```
 :::
+:::
+:::
+::: {.column width="36%"}
+::: {.card}
+[Key findings]{.pill}
+
+- **Launch format matters more than price.** Online-only products trail comparable ones by about `r gap("online_onlyTRUE")`, limited editions by `r gap("limited_editionTRUE")`.
+- **Minis** collect about `r gap("miniTRUE")` fewer reviews on their own page.
+- **Price** has a small negative effect: elasticity `r sprintf("%.2f", b[["log_price"]])`.
+- R² = `r round(summary(m)$r.squared, 2)`. Ads, influencers and launch timing explain much of the rest.
+:::
+:::
+::::
 
 ## Category sets the baseline
 
+:::: {.columns}
+::: {.column width="62%"}
+::: {.card .flush}
 ```{r}
-#| fig-width: 15
-#| fig-height: 6.4
-cat_eff <- tidy(coeftest(m, vcov = vcovHC(m, type = "HC1")), conf.int = TRUE) |>
+#| fig-width: 10
+#| fig-height: 6.2
+cat_eff <- tidy(rob, conf.int = TRUE) |>
   filter(str_detect(term, "^group"), !str_detect(term, "Other|Tools")) |>
   mutate(term = str_remove(term, "^group"), across(c(estimate, conf.low, conf.high), ~ exp(.x) - 1)) |>
   add_row(term = "Skincare (reference)", estimate = 0, conf.low = 0, conf.high = 0) |>
   mutate(term = fct_reorder(term, estimate))
 ggplot(cat_eff, aes(estimate, term, fill = estimate > 0)) + geom_col(width = .6) +
   geom_text(aes(label = percent(estimate, accuracy = 1), hjust = if_else(estimate >= 0, -.15, 1.15)),
-            size = 6.5, fontface = "bold", colour = sim_pal["ink"]) +
-  scale_fill_manual(values = c(`TRUE` = sim_pal[["berry"]], `FALSE` = sim_pal[["lav"]]), guide = "none") +
+            size = 6.5, fontface = "bold", colour = deck["ink"]) +
+  scale_fill_manual(values = c(`TRUE` = deck[["rose"]], `FALSE` = deck[["wine"]]), guide = "none") +
   scale_x_continuous(labels = percent, expand = expansion(mult = .2)) +
-  labs(x = "Difference in reviews vs. skincare, same rating, price and format", y = NULL) + theme_sim(20)
-```
-
-[Makeup earns about **`r percent(exp(b[["groupMakeup"]]) - 1, accuracy = 1)` more** reviews than skincare; fragrance about **`r gap("groupFragrance")` fewer**. Review targets should be set per category.]{.small}
-
-## What I'd tell a brand launching at Sephora {.no-star}
-
-::: {.incremental}
-1. **Budget review seeding into online-only and limited launches.** They start about `r gap("online_onlyTRUE")` and `r gap("limited_editionTRUE")` behind.
-2. **Show full-size reviews on mini pages.** Minis collect about `r gap("miniTRUE")` fewer on their own.
-3. **Set review targets by category**, not one number for the whole line.
-4. **Don't chase 5.0.** A 4.2 with 900 reviews beats a 5.0 with 6.
-:::
-
-## What this can't tell us
-
-- **No launch date** in the data, so newer products look worse. Online-only and limited items are often newer.
-- **Rating and review count move together** by construction, so the rating curve is descriptive, not causal.
-- **2020 snapshot**, no sales or ad-spend data. R² = `r round(summary(m)$r.squared, 2)`.
-
-::: {.callout-berry .fragment}
-Next step: add scrape dates or launch dates and rerun with *reviews per month on shelf*.
-:::
-
-## Under the hood: how this deck is styled
-
-:::: {.columns}
-::: {.column width="52%"}
-```{.scss code-line-numbers="1-2|4-5|7-8"}
-// deck-theme.scss
-$purple: #340963; $berry: #C52B83;
-
-.reveal h2::before {
-  content: '✦ '; color: $berry; }
-
-.tile { border: 2px solid $lav;
-  border-radius: 22px; }
+  labs(x = "Difference in reviews vs. skincare (same rating, price, format)", y = NULL) + theme_deck(19)
 ```
 :::
-::: {.column width="48%" .small}
-- Custom **SCSS theme** on top of Reveal.js: portfolio palette, ✦ heading mark, tile and callout classes
-- **Ombré title slide** via `data-background-gradient`
-- One **shared R theme** (`theme_sim()`) for every chart on the site and in this deck
-- Fragments, tabsets, columns, speaker notes (press **S**), slide menu (**M**)
-- Code renders live from the raw CSV, so numbers match the report
+:::
+::: {.column width="38%"}
+::: {.card}
+[Category insights]{.pill}
+
+[Makeup leads]{.lab}
+About **`r percent(exp(b[["groupMakeup"]]) - 1, accuracy = 1)` more** reviews than skincare at the same rating, price and format.
+
+[Fragrance trails]{.lab}
+About **`r gap("groupFragrance")` fewer**, since shoppers often test scent in store.
+
+[Implication]{.lab}
+Set review targets **per category**, not one number for the whole line.
+:::
 :::
 ::::
 
-## Thank you {background-gradient="linear-gradient(115deg, #F6CDE5, #C8B6EA 52%, #BDDDED)" .no-star}
+## Conclusion / suggestion
 
-[Simran Kaur · Marketing analytics for fashion & beauty]{.kicker}
+:::: {.columns .tallcards}
+::: {.column width="50%"}
+::: {.stack}
+::: {.card .fragment}
+[Seed the slow starters]{.pill}
+Budget review seeding into **online-only and limited launches**. They start about `r gap("online_onlyTRUE")` and `r gap("limited_editionTRUE")` behind.
+:::
+::: {.card .fragment}
+[Borrow from full size]{.pill .rose}
+Show full-size reviews on **mini pages**. Minis collect about `r gap("miniTRUE")` fewer on their own.
+:::
+:::
+:::
+::: {.column width="50%"}
+::: {.stack}
+::: {.card .fragment}
+[Targets by category]{.pill .rose}
+Set review goals **by category**, not one number for the whole line.
+:::
+::: {.card .fragment}
+[Don't chase 5.0]{.pill}
+A 4.2 with 900 reviews beats a 5.0 with 6. **Count builds trust faster than a perfect score.**
+:::
+:::
+:::
+::::
+
+## Limitations
+
+:::: {.columns .tallcards}
+::: {.column width="33%"}
+::: {.card}
+[No launch date]{.pill}
+Newer products look worse because they've had less time to collect reviews, and online-only and limited items are often newer.
+:::
+:::
+::: {.column width="33%"}
+::: {.card}
+[Rating vs. count]{.pill .rose}
+Rating and review count move together by construction, so the rating curve is **descriptive, not causal**.
+:::
+:::
+::: {.column width="33%"}
+::: {.card}
+[Snapshot data]{.pill}
+A 2020 scrape with no sales or ad spend. R² = `r round(summary(m)$r.squared, 2)`, so most variation sits outside the model.
+:::
+:::
+::::
+
+::: {.callout-rose .fragment}
+Next step: add scrape or launch dates and rerun with **reviews per month on shelf**.
+:::
+
+## Under the hood
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.card .flush}
+```{.scss code-line-numbers="1-2|4-6|8-9"}
+// deck-theme.scss
+$wine: #7B2346; $rose: #D9577F;
+
+.reveal h2 { font-family: "Anton";
+  text-transform: uppercase; }
+.reveal h2::after { content: ""; /* ✦✦✦ */ }
+
+.pill { background: $wine;
+  border-radius: 999px; }
+```
+:::
+:::
+::: {.column width="50%"}
+::: {.card}
+[How this deck is built]{.pill}
+
+- **Reveal.js + Quarto** with a custom SCSS theme inspired by my IBM 6510 Canva deck
+- Holographic background, flowers and sparkles drawn in code, fonts self-hosted
+- Every chart is **R code rendering live** from the raw CSV, so numbers match the report
+- Fragments, tabsets, columns, speaker notes (press **S**), slide menu (**M**)
+:::
+:::
+::::
+
+## Thank you {.no-spark}
+
+::: {.card style="max-width: 1000px; font-size: .7em;"}
+[Simran Kaur · Marketing analytics for fashion & beauty]{.pill .inline}
 
 - Full report with codebook: [Sephora review drivers](../projects/ma/sephora-reviews/index.qmd)
+- The original IBM 6510 study: [Sephora product popularity](../projects/ma/sephora-6510/index.qmd)
 - Portfolio: [simrank-dm.github.io/SimranK-DM-Portfolio](https://simrank-dm.github.io/SimranK-DM-Portfolio/)
-- Code: [github.com/Simrank-DM](https://github.com/Simrank-DM)
+- LinkedIn: [linkedin.com/in/simrank09](https://www.linkedin.com/in/simrank09/)
 
 [Data: "All Products Available on Sephora Website" (Kaggle, 2020). Analysis in R 4.4.]{.small}
+:::
