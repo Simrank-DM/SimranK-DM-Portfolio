@@ -1,6 +1,6 @@
 ---
 title: "Resume"
-subtitle: "Simran Kaur · Marketing Analyst, Fashion & Beauty"
+subtitle: "Simran Kaur · Marketing Analyst"
 description: "Resume of Simran Kaur: MS Digital Marketing & Analytics (Cal Poly Pomona), Bachelor's in Graphic Design (Iowa State). Experience in performance creative, social media strategy, e-commerce and analytics."
 ---
 
