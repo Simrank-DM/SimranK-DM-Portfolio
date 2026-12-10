@@ -4,9 +4,13 @@ subtitle: "Tableau dashboard on acquisition channels, CAC-to-ARR efficiency and 
 description: "A B2B pipeline dashboard in Tableau: Paid Digital got the most budget but the lowest win rate (11.6%), Partner Referral the highest (38.7%), with $3.9M of pipeline at risk."
 date: 2026-05-10
 categories: [Tableau, B2B, Budget allocation, Churn]
-image: ../../../images/thumbs/meridian.png
+image: ../../../images/thumbs/meridian.jpg
 image-alt: "Win rate by acquisition channel"
 ---
+
+```{=html}
+<a class="dash-shot" href="../../../images/dashboards/meridian.jpg" target="_blank" rel="noopener"><img src="../../../images/dashboards/meridian.jpg" alt="Meridian CloudOps pipeline analysis dashboard in Tableau: win rate by channel, spend vs won ARR, deal size, churn risk, CAC-to-ARR"></a>
+```
 
 ::: {.facts}
 ::: {.fact}
@@ -33,22 +37,24 @@ The dashboard compares acquisition-channel performance, marketing efficiency, de
 
 ::: {.grid-4}
 ::: {.card-soft .stat}
-[11.6%]{.num}
-[Paid Digital win rate, despite the most funding]{.lbl}
+[1,200]{.num}
+[deals · 29.2% overall win rate]{.lbl}
 :::
 ::: {.card-soft .stat}
-[38.7%]{.num}
-[Partner Referral win rate, the best of any channel]{.lbl}
+[$3.0M → $1.3M]{.num}
+[Paid Digital spend vs. won ARR (11.6% win rate)]{.lbl}
 :::
 ::: {.card-soft .stat}
-[Best]{.num}
-[CAC-to-ARR ratio: Partner Referral]{.lbl}
+[$622K → $4.5M]{.num}
+[Partner Referral spend vs. won ARR (38.7% win rate)]{.lbl}
 :::
 ::: {.card-soft .stat}
 [$3.9M]{.num}
-[pipeline revenue at risk]{.lbl}
+[pipeline ARR at risk from high-churn accounts]{.lbl}
 :::
 :::
+
+Paid Digital takes 28.7% of the budget but has the worst win rate and the weakest CAC-to-ARR ratio (0.176). Partner Referral gets the smallest share (5.9%), wins the most often and is the most efficient (0.061). Healthcare and Retail accounts carry the highest churn risk. Across all deals, closed-won ARR totals $25.8M.
 
 ## Explore the live dashboard
 

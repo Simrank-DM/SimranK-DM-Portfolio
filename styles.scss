@@ -410,6 +410,40 @@ div.sourceCode { border: 0; border-left: 0; border-radius: 18px; box-shadow: $ca
 @media (max-width: 1199px) { .tiles6 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tile { aspect-ratio: 4/3; } }
 @media (max-width: 680px) { .tiles6 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .tile { aspect-ratio: 1; } }
 
+/* ---- project slideshow ---- */
+.ss { position: relative; background: #fff; border-radius: 26px; padding: 12px; box-shadow: 0 12px 32px #1E0A3814; margin: .4rem 0 2rem; }
+.ss-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; border-radius: 18px; scrollbar-width: none; outline: none; }
+.ss-track::-webkit-scrollbar { display: none; }
+.ss-slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; margin: 0; aspect-ratio: 16/9; background: #F7F3FB; }
+.ss-slide img { width: 100%; height: 100%; object-fit: contain; display: block; box-shadow: none !important; padding: 0 !important; border-radius: 0 !important; background: transparent !important; }
+.ss-btn { position: absolute; top: calc(50% - 22px); width: 48px; height: 48px; border-radius: 50%; border: 0; background: #1E0A38d9; color: #fff; font-size: 1.9rem; line-height: 1; display: grid; place-items: center; cursor: pointer; box-shadow: 0 8px 20px #1E0A3840; }
+.ss-btn:hover { background: $berry; }
+.ss-prev { left: -10px; } .ss-next { right: -10px; }
+.ss-bar { display: flex; justify-content: space-between; align-items: center; padding: 10px 6px 0; }
+.ss-count { font-weight: 700; color: $deep; font-size: .9rem; }
+.ss-full { border: 0; background: #F1ECF7; color: $deep; border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: .85rem; cursor: pointer; }
+.ss:fullscreen { background: #1E0A38; display: flex; flex-direction: column; justify-content: center; padding: 2vh 4vw; border-radius: 0; }
+.ss:fullscreen .ss-slide { aspect-ratio: auto; height: 88vh; background: transparent; }
+.ss:fullscreen .ss-count, .ss:fullscreen .ss-full { color: #fff; } .ss:fullscreen .ss-full { background: #ffffff22; }
+@media (max-width: 680px) { .ss-btn { width: 38px; height: 38px; font-size: 1.5rem; } .ss-prev { left: 4px; } .ss-next { right: 4px; } }
+
+.dash-shot { display: block; background: #fff; border-radius: 24px; padding: 10px; box-shadow: 0 12px 32px #1E0A3814; margin: .4rem 0 1.8rem; }
+.dash-shot img { width: 100%; display: block; border-radius: 16px; box-shadow: none !important; padding: 0 !important; }
+
+.cat-banner { border-radius: 26px; overflow: hidden; margin: 0 0 1.4rem; box-shadow: 0 12px 32px #1E0A3818; aspect-ratio: 16/5; }
+.cat-banner img { width: 100%; height: 100%; object-fit: cover; display: block; box-shadow: none !important; padding: 0 !important; border-radius: 0 !important; }
+.pgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: .6rem 0 1.6rem; }
+.pcard { display: grid; grid-template-columns: minmax(0, 46%) minmax(0, 1fr); background: #fff; border-radius: 24px; overflow: hidden; box-shadow: 0 12px 32px #1E0A3812; text-decoration: none; color: inherit; transition: transform .15s ease, box-shadow .15s ease; min-height: 190px; }
+.pcard:hover { transform: translateY(-3px); box-shadow: 0 18px 38px #1E0A3822; }
+.pimg { background: #F7F3FB; }
+.pimg img { width: 100%; height: 100%; object-fit: cover; display: block; box-shadow: none !important; padding: 0 !important; border-radius: 0 !important; }
+.pbody { padding: 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .35rem; }
+.pbody b { font-family: "Inter Tight", Inter, sans-serif; font-size: 1.08rem; color: $deep; line-height: 1.25; }
+.pbody p { margin: 0; font-size: .9rem; color: $muted; line-height: 1.45; }
+.ptag { align-self: flex-start; background: #F1ECF7; color: $purple; border-radius: 999px; padding: 3px 10px; font-size: .74rem; font-weight: 600; }
+@media (max-width: 900px) { .pgrid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .pcard { grid-template-columns: 1fr; } .pimg { aspect-ratio: 16/9; } }
+
 /* ---- skills with logos ---- */
 .skillcard h3 span { display: inline-flex; align-items: center; }
 .skillcard h3 i { color: $berry; }

@@ -6,10 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-05-20">
-<meta name="description" content="IBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.">
+<meta name="dcterms.date" content="2026-05-15">
+<meta name="description" content="OLS regression with robust standard errors on Sephora product data: how rating, price, brand tier and product size relate to review volume, with diagnostics and robustness checks.">
 
-<title>Do Macroeconomic Variables Improve Walmart’s Sales Forecasts? – Simran Kaur</title>
+<title>Sephora: What Makes a Beauty Product Popular? – Simran Kaur</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-549806ee2085284f45b00abea8c6df48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-27173f89392f0c12ec421f1fad545eb7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-373cfa180ac6f3e5fe7b10617ab3ab76.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,24 +73,20 @@ ul.task-list li input[type="checkbox"] {
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Instrument+Serif:ital@1&amp;display=swap" rel="stylesheet">
 
 
-<meta property="og:title" content="Do Macroeconomic Variables Improve Walmart’s Sales Forecasts? – Simran Kaur">
-<meta property="og:description" content="IBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.">
-<meta property="og:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/images/thumbs/macro.png">
+<meta property="og:title" content="Sephora: What Makes a Beauty Product Popular? – Simran Kaur">
+<meta property="og:description" content="OLS regression with robust standard errors on Sephora product data: how rating, price, brand tier and product size relate to review volume, with diagnostics and robustness checks.">
+<meta property="og:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/images/thumbs/sephora-6510.jpg">
 <meta property="og:site_name" content="Simran Kaur | Marketing Analytics Portfolio">
 <meta property="og:locale" content="en_US">
-<meta property="og:image:height" content="750">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:alt" content="Model comparison table from the Walmart forecasting deck">
-<meta name="twitter:title" content="Do Macroeconomic Variables Improve Walmart’s Sales Forecasts? – Simran Kaur">
-<meta name="twitter:description" content="IBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.">
-<meta name="twitter:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/images/thumbs/macro.png">
+<meta property="og:image:alt" content="Title slide: Analysis of products, ratings, price and popularity">
+<meta name="twitter:title" content="Sephora: What Makes a Beauty Product Popular? – Simran Kaur">
+<meta name="twitter:description" content="OLS regression with robust standard errors on Sephora product data: how rating, price, brand tier and product size relate to review volume, with diagnostics and robustness checks.">
+<meta name="twitter:image" content="https://simrank-dm.github.io/SimranK-DM-Portfolio/images/thumbs/sephora-6510.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image-height" content="750">
-<meta name="twitter:image-width" content="1200">
-<meta name="twitter:image:alt" content="Model comparison table from the Walmart forecasting deck">
+<meta name="twitter:image:alt" content="Title slide: Analysis of products, ratings, price and popularity">
 </head>
 
-<body class="floating nav-fixed">
+<body class="nav-fixed fullcontent">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -193,42 +189,26 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#the-question" id="toc-the-question" class="nav-link active" data-scroll-target="#the-question">The question</a></li>
-  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data">The data</a></li>
-  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a></li>
-  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
-  <li><a href="#what-it-means-for-managers" id="toc-what-it-means-for-managers" class="nav-link" data-scroll-target="#what-it-means-for-managers">What it means for managers</a></li>
-  <li><a href="#the-deck" id="toc-the-deck" class="nav-link" data-scroll-target="#the-deck">The deck</a></li>
-  </ul>
-</nav>
-</nav>
-<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?</h1>
-<p class="subtitle lead">Weekly sales forecasting for 45 Walmart stores: Seasonal Naïve, ETS, ARIMA and ARIMAX compared</p>
+<h1 class="title">Sephora: What Makes a Beauty Product Popular?</h1>
+<p class="subtitle lead">IBM 6510 econometrics final: ratings, price, brand tier and size across 8,216 products</p>
   <div class="quarto-categories">
     <div class="quarto-category">R</div>
-    <div class="quarto-category">Forecasting</div>
-    <div class="quarto-category">ARIMA</div>
-    <div class="quarto-category">Retail</div>
+    <div class="quarto-category">Econometrics</div>
+    <div class="quarto-category">Beauty retail</div>
+    <div class="quarto-category">Regression</div>
   </div>
   </div>
 
 <div>
   <div class="description">
-    IBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.
+    OLS regression with robust standard errors on Sephora product data: how rating, price, brand tier and product size relate to review volume, with diagnostics and robustness checks.
   </div>
 </div>
 
@@ -239,7 +219,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">May 20, 2026</p>
+      <p class="date">May 15, 2026</p>
     </div>
   </div>
   
@@ -251,176 +231,155 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="ss" data-ss="">
+  <div class="ss-track" tabindex="0" aria-label="Sephora econometrics deck slideshow">
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/01.jpg" alt="Sephora econometrics deck, slide 1" loading="eager" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/02.jpg" alt="Sephora econometrics deck, slide 2" loading="eager" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/03.jpg" alt="Sephora econometrics deck, slide 3" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/04.jpg" alt="Sephora econometrics deck, slide 4" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/05.jpg" alt="Sephora econometrics deck, slide 5" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/06.jpg" alt="Sephora econometrics deck, slide 6" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/07.jpg" alt="Sephora econometrics deck, slide 7" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/08.jpg" alt="Sephora econometrics deck, slide 8" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/09.jpg" alt="Sephora econometrics deck, slide 9" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/10.jpg" alt="Sephora econometrics deck, slide 10" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/11.jpg" alt="Sephora econometrics deck, slide 11" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/12.jpg" alt="Sephora econometrics deck, slide 12" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/13.jpg" alt="Sephora econometrics deck, slide 13" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/14.jpg" alt="Sephora econometrics deck, slide 14" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/15.jpg" alt="Sephora econometrics deck, slide 15" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/16.jpg" alt="Sephora econometrics deck, slide 16" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/17.jpg" alt="Sephora econometrics deck, slide 17" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/18.jpg" alt="Sephora econometrics deck, slide 18" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/19.jpg" alt="Sephora econometrics deck, slide 19" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/20.jpg" alt="Sephora econometrics deck, slide 20" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/21.jpg" alt="Sephora econometrics deck, slide 21" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/22.jpg" alt="Sephora econometrics deck, slide 22" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/23.jpg" alt="Sephora econometrics deck, slide 23" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/24.jpg" alt="Sephora econometrics deck, slide 24" loading="lazy" class="figure-img"></figure>
+    <figure class="ss-slide figure"><img src="../../../images/slides/sephora-6510/25.jpg" alt="Sephora econometrics deck, slide 25" loading="lazy" class="figure-img"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 25</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
 <div class="facts">
 <section id="course" class="level5 fact">
 <h5 class="anchored" data-anchor-id="course">Course</h5>
-<p>IBM 6520 Market Forecasting (group project)</p>
+<p>IBM 6510 Foundations of Customer Analytics</p>
 </section>
 <section id="tools" class="level5 fact">
 <h5 class="anchored" data-anchor-id="tools">Tools</h5>
-<p>R · fpp3 · fable</p>
+<p>R · OLS · sandwich SEs</p>
 </section>
 <section id="data" class="level5 fact">
 <h5 class="anchored" data-anchor-id="data">Data</h5>
-<p>Walmart store sales, Kaggle · 45 stores, 2010–2012</p>
+<p>Sephora Products &amp; Skincare Reviews (Kaggle), N = 8,216</p>
 </section>
 <section id="audience" class="level5 fact">
 <h5 class="anchored" data-anchor-id="audience">Audience</h5>
-<p>Retail planning, supply chain and marketing managers</p>
+<p>Beauty brand and retail marketers</p>
 </section>
 </div>
 <section id="the-question" class="level2">
 <h2 class="anchored" data-anchor-id="the-question">The question</h2>
-<p>Retailers like Walmart see demand swing with seasons, promotions and the economy. Most forecasting models lean on past sales alone, and we wanted to know whether that leaves accuracy on the table. <strong>Do macroeconomic indicators such as CPI, unemployment and fuel price improve the accuracy of forecasting Walmart’s weekly sales?</strong></p>
+<p>Sales data isn’t public, so <strong>review count stands in for popularity</strong>. Which product factors (rating, price, brand tier and size) have the strongest link to how popular a beauty product is on Sephora? The design follows three peer-reviewed studies on online reviews and demand (Li, Wu &amp; Mai 2019; Feng, Feng &amp; Li 2023; Chevalier &amp; Mayzlin 2006).</p>
 </section>
-<section id="the-data" class="level2">
-<h2 class="anchored" data-anchor-id="the-data">The data</h2>
-<div class="grid-4" style="margin:1.2rem 0">
-  <div class="card-soft stat"><span class="num">45</span><span class="lbl">U.S. stores</span></div>
-  <div class="card-soft stat"><span class="num">3 yrs</span><span class="lbl">weekly sales, 2010–2012</span></div>
-  <div class="card-soft stat"><span class="num">8</span><span class="lbl">variables</span></div>
-  <div class="card-soft stat"><span class="num">4</span><span class="lbl">holidays: Super Bowl, Labor Day, Thanksgiving, Christmas</span></div>
-</div>
-<p>The dataset includes weekly sales, store, department, date and a holiday flag, plus temperature, fuel price, CPI, unemployment, store size and markdowns.</p>
-</section>
-<section id="approach" class="level2">
-<h2 class="anchored" data-anchor-id="approach">Approach</h2>
-<div class="flow">
-<div class="step">
-<p><strong>Prepare</strong> Clean, check missing values, aggregate</p>
-</div>
-<div class="step">
-<p><strong>Explore</strong> Trend, seasonality, holiday spikes, STL, ACF</p>
-</div>
-<div class="step">
-<p><strong>Forecast</strong> Seasonal Naïve, ETS, ARIMA, ARIMAX</p>
-</div>
-<div class="step">
-<p><strong>Evaluate</strong> RMSE, MAE, MAPE, AIC, BIC</p>
-</div>
-<div class="step out">
-<p><strong>Interpret</strong> Inventory, staffing, timing</p>
-</div>
-</div>
+<section id="model" class="level2">
+<h2 class="anchored" data-anchor-id="model">Model</h2>
+<p>ln(Reviews) = β₀ + β₁ Rating + β₂ ln(Price) + β₃ Brand Tier + β₄ Size + ε</p>
+<p>Reviews and price are log-transformed because both are heavily right-skewed. Brand tier (luxury if average price ≥ $100) and size (small, medium, large) are dummies. All models use heteroskedasticity-robust (sandwich) standard errors.</p>
 </section>
 <section id="results" class="level2">
 <h2 class="anchored" data-anchor-id="results">Results</h2>
 <table class="caption-top table">
-<caption>Forecast accuracy on the test period.</caption>
+<caption>Final model (log price), N = 8,216, adjusted R² ≈ 0.08. ** p &lt; 0.01, * p &lt; 0.05.</caption>
 <colgroup>
-<col style="width: 11%">
-<col style="width: 15%">
-<col style="width: 15%">
-<col style="width: 15%">
-<col style="width: 15%">
-<col style="width: 15%">
-<col style="width: 11%">
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Model</th>
-<th style="text-align: right;">RMSE</th>
-<th style="text-align: right;">MAE</th>
-<th style="text-align: right;">MAPE</th>
-<th style="text-align: right;">AIC</th>
-<th style="text-align: right;">BIC</th>
-<th>Verdict</th>
+<th>Variable</th>
+<th style="text-align: right;">Estimate</th>
+<th>Reading</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Seasonal Naïve</td>
-<td style="text-align: right;">3.52M</td>
-<td style="text-align: right;">3.21M</td>
-<td style="text-align: right;">7.01%</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td>Weak baseline</td>
+<td>Rating</td>
+<td style="text-align: right;"><strong>0.715**</strong></td>
+<td>Strongest predictor: higher-rated products get far more reviews</td>
 </tr>
 <tr class="even">
-<td>ETS</td>
-<td style="text-align: right;">3.11M</td>
-<td style="text-align: right;">2.77M</td>
-<td style="text-align: right;">6.06%</td>
-<td style="text-align: right;">–</td>
-<td style="text-align: right;">–</td>
-<td>Slight improvement</td>
+<td>ln(Price)</td>
+<td style="text-align: right;"><strong>−0.070*</strong></td>
+<td>Small negative elasticity: 1% higher price, about 0.07% fewer reviews</td>
 </tr>
 <tr class="odd">
-<td><strong>ARIMA</strong></td>
-<td style="text-align: right;"><strong>1.17M</strong></td>
-<td style="text-align: right;"><strong>0.95M</strong></td>
-<td style="text-align: right;"><strong>2.04%</strong></td>
-<td style="text-align: right;"><strong>2236</strong></td>
-<td style="text-align: right;"><strong>2243</strong></td>
-<td><strong>Best overall</strong></td>
+<td>Brand: Luxury</td>
+<td style="text-align: right;">−0.110 (n.s.)</td>
+<td>No independent effect once rating, price and size are included</td>
 </tr>
 <tr class="even">
-<td>ARIMAX (+ macro)</td>
-<td style="text-align: right;">2.52M</td>
-<td style="text-align: right;">2.18M</td>
-<td style="text-align: right;">4.76%</td>
-<td style="text-align: right;">4175</td>
-<td style="text-align: right;">4195</td>
-<td>More complex, less accurate</td>
+<td>Size: Medium (vs.&nbsp;small)</td>
+<td style="text-align: right;"><strong>−0.930**</strong></td>
+<td>About 60% fewer reviews</td>
+</tr>
+<tr class="odd">
+<td>Size: Large (vs.&nbsp;small)</td>
+<td style="text-align: right;"><strong>−0.726**</strong></td>
+<td>About 52% fewer reviews</td>
 </tr>
 </tbody>
 </table>
 <div class="grid-3">
 <div class="insight">
-<p><strong>ARIMA wins</strong> Lowest error on every measure (2.04% MAPE) with the best balance of accuracy and simplicity.</p>
+<p><strong>Ratings matter most</strong> Rating is the strongest driver of review volume, though popularity dips at a perfect 5.0, where many products are new with few reviews.</p>
 </div>
 <div class="insight">
-<p><strong>Macro variables didn’t help</strong> Adding CPI, unemployment and fuel price more than doubled the error and the model complexity.</p>
+<p><strong>Small sizes win</strong> Small and travel sizes collect the most reviews. They’re low-risk trial purchases that bring in first-time buyers.</p>
 </div>
 <div class="insight">
-<p><strong>History drives demand</strong> Strong yearly seasonality and holiday spikes explain weekly sales better than short-term economic shifts.</p>
+<p><strong>Luxury isn’t a lever</strong> Brand tier adds nothing once rating, price and size are controlled for. Model fit even worsens when it’s added.</p>
 </div>
 </div>
 </section>
-<section id="what-it-means-for-managers" class="level2">
-<h2 class="anchored" data-anchor-id="what-it-means-for-managers">What it means for managers</h2>
+<section id="how-i-checked-it" class="level2">
+<h2 class="anchored" data-anchor-id="how-i-checked-it">How I checked it</h2>
 <ul>
-<li><strong>Plan inventory, warehouse distribution and labor hours with ARIMA forecasts.</strong> Forecast accuracy feeds straight into inventory cost, labor efficiency and supply-chain performance.</li>
-<li><strong>Staff up before holiday peaks.</strong> Seasonal spikes are large and predictable, so logistics capacity and throughput should rise ahead of them.</li>
-<li><strong>Time marketing to the season.</strong> Shoppers don’t react to macro changes week to week, so campaign timing matters more than economic headlines.</li>
-<li><strong>Keep ARIMAX for the long view.</strong> Macro factors may show up over a year, so they still belong in annual financial planning, and regional managers should watch local conditions.</li>
+<li><strong>Model selection by AIC/BIC:</strong> adding size gave the largest improvement (AIC −381); the log-price model was kept for its cleaner elasticity reading.</li>
+<li><strong>Diagnostics:</strong> Breusch-Pagan confirmed heteroskedasticity (p &lt; 0.001), so robust standard errors were used. All VIFs were below 2.0, and 360 outliers (4.4%) didn’t change any sign or significance.</li>
+<li><strong>Robustness:</strong> results held with ln(Loves + 1) as an alternative outcome, with only products that have 10+ reviews (N = 7,165), and with a rating × brand tier interaction (not significant).</li>
 </ul>
 </section>
-<section id="the-deck" class="level2">
-<h2 class="anchored" data-anchor-id="the-deck">The deck</h2>
-<div class="deckview" id="dv-walmart">
-  <div class="dv-track" tabindex="0" aria-label="Walmart forecasting deck slides">
-    <figure class="figure"><img src="../../../images/decks/walmart/01.jpg" alt="Walmart forecasting deck, slide 1 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/02.jpg" alt="Walmart forecasting deck, slide 2 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/03.jpg" alt="Walmart forecasting deck, slide 3 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/04.jpg" alt="Walmart forecasting deck, slide 4 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/05.jpg" alt="Walmart forecasting deck, slide 5 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/06.jpg" alt="Walmart forecasting deck, slide 6 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/07.jpg" alt="Walmart forecasting deck, slide 7 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/08.jpg" alt="Walmart forecasting deck, slide 8 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/09.jpg" alt="Walmart forecasting deck, slide 9 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/10.jpg" alt="Walmart forecasting deck, slide 10 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/11.jpg" alt="Walmart forecasting deck, slide 11 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/12.jpg" alt="Walmart forecasting deck, slide 12 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/13.jpg" alt="Walmart forecasting deck, slide 13 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/14.jpg" alt="Walmart forecasting deck, slide 14 of 15" loading="lazy" class="figure-img"></figure>
-    <figure class="figure"><img src="../../../images/decks/walmart/15.jpg" alt="Walmart forecasting deck, slide 15 of 15" loading="lazy" class="figure-img"></figure>
-  </div>
-  <div class="dv-bar"><button class="dv-prev" aria-label="Previous slide">←</button><span class="dv-count">1 / 15</span><button class="dv-next" aria-label="Next slide">→</button></div>
-</div>
-<script>
-{
-  const root = document.getElementById('dv-walmart'), tr = root.querySelector('.dv-track'), figs = [...tr.children], cnt = root.querySelector('.dv-count');
-  const cur = () => Math.round(tr.scrollLeft / tr.clientWidth);
-  const go = i => tr.scrollTo({ left: Math.max(0, Math.min(figs.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
-  root.querySelector('.dv-prev').onclick = () => go(cur() - 1);
-  root.querySelector('.dv-next').onclick = () => go(cur() + 1);
-  tr.addEventListener('scroll', () => { cnt.textContent = (cur() + 1) + ' / ' + figs.length; }, { passive: true });
-  tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur() - 1); } });
-}
-</script>
-<p><a href="https://www.canva.com/design/DAHJOfEldVg/3sLCCOhdr1fLUXM3SU_NEw/view">Open the original deck in Canva</a></p>
+<section id="what-it-means-for-beauty-marketers" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-means-for-beauty-marketers">What it means for beauty marketers</h2>
+<ul>
+<li><strong>Protect the rating</strong> and push for review volume early; a strong rating with many reviews is the clearest popularity signal.</li>
+<li><strong>Lead with minis and travel sizes</strong> as entry points, then move buyers to full size.</li>
+<li><strong>Don’t count on a luxury label</strong> to drive engagement; satisfaction and accessibility do more.</li>
+</ul>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<p>The Kaggle data was scraped by a third party, so it may have been cleaned or filtered. The $100 luxury cut-off simplifies brand positioning. Adjusted R² of about 0.08 means advertising, influencers and platform algorithms explain much of the rest.</p>
+<p>I later <a href="../../../projects/ma/sephora-reviews/index.html">extended this analysis</a> with a broader category mapping, a quadratic rating term and the full 2020 dataset.</p>
 
 
 </section>

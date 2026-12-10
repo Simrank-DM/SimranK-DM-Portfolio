@@ -147,32 +147,32 @@
     "text": "Fashion is where my design and analytics paths meet. I studied International Apparel Management before moving into the Digital Marketing & Analytics program, I’ve produced textile graphics and tech packs for brands, and I co-run stores that sell customized apparel and shoes."
   },
   {
-    "objectID": "apparel.html#product-development-textile-design",
-    "href": "apparel.html#product-development-textile-design",
+    "objectID": "apparel.html#design-projects",
+    "href": "apparel.html#design-projects",
     "title": "Apparel",
-    "section": "Product development & textile design",
-    "text": "Product development & textile design\n\n\nRoxie + Harper · Graphic Design Intern\nJuly – Dec 2020, remote. Developed trend-informed artwork and textile graphics from concept to production: production-ready files with size specs, Pantone colors, separations, placement and seamless repeats. Built technical flats, garment mockups and full tech packs with measurements, construction, trim and fabric details, plus mood boards and presentation decks.\n\n\nDulce Bestia · Textile design\nFreelance textile design for an independent label, from pattern concept to final artwork."
+    "section": "Design projects",
+    "text": "Design projects\n\n  Textile designRoxie + Harper textile graphicsTrend-led prints, production-ready repeats, technical flats and tech packs.\n  Product · E-commerceCustom apparel storesCustomized apparel and shoes sold across nine channels since 2021.\n  IllustrationSymK! character seriesThirteen fashion illustrations: outfits, prints and jewelry in one series.\n  Textile designDulce Bestia textile designFreelance pattern design for an independent label."
   },
   {
-    "objectID": "apparel.html#custom-apparel-run-as-a-business",
-    "href": "apparel.html#custom-apparel-run-as-a-business",
+    "objectID": "apparel.html#analysis-reports",
+    "href": "apparel.html#analysis-reports",
     "title": "Apparel",
-    "section": "Custom apparel, run as a business",
-    "text": "Custom apparel, run as a business\n\nCo-owner · customized apparel, shoes and handmade products (March 2021 – present)\nCo-manage storefronts across Etsy, Shopify, TikTok Shop, Amazon, eBay, Poshmark, OfferUp, Facebook Marketplace and pop-up shops. I handle product development and creative direction for customized apparel and shoes, product photography and SEO-focused listings, pricing, inventory, sourcing and fulfillment, and run paid ads, social promotions and live-selling sessions while tracking traffic, conversion and sales.\n\n\n\nDesign Custom artwork per order\n\n\nProduce Sourcing, printing, painting\n\n\nList Photography + SEO copy\n\n\nPromote Ads, social, live selling\n\n\nMeasure Traffic, conversion, sales"
+    "section": "Analysis & reports",
+    "text": "Analysis & reports\n\n  TableauNike digital campaign performanceWhich campaigns, platforms and seasons drive return for a sportswear brand.\n  R · EconometricsSephora: what makes a beauty product popular?Ratings, price, brand tier and size across 8,216 products."
   },
   {
-    "objectID": "apparel.html#international-apparel-management",
-    "href": "apparel.html#international-apparel-management",
+    "objectID": "apparel.html#papers",
+    "href": "apparel.html#papers",
     "title": "Apparel",
-    "section": "International Apparel Management",
-    "text": "International Apparel Management\nGraduate coursework at Cal Poly Pomona in apparel consumer behavior, market research, fashion brand development, omnichannel communications, global industry dynamics and supply-chain management, before I switched to the M.S. in Digital Marketing & Analytics."
+    "section": "Papers",
+    "text": "Papers\n\n  Consumer researchWillingness to pay for customized apparelWhat motivates shoppers to pay more for personalized products.\n  CSU ScholarWorksAvatar fashion playDressing an avatar as leisure, and what it gives back to the real self.\n  Research paperTherapeutic use of avatar virtual fashionWhat gives avatar creation therapeutic value in the social metaverse.\n  Product innovationProduct innovation researchA design solution for a bra for women with large breasts."
   },
   {
-    "objectID": "apparel.html#fashion-consumer-research",
-    "href": "apparel.html#fashion-consumer-research",
+    "objectID": "apparel.html#behind-the-work",
+    "href": "apparel.html#behind-the-work",
     "title": "Apparel",
-    "section": "Fashion consumer research",
-    "text": "Fashion consumer research\n\n\nWillingness to pay for customized apparel\nWhat motivates shoppers to pay more for personalized products. Read\n\n\nAvatar fashion play\nDressing an avatar as leisure, and what it gives back to the real self. Read\n\n\nProduct innovation\nA design solution for a bra for women with large breasts, from research to concept. Read\n\n\nThe same questions drive my analytics work: the Sephora review study and the Nike campaign dashboard both look at how fashion and beauty shoppers respond to products."
+    "section": "Behind the work",
+    "text": "Behind the work\n\nProduct development & textile design\n\n\nRoxie + Harper · Graphic Design Intern\nJuly – Dec 2020, remote. Developed trend-informed artwork and textile graphics from concept to production: production-ready files with size specs, Pantone colors, separations, placement and seamless repeats. Built technical flats, garment mockups and full tech packs with measurements, construction, trim and fabric details, plus mood boards and presentation decks.\n\n\nDulce Bestia · Textile design\nFreelance textile design for an independent label, from pattern concept to final artwork.\n\n\n\n\nCustom apparel, run as a business\n\nCo-owner · customized apparel, shoes and handmade products (March 2021 – present)\nCo-manage storefronts across Etsy, Shopify, TikTok Shop, Amazon, eBay, Poshmark, OfferUp, Facebook Marketplace and pop-up shops. I handle product development and creative direction for customized apparel and shoes, product photography and SEO-focused listings, pricing, inventory, sourcing and fulfillment, and run paid ads, social promotions and live-selling sessions while tracking traffic, conversion and sales.\n\n\n\nDesign Custom artwork per order\n\n\nProduce Sourcing, printing, painting\n\n\nList Photography + SEO copy\n\n\nPromote Ads, social, live selling\n\n\nMeasure Traffic, conversion, sales\n\n\n\n\nInternational Apparel Management\nGraduate coursework at Cal Poly Pomona in apparel consumer behavior, market research, fashion brand development, omnichannel communications, global industry dynamics and supply-chain management, before I switched to the M.S. in Digital Marketing & Analytics.\nThe same questions drive my analytics work: the Sephora review study and the Nike campaign dashboard both look at how fashion and beauty shoppers respond to products."
   },
   {
     "objectID": "writing.html",
@@ -329,130 +329,137 @@
     "text": "Limitations\nThese are cross-sectional survey associations consistent with the model, not causal effects. The sample is small (N = 128), and operational effectiveness rests on a single item.\nFull SEM report with R code · Measurement model (Step 1) · Source on GitHub"
   },
   {
-    "objectID": "projects/ma/cep-personalization/index.html",
-    "href": "projects/ma/cep-personalization/index.html",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "objectID": "projects/ma/sephora-6510/index.html",
+    "href": "projects/ma/sephora-6510/index.html",
+    "title": "Sephora: What Makes a Beauty Product Popular?",
     "section": "",
-    "text": "AO4 lead: evidence update & decision dashboard\n\n\n\nR · metafor · Python · Quarto\n\n\n\nAuthors’ Harvard Dataverse packet\n\n\n\nTBFI, marketing researchers, CMOs"
+    "text": "‹\n  ›\n  1 / 25 Full screen"
   },
   {
-    "objectID": "projects/ma/cep-personalization/index.html#context",
-    "href": "projects/ma/cep-personalization/index.html#context",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
-    "section": "Context",
-    "text": "Context\nMy MSDM capstone team is working with the Tarkington Business Futures Institute (TBFI) at Cal Poly Pomona on an AI-assisted meta-analysis of personalization in marketing, using the CALIPER workflow. The anchor study is Eisend, Niewiadomska and van Noort (2026) in the Journal of Marketing. Before updating that evidence with AI-assisted coding, we needed to know the published results hold up. I own the fourth analysis objective (AO4): the evidence update and the decision dashboard that turns it into something a marketer can use."
-  },
-  {
-    "objectID": "projects/ma/cep-personalization/index.html#what-i-built",
-    "href": "projects/ma/cep-personalization/index.html#what-i-built",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
-    "section": "What I built",
-    "text": "What I built\nAn interactive companion site that explains the paper, lets you explore every study and effect size, and reproduces the published tables from the authors’ own data.\n\n\n937 effect sizes on persuasion\n\n\nr = .231 average persuasion effect\n\n\n120 / 120 moderator coefficients reproduced\n\n\n6 misprints found in published tables\n\n\n\n\nDownload Fetch and checksum the Dataverse files\n\n\nAudit Data dictionary, reconciliation, coder agreement\n\n\nReproduce Authors’ R models with metafor 4.4\n\n\nCompare Published vs. reproduced, row by row\n\n\nExplain Explorer, results pages, applications"
-  },
-  {
-    "objectID": "projects/ma/cep-personalization/index.html#what-the-evidence-says",
-    "href": "projects/ma/cep-personalization/index.html#what-the-evidence-says",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
-    "section": "What the evidence says",
-    "text": "What the evidence says\n\nHeadline findings, reproduced from the authors’ data.\n\n\n\n\n\n\n\nQuestion\nAnswer\nHow sure\n\n\n\n\nDoes personalization improve persuasion?\nYes, r = .231 across 937 effect sizes\nStrong: reproduced exactly\n\n\nDoes it backfire on average?\nNo, r = .024 (p = .42) across 188 effect sizes\nModerate: fewer studies\n\n\nWhich outcomes move most?\nCredibility, loyalty, positive affect, perceived value\nSome rest on 12–22 studies"
-  },
-  {
-    "objectID": "projects/ma/cep-personalization/index.html#reproducibility-result",
-    "href": "projects/ma/cep-personalization/index.html#reproducibility-result",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
-    "section": "Reproducibility result",
-    "text": "Reproducibility result\nRunning the authors’ scripts on their data reproduces Table 6 (25 of 26 rows exactly; the 26th has a transposed digit in the PDF), all 120 moderator coefficients in Table 7, Table 8 within ±.003, and Table 9. Every number on the companion site carries a provenance label (Reported, Dataverse, Reproduced, Calculated or Interpretation) so a reader always knows where it came from."
-  },
-  {
-    "objectID": "projects/ma/cep-personalization/index.html#why-it-matters-for-marketers",
-    "href": "projects/ma/cep-personalization/index.html#why-it-matters-for-marketers",
-    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
-    "section": "Why it matters for marketers",
-    "text": "Why it matters for marketers\n\nPersonalization works on average, so the question is how to personalize, not whether to.\nThe “creepy” backlash is real for some people and some contexts, but it does not cancel the benefit on average.\nTrust-related outcomes (credibility, loyalty) respond most, which argues for personalization that feels helpful rather than surveillant.\n\n\n\n\n\n\n\nOnly public material is shown here: the published paper, the authors’ public Dataverse packet and my own code. Team and client data from the capstone stays private until TBFI clears it.\n\n\n\nCompanion site · Guide to the CEP project · Source on GitHub"
-  },
-  {
-    "objectID": "projects/ma/disney-princess/index.html",
-    "href": "projects/ma/disney-princess/index.html",
-    "title": "What Makes a Disney Princess Popular?",
-    "section": "",
-    "text": "IBM 5910 Statistics & Data Analysis\n\n\n\nR · tidyverse\n\n\n\n300 entries × 36 features\n\n\n\nRegression · random forest · clustering"
-  },
-  {
-    "objectID": "projects/ma/disney-princess/index.html#the-question",
-    "href": "projects/ma/disney-princess/index.html#the-question",
-    "title": "What Makes a Disney Princess Popular?",
+    "objectID": "projects/ma/sephora-6510/index.html#the-question",
+    "href": "projects/ma/sephora-6510/index.html#the-question",
+    "title": "Sephora: What Makes a Beauty Product Popular?",
     "section": "The question",
-    "text": "The question\nWhat drives a princess’s popularity and commercial success: the film, the merchandise, the critics or the internet? The dataset covers 300 Disney Princess entries across 36 features from 1937 to 2021, combining box-office performance, merchandise sales, critical ratings and digital engagement from TikTok, Instagram and Google search trends."
+    "text": "The question\nSales data isn’t public, so review count stands in for popularity. Which product factors (rating, price, brand tier and size) have the strongest link to how popular a beauty product is on Sephora? The design follows three peer-reviewed studies on online reviews and demand (Li, Wu & Mai 2019; Feng, Feng & Li 2023; Chevalier & Mayzlin 2006)."
   },
   {
-    "objectID": "projects/ma/disney-princess/index.html#what-it-shows",
-    "href": "projects/ma/disney-princess/index.html#what-it-shows",
-    "title": "What Makes a Disney Princess Popular?",
-    "section": "What it shows",
-    "text": "What it shows\nThe analysis traces how cultural change, technology and global expansion shaped the franchise over eight decades, and how popularity today shows up as social engagement and merchandise rather than box office alone. That link between screen, social and shelf is the same one fashion and beauty brands manage when a product goes viral."
+    "objectID": "projects/ma/sephora-6510/index.html#model",
+    "href": "projects/ma/sephora-6510/index.html#model",
+    "title": "Sephora: What Makes a Beauty Product Popular?",
+    "section": "Model",
+    "text": "Model\nln(Reviews) = β₀ + β₁ Rating + β₂ ln(Price) + β₃ Brand Tier + β₄ Size + ε\nReviews and price are log-transformed because both are heavily right-skewed. Brand tier (luxury if average price ≥ $100) and size (small, medium, large) are dummies. All models use heteroskedasticity-robust (sandwich) standard errors."
   },
   {
-    "objectID": "projects/ma/disney-princess/index.html#methods-1",
-    "href": "projects/ma/disney-princess/index.html#methods-1",
-    "title": "What Makes a Disney Princess Popular?",
-    "section": "Methods",
-    "text": "Methods\n\nData cleaning and feature engineering across the film, commercial and social variables\nRegression to estimate which factors move popularity and merchandise sales\nRandom forest to rank variable importance without assuming linear effects\nClustering to group princesses into commercial profiles\n\nProject presentation (Canva) · Written report"
+    "objectID": "projects/ma/sephora-6510/index.html#results",
+    "href": "projects/ma/sephora-6510/index.html#results",
+    "title": "Sephora: What Makes a Beauty Product Popular?",
+    "section": "Results",
+    "text": "Results\n\nFinal model (log price), N = 8,216, adjusted R² ≈ 0.08. ** p &lt; 0.01, * p &lt; 0.05.\n\n\n\n\n\n\n\nVariable\nEstimate\nReading\n\n\n\n\nRating\n0.715**\nStrongest predictor: higher-rated products get far more reviews\n\n\nln(Price)\n−0.070*\nSmall negative elasticity: 1% higher price, about 0.07% fewer reviews\n\n\nBrand: Luxury\n−0.110 (n.s.)\nNo independent effect once rating, price and size are included\n\n\nSize: Medium (vs. small)\n−0.930**\nAbout 60% fewer reviews\n\n\nSize: Large (vs. small)\n−0.726**\nAbout 52% fewer reviews\n\n\n\n\n\nRatings matter most Rating is the strongest driver of review volume, though popularity dips at a perfect 5.0, where many products are new with few reviews.\n\n\nSmall sizes win Small and travel sizes collect the most reviews. They’re low-risk trial purchases that bring in first-time buyers.\n\n\nLuxury isn’t a lever Brand tier adds nothing once rating, price and size are controlled for. Model fit even worsens when it’s added."
   },
   {
-    "objectID": "projects/dm/ai-cgi-creative/index.html",
-    "href": "projects/dm/ai-cgi-creative/index.html",
-    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "objectID": "projects/ma/sephora-6510/index.html#how-i-checked-it",
+    "href": "projects/ma/sephora-6510/index.html#how-i-checked-it",
+    "title": "Sephora: What Makes a Beauty Product Popular?",
+    "section": "How I checked it",
+    "text": "How I checked it\n\nModel selection by AIC/BIC: adding size gave the largest improvement (AIC −381); the log-price model was kept for its cleaner elasticity reading.\nDiagnostics: Breusch-Pagan confirmed heteroskedasticity (p &lt; 0.001), so robust standard errors were used. All VIFs were below 2.0, and 360 outliers (4.4%) didn’t change any sign or significance.\nRobustness: results held with ln(Loves + 1) as an alternative outcome, with only products that have 10+ reviews (N = 7,165), and with a rating × brand tier interaction (not significant)."
+  },
+  {
+    "objectID": "projects/ma/sephora-6510/index.html#what-it-means-for-beauty-marketers",
+    "href": "projects/ma/sephora-6510/index.html#what-it-means-for-beauty-marketers",
+    "title": "Sephora: What Makes a Beauty Product Popular?",
+    "section": "What it means for beauty marketers",
+    "text": "What it means for beauty marketers\n\nProtect the rating and push for review volume early; a strong rating with many reviews is the clearest popularity signal.\nLead with minis and travel sizes as entry points, then move buyers to full size.\nDon’t count on a luxury label to drive engagement; satisfaction and accessibility do more."
+  },
+  {
+    "objectID": "projects/ma/sephora-6510/index.html#limitations",
+    "href": "projects/ma/sephora-6510/index.html#limitations",
+    "title": "Sephora: What Makes a Beauty Product Popular?",
+    "section": "Limitations",
+    "text": "Limitations\nThe Kaggle data was scraped by a third party, so it may have been cleaned or filtered. The $100 luxury cut-off simplifies brand positioning. Adjusted R² of about 0.08 means advertising, influencers and platform algorithms explain much of the rest.\nI later extended this analysis with a broader category mapping, a quadratic rating term and the full 2020 dataset."
+  },
+  {
+    "objectID": "projects/ma/ga4-sql-funnel/index.html",
+    "href": "projects/ma/ga4-sql-funnel/index.html",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
     "section": "",
-    "text": "Creative director & producer (freelance)\n\n\n\nChatGPT · Claude · Higgsfield · Adobe CC\n\n\n\nJust Herbs, via GetSeamless.ai\n\n\n\nLaunch films, storyboards, ad scripts"
+    "text": "Analyst\n\n\n\nBigQuery · GoogleSQL · R\n\n\n\nga4_obfuscated_sample_ecommerce\n\n\n\nE-commerce managers & analysts"
   },
   {
-    "objectID": "projects/dm/ai-cgi-creative/index.html#the-brief",
-    "href": "projects/dm/ai-cgi-creative/index.html#the-brief",
-    "title": "AI & CGI Creative for a D2C Beauty Brand",
-    "section": "The brief",
-    "text": "The brief\nD2C beauty brands launch often and need a lot of creative for every launch: a hero film, cut-downs for social, and a steady stream of ad variations to test. Traditional CGI is slow and expensive at that pace. My job was to direct AI-generated video that still looks premium and on-brand, and to write performance creative the media team can actually test."
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#why-raw-events",
+    "href": "projects/ma/ga4-sql-funnel/index.html#why-raw-events",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "Why raw events",
+    "text": "Why raw events\nGA4 reports are summaries someone else designed. The BigQuery export has every event with its parameters packed into nested arrays, which means you can answer questions the interface can’t, like a funnel that counts people instead of events, or conversion by the page a session started on. It also means you have to know what each row represents before you trust a number."
   },
   {
-    "objectID": "projects/dm/ai-cgi-creative/index.html#launch-film-the-diva-fragrance-line",
-    "href": "projects/dm/ai-cgi-creative/index.html#launch-film-the-diva-fragrance-line",
-    "title": "AI & CGI Creative for a D2C Beauty Brand",
-    "section": "Launch film: the “Diva” fragrance line",
-    "text": "Launch film: the “Diva” fragrance line\nThe Diva line has three scents, each with its own personality: Boss Babe, Desi Girl and Drama Queen. I built the film with no human talent at all. The bottle is the only protagonist, and each scent gets its own world, lighting and camera language, so the three feel like one family with three moods.\n\n\nBoss Babe\nSharp angles, cool light, slow push-ins. The bottle moves like it owns the room.\n\n\nDesi Girl\nWarm tones, textile and floral textures, festive movement. Rooted and celebratory.\n\n\nDrama Queen\nHigh contrast, reveals and theatrical lighting. Every shot is an entrance.\n\n\nI also produced the storyboard and creative direction for a lipstick collection launch using the same approach."
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#where-shoppers-drop-off",
+    "href": "projects/ma/ga4-sql-funnel/index.html#where-shoppers-drop-off",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "Where shoppers drop off",
+    "text": "Where shoppers drop off\n\n\n\n\n\n\nFunnel query (multiple CTEs + window functions)\n\n\n\n\n\nWITH user_steps AS (\n  SELECT\n    user_pseudo_id,\n    MAX(IF(event_name = 'view_item', 1, 0))      AS viewed_item,\n    MAX(IF(event_name = 'add_to_cart', 1, 0))    AS added_to_cart,\n    MAX(IF(event_name = 'begin_checkout', 1, 0)) AS began_checkout,\n    MAX(IF(event_name = 'purchase', 1, 0))       AS purchased\n  FROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`\n  WHERE _TABLE_SUFFIX BETWEEN '20201201' AND '20201231'\n    AND event_name IN ('view_item', 'add_to_cart', 'begin_checkout', 'purchase')\n  GROUP BY user_pseudo_id\n),\nfunnel AS (\n  SELECT 1 AS step_order, 'view_item' AS step, SUM(viewed_item) AS users FROM user_steps\n  UNION ALL SELECT 2, 'add_to_cart',    SUM(added_to_cart)  FROM user_steps\n  UNION ALL SELECT 3, 'begin_checkout', SUM(began_checkout) FROM user_steps\n  UNION ALL SELECT 4, 'purchase',       SUM(purchased)      FROM user_steps\n)\nSELECT step_order, step, users,\n  ROUND(users / FIRST_VALUE(users) OVER (ORDER BY step_order) * 100, 1) AS pct_of_viewers,\n  ROUND(users / LAG(users) OVER (ORDER BY step_order) * 100, 1)        AS pct_of_previous_step\nFROM funnel\nORDER BY step_order;\n\n\n\n\n\n\n\n\n\n\n\nFigure 1: December 2020 purchase funnel, counted in users\n\n\n\n\n\n\nThe leak is on the product page, not at checkout Of 22,906 users who viewed an item, only 31.1% added one to the cart, so 69% leave at the first step. After that, roughly half make it through each stage, and 8.6% of viewers end up buying. Product-page fixes (imagery, sizing info, shipping clarity) would move the most revenue."
   },
   {
-    "objectID": "projects/dm/ai-cgi-creative/index.html#my-production-workflow",
-    "href": "projects/dm/ai-cgi-creative/index.html#my-production-workflow",
-    "title": "AI & CGI Creative for a D2C Beauty Brand",
-    "section": "My production workflow",
-    "text": "My production workflow\n\n\nConcept Story, mood and shot list for each scent\n\n\nStoryboard Scene composition, framing, camera moves\n\n\nPrompt design ChatGPT for structured shot prompts\n\n\nRefine Claude to tighten story and visual consistency\n\n\nGenerate Higgsfield image-to-video per shot\n\n\nEdit & deliver Hero film plus social cut-downs\n\n\nWhat made it work: locking the visual rules before generating anything. Each shot prompt carried the same bottle description, lens, light direction and color palette, so generated clips cut together instead of looking like eight different films."
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#the-full-query-set",
+    "href": "projects/ma/ga4-sql-funnel/index.html#the-full-query-set",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "The full query set",
+    "text": "The full query set\nEach query answers one business question and shows one SQL skill. Screenshots are the BigQuery result grids.\n\nDevicesCategoriesTop pagesEngagementLanding pages\n\n\n\n\n\nDecember performance by device: desktop and mobile convert at the same rate, desktop baskets are bigger.\n\n\nGROUP BY, COUNT(DISTINCT), COUNTIF, SAFE_DIVIDE. Desktop brought 61% of revenue at $1.60 per user versus $1.45 on mobile.\n\n\n\n\n\nItem revenue by category: Apparel leads with about 40% of item revenue.\n\n\nUNNEST(items) changes the grain to one row per item per order. Several “categories” are really site sections, so the store’s tagging isn’t a clean taxonomy.\n\n\n\n\n\nTop pages, Dec 1–7: the cart page gets 3.3 views per visitor.\n\n\nScalar subquery on UNNEST(event_params) for page_location, with REGEXP_REPLACE to strip query strings. Repeated cart views point to hesitation before checkout.\n\n\n\n\n\nDaily sessions and engaged seconds: the biggest traffic day had the lightest engagement.\n\n\nA CTE builds a session key from user_pseudo_id + ga_session_id. Tuesday Dec 8 had the most sessions (7,588) and the lowest engagement (71.5 sec), consistent with a campaign push.\n\n\n\n\n\nLanding pages joined to session revenue: a viral tee page brings 10k sessions and one sale.\n\n\nLEFT JOIN across two CTEs keeps sessions that didn’t buy, so conversion uses every session as the base."
   },
   {
-    "objectID": "projects/dm/ai-cgi-creative/index.html#performance-creative",
-    "href": "projects/dm/ai-cgi-creative/index.html#performance-creative",
-    "title": "AI & CGI Creative for a D2C Beauty Brand",
-    "section": "Performance creative",
-    "text": "Performance creative\nAlongside the films, I write ad scripts, hooks and video concept decks for the brand’s skincare products, including Hinglish copy for the Indian market. The structure I use keeps every ad testable.\n\n\nHow I build a hook set\nFor each product I write hooks across four angles, so a test tells the team which kind of message works, not just which ad won:\n\nProblem: the skin concern, said the way customers say it\nIngredient: the Ayurvedic hero ingredient and what it does\nProof: results, reviews or before/after framing\nIdentity: who the product is for and how it feels\n\n\n\nHow I’d read the results\nHooks are judged on the first seconds, the body on what happens after:\n\nThumb-stop rate: 3-second views ÷ impressions\nHold rate: 15-second (or ThruPlay) views ÷ 3-second views\nCTR and cost per purchase for the full ad\nWinning angle → new variations in that angle next round"
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#skills-shown",
+    "href": "projects/ma/ga4-sql-funnel/index.html#skills-shown",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "Skills shown",
+    "text": "Skills shown\n\n\n\n\n\n\n\n\nQuery\nBusiness question\nSQL skill\n\n\n\n\n1\nBiggest Black Friday–Cyber Monday orders\n_TABLE_SUFFIX scoping, filtering\n\n\n2\nDevice performance\nGROUP BY, COUNT(DISTINCT), COUNTIF\n\n\n3\nRevenue by category\nUNNEST(items)\n\n\n4\nMost-viewed pages\nUNNEST(event_params), string_value, regex\n\n\n5\nDaily sessions and engagement\nint_value, session keys, CTE\n\n\n6\nConversion by source / medium\nMulti-step CTEs, ARRAY_AGG ... LIMIT 1\n\n\n7\nPurchase funnel\nUNION ALL, FIRST_VALUE, LAG\n\n\n8\nLanding page to purchase\nLEFT JOIN across CTEs"
   },
   {
-    "objectID": "projects/dm/ai-cgi-creative/index.html#same-workflow-second-client-the-curature",
-    "href": "projects/dm/ai-cgi-creative/index.html#same-workflow-second-client-the-curature",
-    "title": "AI & CGI Creative for a D2C Beauty Brand",
-    "section": "Same workflow, second client: The Curature",
-    "text": "Same workflow, second client: The Curature\nI applied the same AI-assisted workflow to freelance work for The Curature, an AI-powered creative studio: I developed its logo identity and produced an animated brand video, and I’m now designing the studio’s website in Figma with Claude and Fable 5."
+    "objectID": "projects/ma/ga4-sql-funnel/index.html#what-i-learned",
+    "href": "projects/ma/ga4-sql-funnel/index.html#what-i-learned",
+    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "section": "What I learned",
+    "text": "What I learned\nThe same table can answer different questions depending on what you count. Page views told me how often the cart was opened; distinct users told me how many people got there. Checking the grain of every result before interpreting it is now the first thing I do. The channel side of this data became my holiday budget strategy.\nFull SQL pack with all eight queries · SQL source on GitHub"
   },
   {
-    "objectID": "projects/dm/ai-cgi-creative/index.html#what-i-took-away",
-    "href": "projects/dm/ai-cgi-creative/index.html#what-i-took-away",
-    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "objectID": "projects/dm/tri-social-strategy/index.html",
+    "href": "projects/dm/tri-social-strategy/index.html",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "",
+    "text": "Marketing intern\n\n\n\nAug – Dec 2025\n\n\n\nInstagram · Facebook · LinkedIn\n\n\n\nDashboards · SWOT · campaign plan"
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html#the-challenge",
+    "href": "projects/dm/tri-social-strategy/index.html#the-challenge",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "The challenge",
+    "text": "The challenge\nThe Trauma Resource Institute (TRI) teaches trauma-informed resiliency skills. Like many nonprofits, it posts across several platforms with a small team, and it needed to know which content actually builds engagement and how to turn that into support during Giving Tuesday, the biggest giving day of the year."
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html#what-i-did",
+    "href": "projects/dm/tri-social-strategy/index.html#what-i-did",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "What I did",
+    "text": "What I did\n\n\nAudit Pulled post-level data from Instagram, Facebook and LinkedIn\n\n\nAnalyze Engagement by format, topic, timing and platform\n\n\nSWOT Strengths, gaps and opportunities in the current strategy\n\n\nPlan Content calendar and Giving Tuesday campaign\n\n\nTrack Campaign performance dashboard\n\n\n\n\nPerformance dashboards\nSocial performance dashboards that compare platforms side by side, so the team can see which formats and topics earn engagement on each one instead of posting the same thing everywhere.\n\n\nSWOT of the digital strategy\nA SWOT that tied the numbers back to strategy: what TRI already does well, where content and cadence fall short, and where audience interest is going unused.\n\n\nContent calendar\nA data-informed calendar that sets a consistent posting cadence per channel and matches each content type to the platform where it performs best.\n\n\nGiving Tuesday campaign\nA campaign plan with a countdown content sequence, platform-specific creative and a dashboard to track engagement and donations through the day."
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html#the-full-scope",
+    "href": "projects/dm/tri-social-strategy/index.html#the-full-scope",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "The full scope",
+    "text": "The full scope\nBeyond the audit, the team built customer personas and journey maps, ran competitor, channel and campaign analyses, and set content pillars: educational, community-focused, promotional, testimonial and fundraising. We produced campaign content for a Scholarship Fund, Giving Tuesday and a stress-management series, with recommendations on branding, storytelling, platform strategy, scheduling, approvals and analytics.\nProject presentation (Canva)"
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html#how-i-approached-the-analysis",
+    "href": "projects/dm/tri-social-strategy/index.html#how-i-approached-the-analysis",
+    "title": "Social Media Strategy for a Nonprofit",
+    "section": "How I approached the analysis",
+    "text": "How I approached the analysis\n\nCompare like with like. Engagement rate per post, not raw likes, so a small LinkedIn audience and a larger Instagram audience can be compared fairly.\nTag every post by format (carousel, reel, static, link), topic and timing, so patterns show up by type rather than by individual post.\nPlatform roles, not platform copies. Each channel gets a job: LinkedIn for professional training audiences, Instagram for community and awareness, Facebook for supporters and event reach.\nDesign for a small team. Every recommendation had to be something two or three people could keep up week after week."
+  },
+  {
+    "objectID": "projects/dm/tri-social-strategy/index.html#what-i-took-away",
+    "href": "projects/dm/tri-social-strategy/index.html#what-i-took-away",
+    "title": "Social Media Strategy for a Nonprofit",
     "section": "What I took away",
-    "text": "What I took away\n\nAI video is a direction problem more than a tool problem. The film is only as consistent as the rules you set before generating.\nWriting hooks by angle turns creative testing into learning: after two or three rounds you know what the audience responds to, not just which ad got lucky.\nWorking from campaign data and audience insight first keeps creative tied to the business goal instead of to trends."
-  },
-  {
-    "objectID": "marketing-analytics.html",
-    "href": "marketing-analytics.html",
-    "title": "Marketing Analytics",
-    "section": "",
-    "text": "Every project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so anyone can rerun the numbers.\n\n\n8 projects: R, SQL, Tableau\n\n\nSQL BigQuery · GA4 export\n\n\n8,770 products modeled\n\n\n937 effect sizes reproduced\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives Review Volume at Sephora?\n\n\n\nR\n\n\nEconometrics\n\n\nBeauty retail\n\n\nReproducible report\n\n\n\nLog-linear regression on public Sephora product data: how rating, price, category and launch flags relate to the number of customer reviews a product earns.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDoes Personalization Actually Work? Reproducing a Meta-Analysis\n\n\n\nMeta-analysis\n\n\nReproducibility\n\n\nR\n\n\nCapstone\n\n\n\nAn interactive companion that explains, audits and reproduces Eisend et al. (2026), a Journal of Marketing meta-analysis of personalization in marketing communication, as…\n\n\n\n\n\n\n\n\n\n\n\n\n\nDo Great Employees Drive Member Satisfaction?\n\n\n\nR\n\n\nSEM\n\n\nlavaan\n\n\nSurvey research\n\n\n\nTwo-step SEM in R/lavaan on a credit union member survey: measurement model, structural paths, indirect effects and what they mean for management.\n\n\n\n\n\n\n\n\n\n\n\n\n\nFinding the Leak in an E-commerce Funnel with BigQuery SQL\n\n\n\nSQL\n\n\nBigQuery\n\n\nGA4\n\n\nFunnel analysis\n\n\n\nBigQuery SQL on the public GA4 e-commerce sample: purchase funnel, engagement, top pages and landing-page conversion using UNNEST, CTEs, window functions and joins.\n\n\n\n\n\n\n\n\n\n\n\n\n\nDo Macroeconomic Variables Improve Walmart’s Sales Forecasts?\n\n\n\nR\n\n\nForecasting\n\n\nARIMA\n\n\nRetail\n\n\n\nIBM 6520 forecasting project in R: does adding CPI, unemployment and fuel price improve Walmart weekly sales forecasts? ARIMA won with 2.04% MAPE; ARIMAX was less accurate.\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeridian CloudOps: Where the Pipeline Leaks\n\n\n\nTableau\n\n\nB2B\n\n\nBudget allocation\n\n\nChurn\n\n\n\nA B2B pipeline dashboard in Tableau: Paid Digital got the most budget but the lowest win rate (11.6%), Partner Referral the highest (38.7%), with $3.9M of pipeline at risk.\n\n\n\n\n\n\n\n\n\n\n\n\n\nNike Digital Campaign Performance Dashboard\n\n\n\nTableau\n\n\nDashboards\n\n\nCampaign analytics\n\n\n\nA Tableau dashboard of Nike digital marketing performance on a simulated dataset: $27.5M ad spend, $50.5M revenue, ROI and CAC by campaign, platform, region, device and…\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Makes a Disney Princess Popular?\n\n\n\nR\n\n\nRegression\n\n\nRandom forest\n\n\nEntertainment & merchandise\n\n\n\nAn R project linking box office, merchandise sales, critics and digital engagement (TikTok, Instagram, Google Trends) to Disney Princess popularity, using regression, random…\n\n\n\n\n\n\n\nNo matching items\n\n Back to top"
+    "text": "What I took away\nNonprofit marketing has the same analytics questions as e-commerce, with tighter resources and a mission that has to come through in every post. The most useful output wasn’t a chart. It was a calendar and a dashboard the team could keep using after the project ended."
   },
   {
     "objectID": "projects/dm/ga4-channel-strategy/index.html",
@@ -511,144 +518,193 @@
     "text": "Limitations\n\nRevenue in the public sample is obfuscated by Google, so dollar values show direction, not real sales.\nSource and medium come from the first event in a session that carries them. 34,360 session fragments had none, mostly sessions split across midnight or the month boundary.\nOne month, one store, last-touch-within-session logic. A real budget decision would add cost data and a multi-touch view."
   },
   {
-    "objectID": "projects/dm/tri-social-strategy/index.html",
-    "href": "projects/dm/tri-social-strategy/index.html",
-    "title": "Social Media Strategy for a Nonprofit",
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
     "section": "",
-    "text": "Marketing intern\n\n\n\nAug – Dec 2025\n\n\n\nInstagram · Facebook · LinkedIn\n\n\n\nDashboards · SWOT · campaign plan"
+    "text": "Every project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so the numbers can be rerun."
   },
   {
-    "objectID": "projects/dm/tri-social-strategy/index.html#the-challenge",
-    "href": "projects/dm/tri-social-strategy/index.html#the-challenge",
-    "title": "Social Media Strategy for a Nonprofit",
-    "section": "The challenge",
-    "text": "The challenge\nThe Trauma Resource Institute (TRI) teaches trauma-informed resiliency skills. Like many nonprofits, it posts across several platforms with a small team, and it needed to know which content actually builds engagement and how to turn that into support during Giving Tuesday, the biggest giving day of the year."
+    "objectID": "marketing-analytics.html#analysis-reports",
+    "href": "marketing-analytics.html#analysis-reports",
+    "title": "Marketing Analytics",
+    "section": "Analysis & reports",
+    "text": "Analysis & reports\n\n  R · EconometricsSephora: what makes a beauty product popular?Rating, price, brand tier and size across 8,216 products. Small sizes and ratings win.\n  R · ForecastingWalmart: do macro variables improve forecasts?ARIMA beat ARIMAX: CPI, unemployment and fuel prices added error, not accuracy.\n  R · Reproducible reportSephora review drivers, extendedA reproducible report with codebook: review volume peaks near 4 stars.\n  SQL · BigQueryFinding the leak in an e-commerce funnelEight BigQuery queries on raw GA4 data; 69% leave before adding to cart.\n  R · SEMDo great employees drive member satisfaction?Two-step SEM in lavaan on a credit union member survey.\n  R · Machine learningWhat makes a Disney Princess popular?300 entries, 36 features: box office, merchandise and social engagement."
   },
   {
-    "objectID": "projects/dm/tri-social-strategy/index.html#what-i-did",
-    "href": "projects/dm/tri-social-strategy/index.html#what-i-did",
-    "title": "Social Media Strategy for a Nonprofit",
-    "section": "What I did",
-    "text": "What I did\n\n\nAudit Pulled post-level data from Instagram, Facebook and LinkedIn\n\n\nAnalyze Engagement by format, topic, timing and platform\n\n\nSWOT Strengths, gaps and opportunities in the current strategy\n\n\nPlan Content calendar and Giving Tuesday campaign\n\n\nTrack Campaign performance dashboard\n\n\n\n\nPerformance dashboards\nSocial performance dashboards that compare platforms side by side, so the team can see which formats and topics earn engagement on each one instead of posting the same thing everywhere.\n\n\nSWOT of the digital strategy\nA SWOT that tied the numbers back to strategy: what TRI already does well, where content and cadence fall short, and where audience interest is going unused.\n\n\nContent calendar\nA data-informed calendar that sets a consistent posting cadence per channel and matches each content type to the platform where it performs best.\n\n\nGiving Tuesday campaign\nA campaign plan with a countdown content sequence, platform-specific creative and a dashboard to track engagement and donations through the day."
+    "objectID": "marketing-analytics.html#dashboards",
+    "href": "marketing-analytics.html#dashboards",
+    "title": "Marketing Analytics",
+    "section": "Dashboards",
+    "text": "Dashboards\n\n  TableauNike digital campaign performanceROI, CAC and conversions across $27.5M in spend and five campaigns.\n  TableauMeridian CloudOps: where the pipeline leaksPaid Digital spent $3.0M for $1.3M; Partner Referral spent $622K for $4.5M."
   },
   {
-    "objectID": "projects/dm/tri-social-strategy/index.html#the-full-scope",
-    "href": "projects/dm/tri-social-strategy/index.html#the-full-scope",
-    "title": "Social Media Strategy for a Nonprofit",
-    "section": "The full scope",
-    "text": "The full scope\nBeyond the audit, the team built customer personas and journey maps, ran competitor, channel and campaign analyses, and set content pillars: educational, community-focused, promotional, testimonial and fundraising. We produced campaign content for a Scholarship Fund, Giving Tuesday and a stress-management series, with recommendations on branding, storytelling, platform strategy, scheduling, approvals and analytics.\nProject presentation (Canva)"
+    "objectID": "marketing-analytics.html#research",
+    "href": "marketing-analytics.html#research",
+    "title": "Marketing Analytics",
+    "section": "Research",
+    "text": "Research\n\n  Capstone · Meta-analysisDoes personalization actually work?Capstone: reproducing a 2026 Journal of Marketing meta-analysis.\n  Reveal.jsBeauty reviews deckA Reveal.js presentation of the extended Sephora analysis."
   },
   {
-    "objectID": "projects/dm/tri-social-strategy/index.html#how-i-approached-the-analysis",
-    "href": "projects/dm/tri-social-strategy/index.html#how-i-approached-the-analysis",
-    "title": "Social Media Strategy for a Nonprofit",
-    "section": "How I approached the analysis",
-    "text": "How I approached the analysis\n\nCompare like with like. Engagement rate per post, not raw likes, so a small LinkedIn audience and a larger Instagram audience can be compared fairly.\nTag every post by format (carousel, reel, static, link), topic and timing, so patterns show up by type rather than by individual post.\nPlatform roles, not platform copies. Each channel gets a job: LinkedIn for professional training audiences, Instagram for community and awareness, Facebook for supporters and event reach.\nDesign for a small team. Every recommendation had to be something two or three people could keep up week after week."
+    "objectID": "projects/dm/ai-cgi-creative/index.html",
+    "href": "projects/dm/ai-cgi-creative/index.html",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "",
+    "text": "Creative director & producer (freelance)\n\n\n\nChatGPT · Claude · Higgsfield · Adobe CC\n\n\n\nJust Herbs, via GetSeamless.ai\n\n\n\nLaunch films, storyboards, ad scripts"
   },
   {
-    "objectID": "projects/dm/tri-social-strategy/index.html#what-i-took-away",
-    "href": "projects/dm/tri-social-strategy/index.html#what-i-took-away",
-    "title": "Social Media Strategy for a Nonprofit",
+    "objectID": "projects/dm/ai-cgi-creative/index.html#the-brief",
+    "href": "projects/dm/ai-cgi-creative/index.html#the-brief",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "The brief",
+    "text": "The brief\nD2C beauty brands launch often and need a lot of creative for every launch: a hero film, cut-downs for social, and a steady stream of ad variations to test. Traditional CGI is slow and expensive at that pace. My job was to direct AI-generated video that still looks premium and on-brand, and to write performance creative the media team can actually test."
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#launch-film-the-diva-fragrance-line",
+    "href": "projects/dm/ai-cgi-creative/index.html#launch-film-the-diva-fragrance-line",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "Launch film: the “Diva” fragrance line",
+    "text": "Launch film: the “Diva” fragrance line\nThe Diva line has three scents, each with its own personality: Boss Babe, Desi Girl and Drama Queen. I built the film with no human talent at all. The bottle is the only protagonist, and each scent gets its own world, lighting and camera language, so the three feel like one family with three moods.\n\n\nBoss Babe\nSharp angles, cool light, slow push-ins. The bottle moves like it owns the room.\n\n\nDesi Girl\nWarm tones, textile and floral textures, festive movement. Rooted and celebratory.\n\n\nDrama Queen\nHigh contrast, reveals and theatrical lighting. Every shot is an entrance.\n\n\nI also produced the storyboard and creative direction for a lipstick collection launch using the same approach."
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#my-production-workflow",
+    "href": "projects/dm/ai-cgi-creative/index.html#my-production-workflow",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "My production workflow",
+    "text": "My production workflow\n\n\nConcept Story, mood and shot list for each scent\n\n\nStoryboard Scene composition, framing, camera moves\n\n\nPrompt design ChatGPT for structured shot prompts\n\n\nRefine Claude to tighten story and visual consistency\n\n\nGenerate Higgsfield image-to-video per shot\n\n\nEdit & deliver Hero film plus social cut-downs\n\n\nWhat made it work: locking the visual rules before generating anything. Each shot prompt carried the same bottle description, lens, light direction and color palette, so generated clips cut together instead of looking like eight different films."
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#performance-creative",
+    "href": "projects/dm/ai-cgi-creative/index.html#performance-creative",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "Performance creative",
+    "text": "Performance creative\nAlongside the films, I write ad scripts, hooks and video concept decks for the brand’s skincare products, including Hinglish copy for the Indian market. The structure I use keeps every ad testable.\n\n\nHow I build a hook set\nFor each product I write hooks across four angles, so a test tells the team which kind of message works, not just which ad won:\n\nProblem: the skin concern, said the way customers say it\nIngredient: the Ayurvedic hero ingredient and what it does\nProof: results, reviews or before/after framing\nIdentity: who the product is for and how it feels\n\n\n\nHow I’d read the results\nHooks are judged on the first seconds, the body on what happens after:\n\nThumb-stop rate: 3-second views ÷ impressions\nHold rate: 15-second (or ThruPlay) views ÷ 3-second views\nCTR and cost per purchase for the full ad\nWinning angle → new variations in that angle next round"
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#same-workflow-second-client-the-curature",
+    "href": "projects/dm/ai-cgi-creative/index.html#same-workflow-second-client-the-curature",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
+    "section": "Same workflow, second client: The Curature",
+    "text": "Same workflow, second client: The Curature\nI applied the same AI-assisted workflow to freelance work for The Curature, an AI-powered creative studio: I developed its logo identity and produced an animated brand video, and I’m now designing the studio’s website in Figma with Claude and Fable 5."
+  },
+  {
+    "objectID": "projects/dm/ai-cgi-creative/index.html#what-i-took-away",
+    "href": "projects/dm/ai-cgi-creative/index.html#what-i-took-away",
+    "title": "AI & CGI Creative for a D2C Beauty Brand",
     "section": "What I took away",
-    "text": "What I took away\nNonprofit marketing has the same analytics questions as e-commerce, with tighter resources and a mission that has to come through in every post. The most useful output wasn’t a chart. It was a calendar and a dashboard the team could keep using after the project ended."
+    "text": "What I took away\n\nAI video is a direction problem more than a tool problem. The film is only as consistent as the rules you set before generating.\nWriting hooks by angle turns creative testing into learning: after two or three rounds you know what the audience responds to, not just which ad got lucky.\nWorking from campaign data and audience insight first keeps creative tied to the business goal instead of to trends."
   },
   {
-    "objectID": "projects/ma/ga4-sql-funnel/index.html",
-    "href": "projects/ma/ga4-sql-funnel/index.html",
-    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
+    "objectID": "projects/ma/disney-princess/index.html",
+    "href": "projects/ma/disney-princess/index.html",
+    "title": "What Makes a Disney Princess Popular?",
     "section": "",
-    "text": "Analyst\n\n\n\nBigQuery · GoogleSQL · R\n\n\n\nga4_obfuscated_sample_ecommerce\n\n\n\nE-commerce managers & analysts"
+    "text": "IBM 5910 Statistics & Data Analysis\n\n\n\nR · tidyverse\n\n\n\n300 entries × 36 features\n\n\n\nRegression · random forest · clustering"
   },
   {
-    "objectID": "projects/ma/ga4-sql-funnel/index.html#why-raw-events",
-    "href": "projects/ma/ga4-sql-funnel/index.html#why-raw-events",
-    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
-    "section": "Why raw events",
-    "text": "Why raw events\nGA4 reports are summaries someone else designed. The BigQuery export has every event with its parameters packed into nested arrays, which means you can answer questions the interface can’t, like a funnel that counts people instead of events, or conversion by the page a session started on. It also means you have to know what each row represents before you trust a number."
-  },
-  {
-    "objectID": "projects/ma/ga4-sql-funnel/index.html#where-shoppers-drop-off",
-    "href": "projects/ma/ga4-sql-funnel/index.html#where-shoppers-drop-off",
-    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
-    "section": "Where shoppers drop off",
-    "text": "Where shoppers drop off\n\n\n\n\n\n\nFunnel query (multiple CTEs + window functions)\n\n\n\n\n\nWITH user_steps AS (\n  SELECT\n    user_pseudo_id,\n    MAX(IF(event_name = 'view_item', 1, 0))      AS viewed_item,\n    MAX(IF(event_name = 'add_to_cart', 1, 0))    AS added_to_cart,\n    MAX(IF(event_name = 'begin_checkout', 1, 0)) AS began_checkout,\n    MAX(IF(event_name = 'purchase', 1, 0))       AS purchased\n  FROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`\n  WHERE _TABLE_SUFFIX BETWEEN '20201201' AND '20201231'\n    AND event_name IN ('view_item', 'add_to_cart', 'begin_checkout', 'purchase')\n  GROUP BY user_pseudo_id\n),\nfunnel AS (\n  SELECT 1 AS step_order, 'view_item' AS step, SUM(viewed_item) AS users FROM user_steps\n  UNION ALL SELECT 2, 'add_to_cart',    SUM(added_to_cart)  FROM user_steps\n  UNION ALL SELECT 3, 'begin_checkout', SUM(began_checkout) FROM user_steps\n  UNION ALL SELECT 4, 'purchase',       SUM(purchased)      FROM user_steps\n)\nSELECT step_order, step, users,\n  ROUND(users / FIRST_VALUE(users) OVER (ORDER BY step_order) * 100, 1) AS pct_of_viewers,\n  ROUND(users / LAG(users) OVER (ORDER BY step_order) * 100, 1)        AS pct_of_previous_step\nFROM funnel\nORDER BY step_order;\n\n\n\n\n\n\n\n\n\n\n\nFigure 1: December 2020 purchase funnel, counted in users\n\n\n\n\n\n\nThe leak is on the product page, not at checkout Of 22,906 users who viewed an item, only 31.1% added one to the cart, so 69% leave at the first step. After that, roughly half make it through each stage, and 8.6% of viewers end up buying. Product-page fixes (imagery, sizing info, shipping clarity) would move the most revenue."
-  },
-  {
-    "objectID": "projects/ma/ga4-sql-funnel/index.html#the-full-query-set",
-    "href": "projects/ma/ga4-sql-funnel/index.html#the-full-query-set",
-    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
-    "section": "The full query set",
-    "text": "The full query set\nEach query answers one business question and shows one SQL skill. Screenshots are the BigQuery result grids.\n\nDevicesCategoriesTop pagesEngagementLanding pages\n\n\n\n\n\nDecember performance by device: desktop and mobile convert at the same rate, desktop baskets are bigger.\n\n\nGROUP BY, COUNT(DISTINCT), COUNTIF, SAFE_DIVIDE. Desktop brought 61% of revenue at $1.60 per user versus $1.45 on mobile.\n\n\n\n\n\nItem revenue by category: Apparel leads with about 40% of item revenue.\n\n\nUNNEST(items) changes the grain to one row per item per order. Several “categories” are really site sections, so the store’s tagging isn’t a clean taxonomy.\n\n\n\n\n\nTop pages, Dec 1–7: the cart page gets 3.3 views per visitor.\n\n\nScalar subquery on UNNEST(event_params) for page_location, with REGEXP_REPLACE to strip query strings. Repeated cart views point to hesitation before checkout.\n\n\n\n\n\nDaily sessions and engaged seconds: the biggest traffic day had the lightest engagement.\n\n\nA CTE builds a session key from user_pseudo_id + ga_session_id. Tuesday Dec 8 had the most sessions (7,588) and the lowest engagement (71.5 sec), consistent with a campaign push.\n\n\n\n\n\nLanding pages joined to session revenue: a viral tee page brings 10k sessions and one sale.\n\n\nLEFT JOIN across two CTEs keeps sessions that didn’t buy, so conversion uses every session as the base."
-  },
-  {
-    "objectID": "projects/ma/ga4-sql-funnel/index.html#skills-shown",
-    "href": "projects/ma/ga4-sql-funnel/index.html#skills-shown",
-    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
-    "section": "Skills shown",
-    "text": "Skills shown\n\n\n\n\n\n\n\n\nQuery\nBusiness question\nSQL skill\n\n\n\n\n1\nBiggest Black Friday–Cyber Monday orders\n_TABLE_SUFFIX scoping, filtering\n\n\n2\nDevice performance\nGROUP BY, COUNT(DISTINCT), COUNTIF\n\n\n3\nRevenue by category\nUNNEST(items)\n\n\n4\nMost-viewed pages\nUNNEST(event_params), string_value, regex\n\n\n5\nDaily sessions and engagement\nint_value, session keys, CTE\n\n\n6\nConversion by source / medium\nMulti-step CTEs, ARRAY_AGG ... LIMIT 1\n\n\n7\nPurchase funnel\nUNION ALL, FIRST_VALUE, LAG\n\n\n8\nLanding page to purchase\nLEFT JOIN across CTEs"
-  },
-  {
-    "objectID": "projects/ma/ga4-sql-funnel/index.html#what-i-learned",
-    "href": "projects/ma/ga4-sql-funnel/index.html#what-i-learned",
-    "title": "Finding the Leak in an E-commerce Funnel with BigQuery SQL",
-    "section": "What I learned",
-    "text": "What I learned\nThe same table can answer different questions depending on what you count. Page views told me how often the cart was opened; distinct users told me how many people got there. Checking the grain of every result before interpreting it is now the first thing I do. The channel side of this data became my holiday budget strategy.\nFull SQL pack with all eight queries · SQL source on GitHub"
-  },
-  {
-    "objectID": "projects/ma/macro-forecasting/index.html",
-    "href": "projects/ma/macro-forecasting/index.html",
-    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
-    "section": "",
-    "text": "IBM 6520 Market Forecasting (group project)\n\n\n\nR · fpp3 · fable\n\n\n\nWalmart store sales, Kaggle · 45 stores, 2010–2012\n\n\n\nRetail planning, supply chain and marketing managers"
-  },
-  {
-    "objectID": "projects/ma/macro-forecasting/index.html#the-question",
-    "href": "projects/ma/macro-forecasting/index.html#the-question",
-    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
+    "objectID": "projects/ma/disney-princess/index.html#the-question",
+    "href": "projects/ma/disney-princess/index.html#the-question",
+    "title": "What Makes a Disney Princess Popular?",
     "section": "The question",
-    "text": "The question\nRetailers like Walmart see demand swing with seasons, promotions and the economy. Most forecasting models lean on past sales alone, and we wanted to know whether that leaves accuracy on the table. Do macroeconomic indicators such as CPI, unemployment and fuel price improve the accuracy of forecasting Walmart’s weekly sales?"
+    "text": "The question\nWhat drives a princess’s popularity and commercial success: the film, the merchandise, the critics or the internet? The dataset covers 300 Disney Princess entries across 36 features from 1937 to 2021, combining box-office performance, merchandise sales, critical ratings and digital engagement from TikTok, Instagram and Google search trends."
   },
   {
-    "objectID": "projects/ma/macro-forecasting/index.html#the-data",
-    "href": "projects/ma/macro-forecasting/index.html#the-data",
-    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
-    "section": "The data",
-    "text": "The data\n\n  45U.S. stores\n  3 yrsweekly sales, 2010–2012\n  8variables\n  4holidays: Super Bowl, Labor Day, Thanksgiving, Christmas\n\nThe dataset includes weekly sales, store, department, date and a holiday flag, plus temperature, fuel price, CPI, unemployment, store size and markdowns."
+    "objectID": "projects/ma/disney-princess/index.html#what-it-shows",
+    "href": "projects/ma/disney-princess/index.html#what-it-shows",
+    "title": "What Makes a Disney Princess Popular?",
+    "section": "What it shows",
+    "text": "What it shows\nThe analysis traces how cultural change, technology and global expansion shaped the franchise over eight decades, and how popularity today shows up as social engagement and merchandise rather than box office alone. That link between screen, social and shelf is the same one fashion and beauty brands manage when a product goes viral."
   },
   {
-    "objectID": "projects/ma/macro-forecasting/index.html#approach",
-    "href": "projects/ma/macro-forecasting/index.html#approach",
-    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
-    "section": "Approach",
-    "text": "Approach\n\n\nPrepare Clean, check missing values, aggregate\n\n\nExplore Trend, seasonality, holiday spikes, STL, ACF\n\n\nForecast Seasonal Naïve, ETS, ARIMA, ARIMAX\n\n\nEvaluate RMSE, MAE, MAPE, AIC, BIC\n\n\nInterpret Inventory, staffing, timing"
+    "objectID": "projects/ma/disney-princess/index.html#methods-1",
+    "href": "projects/ma/disney-princess/index.html#methods-1",
+    "title": "What Makes a Disney Princess Popular?",
+    "section": "Methods",
+    "text": "Methods\n\nData cleaning and feature engineering across the film, commercial and social variables\nRegression to estimate which factors move popularity and merchandise sales\nRandom forest to rank variable importance without assuming linear effects\nClustering to group princesses into commercial profiles\n\nProject presentation (Canva) · Written report"
   },
   {
-    "objectID": "projects/ma/macro-forecasting/index.html#results",
-    "href": "projects/ma/macro-forecasting/index.html#results",
-    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
-    "section": "Results",
-    "text": "Results\n\nForecast accuracy on the test period.\n\n\n\n\n\n\n\n\n\n\n\nModel\nRMSE\nMAE\nMAPE\nAIC\nBIC\nVerdict\n\n\n\n\nSeasonal Naïve\n3.52M\n3.21M\n7.01%\n–\n–\nWeak baseline\n\n\nETS\n3.11M\n2.77M\n6.06%\n–\n–\nSlight improvement\n\n\nARIMA\n1.17M\n0.95M\n2.04%\n2236\n2243\nBest overall\n\n\nARIMAX (+ macro)\n2.52M\n2.18M\n4.76%\n4175\n4195\nMore complex, less accurate\n\n\n\n\n\nARIMA wins Lowest error on every measure (2.04% MAPE) with the best balance of accuracy and simplicity.\n\n\nMacro variables didn’t help Adding CPI, unemployment and fuel price more than doubled the error and the model complexity.\n\n\nHistory drives demand Strong yearly seasonality and holiday spikes explain weekly sales better than short-term economic shifts."
-  },
-  {
-    "objectID": "projects/ma/macro-forecasting/index.html#what-it-means-for-managers",
-    "href": "projects/ma/macro-forecasting/index.html#what-it-means-for-managers",
-    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
-    "section": "What it means for managers",
-    "text": "What it means for managers\n\nPlan inventory, warehouse distribution and labor hours with ARIMA forecasts. Forecast accuracy feeds straight into inventory cost, labor efficiency and supply-chain performance.\nStaff up before holiday peaks. Seasonal spikes are large and predictable, so logistics capacity and throughput should rise ahead of them.\nTime marketing to the season. Shoppers don’t react to macro changes week to week, so campaign timing matters more than economic headlines.\nKeep ARIMAX for the long view. Macro factors may show up over a year, so they still belong in annual financial planning, and regional managers should watch local conditions."
-  },
-  {
-    "objectID": "projects/ma/macro-forecasting/index.html#the-deck",
-    "href": "projects/ma/macro-forecasting/index.html#the-deck",
-    "title": "Do Macroeconomic Variables Improve Walmart’s Sales Forecasts?",
-    "section": "The deck",
-    "text": "The deck\n\n  \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n  ←1 / 15→\n\n\nOpen the original deck in Canva"
-  },
-  {
-    "objectID": "projects/ma/nike-tableau/index.html",
-    "href": "projects/ma/nike-tableau/index.html",
-    "title": "Nike Digital Campaign Performance Dashboard",
+    "objectID": "projects/ma/cep-personalization/index.html",
+    "href": "projects/ma/cep-personalization/index.html",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
     "section": "",
-    "text": "IBM 6150 Database Marketing\n\n\n\nTableau\n\n\n\nSimulated Nike campaign data\n\n\n\nMarketing leadership (board view)"
+    "text": "AO4 lead: evidence update & decision dashboard\n\n\n\nR · metafor · Python · Quarto\n\n\n\nAuthors’ Harvard Dataverse packet\n\n\n\nTBFI, marketing researchers, CMOs"
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#context",
+    "href": "projects/ma/cep-personalization/index.html#context",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "Context",
+    "text": "Context\nMy MSDM capstone team is working with the Tarkington Business Futures Institute (TBFI) at Cal Poly Pomona on an AI-assisted meta-analysis of personalization in marketing, using the CALIPER workflow. The anchor study is Eisend, Niewiadomska and van Noort (2026) in the Journal of Marketing. Before updating that evidence with AI-assisted coding, we needed to know the published results hold up. I own the fourth analysis objective (AO4): the evidence update and the decision dashboard that turns it into something a marketer can use."
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#what-i-built",
+    "href": "projects/ma/cep-personalization/index.html#what-i-built",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "What I built",
+    "text": "What I built\nAn interactive companion site that explains the paper, lets you explore every study and effect size, and reproduces the published tables from the authors’ own data.\n\n\n937 effect sizes on persuasion\n\n\nr = .231 average persuasion effect\n\n\n120 / 120 moderator coefficients reproduced\n\n\n6 misprints found in published tables\n\n\n\n\nDownload Fetch and checksum the Dataverse files\n\n\nAudit Data dictionary, reconciliation, coder agreement\n\n\nReproduce Authors’ R models with metafor 4.4\n\n\nCompare Published vs. reproduced, row by row\n\n\nExplain Explorer, results pages, applications"
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#what-the-evidence-says",
+    "href": "projects/ma/cep-personalization/index.html#what-the-evidence-says",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "What the evidence says",
+    "text": "What the evidence says\n\nHeadline findings, reproduced from the authors’ data.\n\n\n\n\n\n\n\nQuestion\nAnswer\nHow sure\n\n\n\n\nDoes personalization improve persuasion?\nYes, r = .231 across 937 effect sizes\nStrong: reproduced exactly\n\n\nDoes it backfire on average?\nNo, r = .024 (p = .42) across 188 effect sizes\nModerate: fewer studies\n\n\nWhich outcomes move most?\nCredibility, loyalty, positive affect, perceived value\nSome rest on 12–22 studies"
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#reproducibility-result",
+    "href": "projects/ma/cep-personalization/index.html#reproducibility-result",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "Reproducibility result",
+    "text": "Reproducibility result\nRunning the authors’ scripts on their data reproduces Table 6 (25 of 26 rows exactly; the 26th has a transposed digit in the PDF), all 120 moderator coefficients in Table 7, Table 8 within ±.003, and Table 9. Every number on the companion site carries a provenance label (Reported, Dataverse, Reproduced, Calculated or Interpretation) so a reader always knows where it came from."
+  },
+  {
+    "objectID": "projects/ma/cep-personalization/index.html#why-it-matters-for-marketers",
+    "href": "projects/ma/cep-personalization/index.html#why-it-matters-for-marketers",
+    "title": "Does Personalization Actually Work? Reproducing a Meta-Analysis",
+    "section": "Why it matters for marketers",
+    "text": "Why it matters for marketers\n\nPersonalization works on average, so the question is how to personalize, not whether to.\nThe “creepy” backlash is real for some people and some contexts, but it does not cancel the benefit on average.\nTrust-related outcomes (credibility, loyalty) respond most, which argues for personalization that feels helpful rather than surveillant.\n\n\n\n\n\n\n\nOnly public material is shown here: the published paper, the authors’ public Dataverse packet and my own code. Team and client data from the capstone stays private until TBFI clears it.\n\n\n\nCompanion site · Guide to the CEP project · Source on GitHub"
+  },
+  {
+    "objectID": "projects/ma/walmart-forecasting/index.html",
+    "href": "projects/ma/walmart-forecasting/index.html",
+    "title": "Walmart: Do Macroeconomic Variables Improve Forecast Accuracy?",
+    "section": "",
+    "text": "‹\n  ›\n  1 / 15 Full screen"
+  },
+  {
+    "objectID": "projects/ma/walmart-forecasting/index.html#the-question",
+    "href": "projects/ma/walmart-forecasting/index.html#the-question",
+    "title": "Walmart: Do Macroeconomic Variables Improve Forecast Accuracy?",
+    "section": "The question",
+    "text": "The question\nRetailers like Walmart see demand swing with seasons, promotions and the economy. Traditional forecasts use only past sales. Do macroeconomic indicators such as CPI, unemployment and fuel prices improve the accuracy of forecasting Walmart’s weekly sales? The goal was to help managers plan inventory and staffing in advance."
+  },
+  {
+    "objectID": "projects/ma/walmart-forecasting/index.html#data-1",
+    "href": "projects/ma/walmart-forecasting/index.html#data-1",
+    "title": "Walmart: Do Macroeconomic Variables Improve Forecast Accuracy?",
+    "section": "Data",
+    "text": "Data\nThe cleaned Walmart store sales dataset from Kaggle covers 45 stores with weekly sales from 2010 to 2012, 8 variables and 4 holiday events (Super Bowl, Labor Day, Thanksgiving, Christmas). Weekly sales is the outcome; CPI, unemployment, fuel price and the holiday flag are the candidate predictors."
+  },
+  {
+    "objectID": "projects/ma/walmart-forecasting/index.html#approach",
+    "href": "projects/ma/walmart-forecasting/index.html#approach",
+    "title": "Walmart: Do Macroeconomic Variables Improve Forecast Accuracy?",
+    "section": "Approach",
+    "text": "Approach\n\n\nPrepare Key variables, missing values, aggregation\n\n\nExplore Trend, seasonality, holiday spikes, STL, ACF\n\n\nForecast Seasonal Naïve, ETS, ARIMA, ARIMAX; 20-week horizon\n\n\nEvaluate RMSE, MAE, MAPE, AIC, BIC\n\n\nInterpret Inventory, staffing and promotion timing"
+  },
+  {
+    "objectID": "projects/ma/walmart-forecasting/index.html#results",
+    "href": "projects/ma/walmart-forecasting/index.html#results",
+    "title": "Walmart: Do Macroeconomic Variables Improve Forecast Accuracy?",
+    "section": "Results",
+    "text": "Results\n\nForecast accuracy on the 20-week test window.\n\n\n\n\n\n\n\n\n\n\n\nModel\nRMSE\nMAE\nMAPE\nAIC\nBIC\nVerdict\n\n\n\n\nSeasonal Naïve\n3.52M\n3.21M\n7.01%\n–\n–\nWeak baseline\n\n\nETS\n3.11M\n2.77M\n6.06%\n–\n–\nSlight improvement\n\n\nARIMA\n1.17M\n0.95M\n2.04%\n2236\n2243\nBest overall\n\n\nARIMAX (+ CPI, unemployment, fuel)\n2.52M\n2.18M\n4.76%\n4175\n4195\nMore complex, less accurate\n\n\n\n\n\nARIMA wins Lowest error on every measure: about 2% average error, roughly a third of the baseline’s.\n\n\nMacro data didn’t help Adding CPI, unemployment and fuel prices more than doubled the error and the model’s complexity.\n\n\nHistory drives demand Seasonality and holiday spikes explained weekly sales far better than short-term economic shifts."
+  },
+  {
+    "objectID": "projects/ma/walmart-forecasting/index.html#what-it-means-for-managers",
+    "href": "projects/ma/walmart-forecasting/index.html#what-it-means-for-managers",
+    "title": "Walmart: Do Macroeconomic Variables Improve Forecast Accuracy?",
+    "section": "What it means for managers",
+    "text": "What it means for managers\n\nUse ARIMA for short-term planning: inventory levels, warehouse distribution and labor hours.\nStaff up for the holiday peaks. The strongest, most predictable spikes are seasonal, so logistics capacity and staffing should be in place before them.\nTime marketing to the calendar, not the economy. Shoppers don’t react to macro changes week to week.\nKeep macro factors for the long view. ARIMAX may still be useful for annual planning, and regional managers should watch local economic conditions."
   },
   {
     "objectID": "projects/ma/nike-tableau/index.html#what-the-dashboard-covers",
@@ -672,18 +728,11 @@
     "text": "How I built it\n\nDesigned for a board audience: headline KPIs first, then drill-downs by campaign, platform, region and device\nPaired efficiency metrics (ROI, CAC) with volume (conversions, revenue) so a cheap channel with no scale doesn’t look like a winner\nAdded seasonal views so timing effects aren’t mistaken for campaign quality"
   },
   {
-    "objectID": "projects/ma/meridian-tableau/index.html",
-    "href": "projects/ma/meridian-tableau/index.html",
-    "title": "Meridian CloudOps: Where the Pipeline Leaks",
-    "section": "",
-    "text": "IBM 6150 Database Marketing\n\n\n\nTableau (6+ worksheets, Story)\n\n\n\nSimulated SaaS pipeline (Meridian CloudOps)\n\n\n\nRevenue and marketing leaders"
-  },
-  {
     "objectID": "projects/ma/meridian-tableau/index.html#the-finding",
     "href": "projects/ma/meridian-tableau/index.html#the-finding",
     "title": "Meridian CloudOps: Where the Pipeline Leaks",
     "section": "The finding",
-    "text": "The finding\nThe dashboard compares acquisition-channel performance, marketing efficiency, deal value, sales-cycle length, customer health and churn risk. The budget and the results point in opposite directions.\n\n\n11.6% Paid Digital win rate, despite the most funding\n\n\n38.7% Partner Referral win rate, the best of any channel\n\n\nBest CAC-to-ARR ratio: Partner Referral\n\n\n$3.9M pipeline revenue at risk"
+    "text": "The finding\nThe dashboard compares acquisition-channel performance, marketing efficiency, deal value, sales-cycle length, customer health and churn risk. The budget and the results point in opposite directions.\n\n\n1,200 deals · 29.2% overall win rate\n\n\n$3.0M → $1.3M Paid Digital spend vs. won ARR (11.6% win rate)\n\n\n$622K → $4.5M Partner Referral spend vs. won ARR (38.7% win rate)\n\n\n$3.9M pipeline ARR at risk from high-churn accounts\n\n\nPaid Digital takes 28.7% of the budget but has the worst win rate and the weakest CAC-to-ARR ratio (0.176). Partner Referral gets the smallest share (5.9%), wins the most often and is the most efficient (0.061). Healthcare and Retail accounts carry the highest churn risk. Across all deals, closed-won ARR totals $25.8M."
   },
   {
     "objectID": "projects/ma/meridian-tableau/index.html#explore-the-live-dashboard",
@@ -753,7 +802,21 @@
     "href": "digital-marketing.html",
     "title": "Digital Marketing",
     "section": "",
-    "text": "I work where creative meets performance. These projects show how I pick channels with data, direct creative that can be tested, and plan campaigns a small team can actually run.\n\n\nChannel strategy\nWhich traffic deserves budget, read from raw GA4 events.\n\n\nCreative direction\nAI and CGI launch films, ad scripts and hook testing.\n\n\nSocial & campaigns\nPlatform audits, content calendars and campaign dashboards.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhere Should the Holiday Budget Go?\n\n\n\nGA4\n\n\nChannel strategy\n\n\nBigQuery\n\n\nPaid vs organic\n\n\n\nA channel strategy built from GA4 BigQuery export data: which traffic sources, devices and landing pages bring sessions that convert, and where the budget should move.\n\n\n\n\n\n\n\n\n\n\n\n\n\nAI & CGI Creative for a D2C Beauty Brand\n\n\n\nCreative strategy\n\n\nAI video\n\n\nPerformance creative\n\n\nBeauty\n\n\n\nHow I direct AI-generated CGI launch films and performance ad creative for a D2C beauty brand, from storyboard and prompt design to hook testing.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSocial Media Strategy for a Nonprofit\n\n\n\nSocial media\n\n\nNonprofit\n\n\nCampaign planning\n\n\nDashboards\n\n\n\nA client social media strategy for the Trauma Resource Institute: performance audit across Instagram, Facebook and LinkedIn, SWOT, content calendar and a Giving Tuesday…\n\n\n\n\n\n\n\nNo matching items\n\n Back to top"
+    "text": "I work where creative meets performance: picking channels with data, directing creative that can be tested, and planning campaigns a small team can actually run."
+  },
+  {
+    "objectID": "digital-marketing.html#strategy",
+    "href": "digital-marketing.html#strategy",
+    "title": "Digital Marketing",
+    "section": "Strategy",
+    "text": "Strategy\n\n  GA4 · Channel strategyWhere should the holiday budget go?Paid search converted at less than half the rate of organic; partner referrals did best.\n  Social · CampaignSocial media strategy for a nonprofitChannel audit, SWOT, content pillars and a Giving Tuesday campaign for TRI."
+  },
+  {
+    "objectID": "digital-marketing.html#creative",
+    "href": "digital-marketing.html#creative",
+    "title": "Digital Marketing",
+    "section": "Creative",
+    "text": "Creative\n\n  Creative direction · AI videoAI & CGI creative for a D2C beauty brandDirecting the Diva fragrance launch films and performance ad hooks for Just Herbs.\n  Design3D glass seriesTwelve compositions in one visual system, built for social and campaign tiles."
   },
   {
     "objectID": "index.html",

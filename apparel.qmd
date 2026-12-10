@@ -1,21 +1,50 @@
 ---
 title: "Apparel"
+page-layout: full
 subtitle: "Fashion business, textile design and apparel consumer research"
 description: "Apparel work by Simran Kaur: International Apparel Management graduate study, textile graphics and tech packs for Roxie + Harper, textile design for Dulce Bestia, custom apparel e-commerce, and fashion consumer research."
 ---
+```{=html}
+<div class="cat-banner"><img src="images/banner-apparel.jpg" alt=""></div>
+```
+
 
 Fashion is where my design and analytics paths meet. I studied International Apparel Management before moving into the Digital Marketing & Analytics program, I've produced textile graphics and tech packs for brands, and I co-run stores that sell customized apparel and shoes.
 
+## Design projects
+
 ```{=html}
-<div class="grid-4" style="margin:1.4rem 0">
-  <div class="card-soft stat"><span class="num">2021</span><span class="lbl">co-running custom apparel stores since</span></div>
-  <div class="card-soft stat"><span class="num">9</span><span class="lbl">sales channels, from Etsy to TikTok Shop</span></div>
-  <div class="card-soft stat"><span class="num">3</span><span class="lbl">apparel research papers</span></div>
-  <div class="card-soft stat"><span class="num">M.S.</span><span class="lbl">International Apparel Management study</span></div>
+<div class="pgrid">
+  <a class="pcard" href="#product-development-textile-design"><div class="pimg"><img src="images/design/translucent-petal-mobile-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Textile design</span><b>Roxie + Harper textile graphics</b><p>Trend-led prints, production-ready repeats, technical flats and tech packs.</p></div></a>
+  <a class="pcard" href="#custom-apparel-run-as-a-business"><div class="pimg"><img src="images/design/pastel-disk-stacks-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Product · E-commerce</span><b>Custom apparel stores</b><p>Customized apparel and shoes sold across nine channels since 2021.</p></div></a>
+  <a class="pcard" href="illustration.html"><div class="pimg"><img src="images/illustration/twilight-violet-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Illustration</span><b>SymK! character series</b><p>Thirteen fashion illustrations: outfits, prints and jewelry in one series.</p></div></a>
+  <a class="pcard" href="#product-development-textile-design"><div class="pimg"><img src="images/design/blue-glass-frame-pink-star-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Textile design</span><b>Dulce Bestia textile design</b><p>Freelance pattern design for an independent label.</p></div></a>
 </div>
 ```
 
-## Product development & textile design
+## Analysis & reports
+
+```{=html}
+<div class="pgrid">
+  <a class="pcard" href="projects/ma/nike-tableau/index.html"><div class="pimg"><img src="images/thumbs/nike.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Tableau</span><b>Nike digital campaign performance</b><p>Which campaigns, platforms and seasons drive return for a sportswear brand.</p></div></a>
+  <a class="pcard" href="projects/ma/sephora-6510/index.html"><div class="pimg"><img src="images/thumbs/sephora-6510.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">R · Econometrics</span><b>Sephora: what makes a beauty product popular?</b><p>Ratings, price, brand tier and size across 8,216 products.</p></div></a>
+</div>
+```
+
+## Papers
+
+```{=html}
+<div class="pgrid">
+  <a class="pcard" href="https://docs.google.com/document/d/1mNDjcEXJhSMcvQfiyP8Uimnt5u10p1_Fh0X5P_PO6bI/edit?usp=sharing" target="_blank" rel="noopener"><div class="pimg"><img src="images/design/prismatic-split-sphere-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Consumer research</span><b>Willingness to pay for customized apparel</b><p>What motivates shoppers to pay more for personalized products.</p></div></a>
+  <a class="pcard" href="https://scholarworks.calstate.edu/concern/theses/ms35tj69k" target="_blank" rel="noopener"><div class="pimg"><img src="images/design/lavender-clover-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">CSU ScholarWorks</span><b>Avatar fashion play</b><p>Dressing an avatar as leisure, and what it gives back to the real self.</p></div></a>
+  <a class="pcard" href="https://docs.google.com/document/d/1u_GEp2xJe_wU2EIonNU9P131wg4r-xs7kZP32sfsYI0/edit?usp=sharing" target="_blank" rel="noopener"><div class="pimg"><img src="images/design/frosted-lavender-arch-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Research paper</span><b>Therapeutic use of avatar virtual fashion</b><p>What gives avatar creation therapeutic value in the social metaverse.</p></div></a>
+  <a class="pcard" href="https://docs.google.com/document/d/17ZR4uZXqlrzNXfmWjHbUzbdZpd0c5zH1/edit?usp=sharing&amp;ouid=118313542413755349337&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener"><div class="pimg"><img src="images/design/pastel-glass-ribbon-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Product innovation</span><b>Product innovation research</b><p>A design solution for a bra for women with large breasts.</p></div></a>
+</div>
+```
+
+## Behind the work
+
+### Product development & textile design
 
 ::: {.grid-2}
 ::: {.card-soft}
@@ -28,7 +57,7 @@ Freelance textile design for an independent label, from pattern concept to final
 :::
 :::
 
-## Custom apparel, run as a business
+### Custom apparel, run as a business
 
 ::: {.card-soft}
 #### Co-owner · customized apparel, shoes and handmade products (March 2021 – present)
@@ -58,25 +87,8 @@ Traffic, conversion, sales
 :::
 :::
 
-## International Apparel Management
+### International Apparel Management
 
 Graduate coursework at Cal Poly Pomona in apparel consumer behavior, market research, fashion brand development, omnichannel communications, global industry dynamics and supply-chain management, before I switched to the M.S. in Digital Marketing & Analytics.
-
-## Fashion consumer research
-
-::: {.grid-3}
-::: {.card-soft}
-#### Willingness to pay for customized apparel
-What motivates shoppers to pay more for personalized products. [Read](https://docs.google.com/document/d/1mNDjcEXJhSMcvQfiyP8Uimnt5u10p1_Fh0X5P_PO6bI/edit?usp=sharing)
-:::
-::: {.card-soft}
-#### Avatar fashion play
-Dressing an avatar as leisure, and what it gives back to the real self. [Read](https://scholarworks.calstate.edu/concern/theses/ms35tj69k)
-:::
-::: {.card-soft}
-#### Product innovation
-A design solution for a bra for women with large breasts, from research to concept. [Read](https://docs.google.com/document/d/17ZR4uZXqlrzNXfmWjHbUzbdZpd0c5zH1/edit?usp=sharing&ouid=118313542413755349337&rtpof=true&sd=true)
-:::
-:::
 
 The same questions drive my analytics work: the [Sephora review study](projects/ma/sephora-reviews/index.qmd) and the [Nike campaign dashboard](projects/ma/nike-tableau/index.qmd) both look at how fashion and beauty shoppers respond to products.

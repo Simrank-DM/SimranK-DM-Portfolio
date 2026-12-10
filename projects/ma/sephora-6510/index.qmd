@@ -1,0 +1,132 @@
+---
+title: "Sephora: What Makes a Beauty Product Popular?"
+subtitle: "IBM 6510 econometrics final: ratings, price, brand tier and size across 8,216 products"
+description: "OLS regression with robust standard errors on Sephora product data: how rating, price, brand tier and product size relate to review volume, with diagnostics and robustness checks."
+date: 2026-05-15
+categories: [R, Econometrics, Beauty retail, Regression]
+image: ../../../images/thumbs/sephora-6510.jpg
+image-alt: "Title slide: Analysis of products, ratings, price and popularity"
+---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="Sephora econometrics deck slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/01.jpg" alt="Sephora econometrics deck, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/02.jpg" alt="Sephora econometrics deck, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/03.jpg" alt="Sephora econometrics deck, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/04.jpg" alt="Sephora econometrics deck, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/05.jpg" alt="Sephora econometrics deck, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/06.jpg" alt="Sephora econometrics deck, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/07.jpg" alt="Sephora econometrics deck, slide 7" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/08.jpg" alt="Sephora econometrics deck, slide 8" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/09.jpg" alt="Sephora econometrics deck, slide 9" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/10.jpg" alt="Sephora econometrics deck, slide 10" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/11.jpg" alt="Sephora econometrics deck, slide 11" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/12.jpg" alt="Sephora econometrics deck, slide 12" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/13.jpg" alt="Sephora econometrics deck, slide 13" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/14.jpg" alt="Sephora econometrics deck, slide 14" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/15.jpg" alt="Sephora econometrics deck, slide 15" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/16.jpg" alt="Sephora econometrics deck, slide 16" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/17.jpg" alt="Sephora econometrics deck, slide 17" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/18.jpg" alt="Sephora econometrics deck, slide 18" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/19.jpg" alt="Sephora econometrics deck, slide 19" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/20.jpg" alt="Sephora econometrics deck, slide 20" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/21.jpg" alt="Sephora econometrics deck, slide 21" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/22.jpg" alt="Sephora econometrics deck, slide 22" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/23.jpg" alt="Sephora econometrics deck, slide 23" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/24.jpg" alt="Sephora econometrics deck, slide 24" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/sephora-6510/25.jpg" alt="Sephora econometrics deck, slide 25" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 25</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
+
+::: {.facts}
+::: {.fact}
+##### Course
+IBM 6510 Foundations of Customer Analytics
+:::
+::: {.fact}
+##### Tools
+R · OLS · sandwich SEs
+:::
+::: {.fact}
+##### Data
+Sephora Products & Skincare Reviews (Kaggle), N = 8,216
+:::
+::: {.fact}
+##### Audience
+Beauty brand and retail marketers
+:::
+:::
+
+## The question
+
+Sales data isn't public, so **review count stands in for popularity**. Which product factors (rating, price, brand tier and size) have the strongest link to how popular a beauty product is on Sephora? The design follows three peer-reviewed studies on online reviews and demand (Li, Wu & Mai 2019; Feng, Feng & Li 2023; Chevalier & Mayzlin 2006).
+
+## Model
+
+ln(Reviews) = β₀ + β₁ Rating + β₂ ln(Price) + β₃ Brand Tier + β₄ Size + ε
+
+Reviews and price are log-transformed because both are heavily right-skewed. Brand tier (luxury if average price ≥ $100) and size (small, medium, large) are dummies. All models use heteroskedasticity-robust (sandwich) standard errors.
+
+## Results
+
+| Variable | Estimate | Reading |
+|---|---:|---|
+| Rating | **0.715\*\*** | Strongest predictor: higher-rated products get far more reviews |
+| ln(Price) | **−0.070\*** | Small negative elasticity: 1% higher price, about 0.07% fewer reviews |
+| Brand: Luxury | −0.110 (n.s.) | No independent effect once rating, price and size are included |
+| Size: Medium (vs. small) | **−0.930\*\*** | About 60% fewer reviews |
+| Size: Large (vs. small) | **−0.726\*\*** | About 52% fewer reviews |
+
+: Final model (log price), N = 8,216, adjusted R² ≈ 0.08. \*\* p < 0.01, \* p < 0.05.
+
+::: {.grid-3}
+::: {.insight}
+**Ratings matter most**
+Rating is the strongest driver of review volume, though popularity dips at a perfect 5.0, where many products are new with few reviews.
+:::
+::: {.insight}
+**Small sizes win**
+Small and travel sizes collect the most reviews. They're low-risk trial purchases that bring in first-time buyers.
+:::
+::: {.insight}
+**Luxury isn't a lever**
+Brand tier adds nothing once rating, price and size are controlled for. Model fit even worsens when it's added.
+:::
+:::
+
+## How I checked it
+
+- **Model selection by AIC/BIC:** adding size gave the largest improvement (AIC −381); the log-price model was kept for its cleaner elasticity reading.
+- **Diagnostics:** Breusch-Pagan confirmed heteroskedasticity (p < 0.001), so robust standard errors were used. All VIFs were below 2.0, and 360 outliers (4.4%) didn't change any sign or significance.
+- **Robustness:** results held with ln(Loves + 1) as an alternative outcome, with only products that have 10+ reviews (N = 7,165), and with a rating × brand tier interaction (not significant).
+
+## What it means for beauty marketers
+
+- **Protect the rating** and push for review volume early; a strong rating with many reviews is the clearest popularity signal.
+- **Lead with minis and travel sizes** as entry points, then move buyers to full size.
+- **Don't count on a luxury label** to drive engagement; satisfaction and accessibility do more.
+
+## Limitations
+
+The Kaggle data was scraped by a third party, so it may have been cleaned or filtered. The $100 luxury cut-off simplifies brand positioning. Adjusted R² of about 0.08 means advertising, influencers and platform algorithms explain much of the rest.
+
+I later [extended this analysis](../sephora-reviews/index.qmd) with a broader category mapping, a quadratic rating term and the full 2020 dataset.

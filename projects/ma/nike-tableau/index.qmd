@@ -4,9 +4,13 @@ subtitle: "Tableau dashboard comparing ROI, CAC and conversions across five camp
 description: "A Tableau dashboard of Nike digital marketing performance on a simulated dataset: $27.5M ad spend, $50.5M revenue, ROI and CAC by campaign, platform, region, device and season."
 date: 2026-04-15
 categories: [Tableau, Dashboards, Campaign analytics]
-image: ../../../images/thumbs/nike.png
+image: ../../../images/thumbs/nike.jpg
 image-alt: "Nike campaign dashboard summary"
 ---
+
+```{=html}
+<a class="dash-shot" href="../../../images/dashboards/nike.jpg" target="_blank" rel="noopener"><img src="../../../images/dashboards/nike.jpg" alt="Nike Digital Marketing Performance Dashboard in Tableau: KPIs, revenue trend, device and region performance, campaign efficiency, ROI by platform"></a>
+```
 
 ::: {.facts}
 ::: {.fact}

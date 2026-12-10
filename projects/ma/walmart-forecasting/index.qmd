@@ -1,0 +1,133 @@
+---
+title: "Walmart: Do Macroeconomic Variables Improve Forecast Accuracy?"
+subtitle: "Forecasting weekly sales for 45 stores with Seasonal Naïve, ETS, ARIMA and ARIMAX in R"
+description: "Do CPI, unemployment and fuel prices make Walmart's weekly sales forecasts more accurate? A comparison of four time-series models on 2010–2012 store data."
+date: 2026-05-20
+categories: [R, Forecasting, ARIMA, Retail]
+image: ../../../images/thumbs/walmart.jpg
+image-alt: "Title slide: Do macroeconomic variables improve forecast accuracy?"
+---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="Walmart forecasting deck slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/01.jpg" alt="Walmart forecasting deck, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/02.jpg" alt="Walmart forecasting deck, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/03.jpg" alt="Walmart forecasting deck, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/04.jpg" alt="Walmart forecasting deck, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/05.jpg" alt="Walmart forecasting deck, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/06.jpg" alt="Walmart forecasting deck, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/07.jpg" alt="Walmart forecasting deck, slide 7" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/08.jpg" alt="Walmart forecasting deck, slide 8" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/09.jpg" alt="Walmart forecasting deck, slide 9" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/10.jpg" alt="Walmart forecasting deck, slide 10" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/11.jpg" alt="Walmart forecasting deck, slide 11" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/12.jpg" alt="Walmart forecasting deck, slide 12" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/13.jpg" alt="Walmart forecasting deck, slide 13" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/14.jpg" alt="Walmart forecasting deck, slide 14" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/walmart/15.jpg" alt="Walmart forecasting deck, slide 15" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 15</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
+
+::: {.facts}
+::: {.fact}
+##### Course
+IBM 6520 Market Forecasting
+:::
+::: {.fact}
+##### Tools
+R · fpp3 · fable
+:::
+::: {.fact}
+##### Data
+45 U.S. stores, weekly, 2010–2012 (Kaggle)
+:::
+::: {.fact}
+##### Audience
+Inventory, staffing and supply-chain planners
+:::
+:::
+
+## The question
+
+Retailers like Walmart see demand swing with seasons, promotions and the economy. Traditional forecasts use only past sales. **Do macroeconomic indicators such as CPI, unemployment and fuel prices improve the accuracy of forecasting Walmart's weekly sales?** The goal was to help managers plan inventory and staffing in advance.
+
+## Data
+
+The cleaned Walmart store sales dataset from Kaggle covers **45 stores** with weekly sales from **2010 to 2012**, **8 variables** and **4 holiday events** (Super Bowl, Labor Day, Thanksgiving, Christmas). Weekly sales is the outcome; CPI, unemployment, fuel price and the holiday flag are the candidate predictors.
+
+## Approach
+
+::: {.flow}
+::: {.step}
+**Prepare**
+Key variables, missing values, aggregation
+:::
+::: {.step}
+**Explore**
+Trend, seasonality, holiday spikes, STL, ACF
+:::
+::: {.step}
+**Forecast**
+Seasonal Naïve, ETS, ARIMA, ARIMAX; 20-week horizon
+:::
+::: {.step}
+**Evaluate**
+RMSE, MAE, MAPE, AIC, BIC
+:::
+::: {.step .out}
+**Interpret**
+Inventory, staffing and promotion timing
+:::
+:::
+
+## Results
+
+| Model | RMSE | MAE | MAPE | AIC | BIC | Verdict |
+|---|---:|---:|---:|---:|---:|---|
+| Seasonal Naïve | 3.52M | 3.21M | 7.01% | – | – | Weak baseline |
+| ETS | 3.11M | 2.77M | 6.06% | – | – | Slight improvement |
+| **ARIMA** | **1.17M** | **0.95M** | **2.04%** | **2236** | **2243** | **Best overall** |
+| ARIMAX (+ CPI, unemployment, fuel) | 2.52M | 2.18M | 4.76% | 4175 | 4195 | More complex, less accurate |
+
+: Forecast accuracy on the 20-week test window.
+
+::: {.grid-3}
+::: {.insight}
+**ARIMA wins**
+Lowest error on every measure: about 2% average error, roughly a third of the baseline's.
+:::
+::: {.insight}
+**Macro data didn't help**
+Adding CPI, unemployment and fuel prices more than doubled the error and the model's complexity.
+:::
+::: {.insight}
+**History drives demand**
+Seasonality and holiday spikes explained weekly sales far better than short-term economic shifts.
+:::
+:::
+
+## What it means for managers
+
+- **Use ARIMA for short-term planning:** inventory levels, warehouse distribution and labor hours.
+- **Staff up for the holiday peaks.** The strongest, most predictable spikes are seasonal, so logistics capacity and staffing should be in place before them.
+- **Time marketing to the calendar, not the economy.** Shoppers don't react to macro changes week to week.
+- **Keep macro factors for the long view.** ARIMAX may still be useful for annual planning, and regional managers should watch local economic conditions.

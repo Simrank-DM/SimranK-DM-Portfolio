@@ -2,32 +2,30 @@
 title: "Digital Marketing"
 subtitle: "Channel strategy, creative direction and social campaigns"
 description: "Digital marketing projects by Simran Kaur: GA4 channel and budget strategy, AI and CGI creative for a D2C beauty brand, and a nonprofit social media strategy."
-listing:
-  contents: projects/dm
-  type: grid
-  grid-columns: 3
-  sort: "date desc"
-  categories: true
-  fields: [image, title, description, categories]
-  image-height: 190px
-  sort-ui: false
-  filter-ui: false
 page-layout: full
 ---
 
-I work where creative meets performance. These projects show how I pick channels with data, direct creative that can be tested, and plan campaigns a small team can actually run.
+```{=html}
+<div class="cat-banner"><img src="images/banner-dm.jpg" alt=""></div>
+```
 
-::: {.grid-3}
-::: {.card-soft}
-#### Channel strategy
-Which traffic deserves budget, read from raw GA4 events.
-:::
-::: {.card-soft}
-#### Creative direction
-AI and CGI launch films, ad scripts and hook testing.
-:::
-::: {.card-soft}
-#### Social & campaigns
-Platform audits, content calendars and campaign dashboards.
-:::
-:::
+I work where creative meets performance: picking channels with data, directing creative that can be tested, and planning campaigns a small team can actually run.
+
+## Strategy
+
+```{=html}
+<div class="pgrid">
+  <a class="pcard" href="projects/dm/ga4-channel-strategy/index.html"><div class="pimg"><img src="images/thumbs/ga4-channels.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">GA4 · Channel strategy</span><b>Where should the holiday budget go?</b><p>Paid search converted at less than half the rate of organic; partner referrals did best.</p></div></a>
+  <a class="pcard" href="projects/dm/tri-social-strategy/index.html"><div class="pimg"><img src="images/thumbs/tri.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Social · Campaign</span><b>Social media strategy for a nonprofit</b><p>Channel audit, SWOT, content pillars and a Giving Tuesday campaign for TRI.</p></div></a>
+</div>
+```
+
+## Creative
+
+```{=html}
+<div class="pgrid">
+  <a class="pcard" href="projects/dm/ai-cgi-creative/index.html"><div class="pimg"><img src="images/thumbs/ai-cgi.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Creative direction · AI video</span><b>AI & CGI creative for a D2C beauty brand</b><p>Directing the Diva fragrance launch films and performance ad hooks for Just Herbs.</p></div></a>
+  <a class="pcard" href="design.html"><div class="pimg"><img src="images/design/pink-diamond-powder-blue-arcs-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Design</span><b>3D glass series</b><p>Twelve compositions in one visual system, built for social and campaign tiles.</p></div></a>
+</div>
+```
+

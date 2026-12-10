@@ -1,37 +1,44 @@
 ---
 title: "Marketing Analytics"
-subtitle: "Econometrics, SQL, Tableau dashboards, forecasting, survey research and evidence synthesis"
-description: "Marketing analytics projects by Simran Kaur: Sephora econometrics in R, GA4 funnel SQL, Nike and Meridian Tableau dashboards, forecasting, Disney Princess analysis, credit union SEM and a reproduced meta-analysis."
-listing:
-  contents: projects/ma
-  type: grid
-  grid-columns: 2
-  sort: "date desc"
-  categories: true
-  fields: [image, title, description, categories]
-  image-height: 220px
-  sort-ui: false
-  filter-ui: false
+subtitle: "Econometrics, forecasting, SQL, dashboards and research"
+description: "Marketing analytics projects by Simran Kaur: Sephora econometrics, Walmart sales forecasting, GA4 BigQuery SQL, Nike and Meridian Tableau dashboards, credit union SEM, Disney Princess analysis and a reproduced meta-analysis."
 page-layout: full
 ---
 
-Every project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so anyone can rerun the numbers.
+```{=html}
+<div class="cat-banner"><img src="images/banner-ma.jpg" alt=""></div>
+```
 
-::: {.grid-4}
-::: {.card-soft .stat}
-[8]{.num}
-[projects: R, SQL, Tableau]{.lbl}
-:::
-::: {.card-soft .stat}
-[SQL]{.num}
-[BigQuery · GA4 export]{.lbl}
-:::
-::: {.card-soft .stat}
-[8,770]{.num}
-[products modeled]{.lbl}
-:::
-::: {.card-soft .stat}
-[937]{.num}
-[effect sizes reproduced]{.lbl}
-:::
-:::
+Every project here starts with a business question and ends with a recommendation. The analysis in between is reproducible: data, code and report live together, so the numbers can be rerun.
+
+## Analysis & reports
+
+```{=html}
+<div class="pgrid">
+  <a class="pcard" href="projects/ma/sephora-6510/index.html"><div class="pimg"><img src="images/thumbs/sephora-6510.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">R · Econometrics</span><b>Sephora: what makes a beauty product popular?</b><p>Rating, price, brand tier and size across 8,216 products. Small sizes and ratings win.</p></div></a>
+  <a class="pcard" href="projects/ma/walmart-forecasting/index.html"><div class="pimg"><img src="images/thumbs/walmart.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">R · Forecasting</span><b>Walmart: do macro variables improve forecasts?</b><p>ARIMA beat ARIMAX: CPI, unemployment and fuel prices added error, not accuracy.</p></div></a>
+  <a class="pcard" href="projects/ma/sephora-reviews/index.html"><div class="pimg"><img src="images/thumbs/sephora.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">R · Reproducible report</span><b>Sephora review drivers, extended</b><p>A reproducible report with codebook: review volume peaks near 4 stars.</p></div></a>
+  <a class="pcard" href="projects/ma/ga4-sql-funnel/index.html"><div class="pimg"><img src="images/thumbs/sql-funnel.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">SQL · BigQuery</span><b>Finding the leak in an e-commerce funnel</b><p>Eight BigQuery queries on raw GA4 data; 69% leave before adding to cart.</p></div></a>
+  <a class="pcard" href="projects/ma/case31-sem/index.html"><div class="pimg"><img src="images/thumbs/case31.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">R · SEM</span><b>Do great employees drive member satisfaction?</b><p>Two-step SEM in lavaan on a credit union member survey.</p></div></a>
+  <a class="pcard" href="projects/ma/disney-princess/index.html"><div class="pimg"><img src="images/thumbs/disney.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">R · Machine learning</span><b>What makes a Disney Princess popular?</b><p>300 entries, 36 features: box office, merchandise and social engagement.</p></div></a>
+</div>
+```
+
+## Dashboards
+
+```{=html}
+<div class="pgrid">
+  <a class="pcard" href="projects/ma/nike-tableau/index.html"><div class="pimg"><img src="images/thumbs/nike.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Tableau</span><b>Nike digital campaign performance</b><p>ROI, CAC and conversions across $27.5M in spend and five campaigns.</p></div></a>
+  <a class="pcard" href="projects/ma/meridian-tableau/index.html"><div class="pimg"><img src="images/thumbs/meridian.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Tableau</span><b>Meridian CloudOps: where the pipeline leaks</b><p>Paid Digital spent $3.0M for $1.3M; Partner Referral spent $622K for $4.5M.</p></div></a>
+</div>
+```
+
+## Research
+
+```{=html}
+<div class="pgrid">
+  <a class="pcard" href="projects/ma/cep-personalization/index.html"><div class="pimg"><img src="images/thumbs/cep.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Capstone · Meta-analysis</span><b>Does personalization actually work?</b><p>Capstone: reproducing a 2026 Journal of Marketing meta-analysis.</p></div></a>
+  <a class="pcard" href="presentation.html"><div class="pimg"><img src="images/thumbs/sephora.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Reveal.js</span><b>Beauty reviews deck</b><p>A Reveal.js presentation of the extended Sephora analysis.</p></div></a>
+</div>
+```
+
