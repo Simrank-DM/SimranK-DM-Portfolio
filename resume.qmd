@@ -1,7 +1,7 @@
 ---
 title: "Resume"
 subtitle: "Simran Kaur · Marketing Analyst, Fashion & Beauty"
-description: "Resume of Simran Kaur: MS Digital Marketing & Analytics (Cal Poly Pomona), BFA Graphic Design (Iowa State). Experience in performance creative, social media strategy, e-commerce and analytics."
+description: "Resume of Simran Kaur: MS Digital Marketing & Analytics (Cal Poly Pomona), Bachelor's in Graphic Design (Iowa State). Experience in performance creative, social media strategy, e-commerce and analytics."
 ---
 
 ```{=html}
@@ -73,26 +73,28 @@ Marketing analytics professional pursuing an M.S. in Digital Marketing & Analyti
 
 ::: {.timeline}
 ::: {.item}
-[2024 – present]{.when}
+[In progress]{.when}
 
-#### M.S. Digital Marketing & Analytics · California State Polytechnic University, Pomona
-Customer analytics, market forecasting (ARIMA/SARIMA, fpp3), database marketing, online consumer psychology, SQL and BigQuery, survey research and SEM. Capstone: AI-assisted meta-analysis of personalization for the Tarkington Business Futures Institute.
+#### M.S. in Digital Marketing & Analytics · California State Polytechnic University, Pomona
+Customer Analytics · Market Forecasting · Database Marketing · Statistical Programming in R
 :::
 ::: {.item}
-[Before MSDM]{.when}
+[Switched later]{.when}
 
-#### M.S. International Apparel Management (switched to MSDM) · Cal Poly Pomona
-Apparel consumer behavior, market research, fashion brand development, omnichannel communications, global industry dynamics, supply-chain management.
+#### M.S. in International Apparel Management · California State Polytechnic University, Pomona
+Apparel Consumer Behavior, Market Research, Fashion Brand Development, Omnichannel Communications, Global Industry Dynamics, and Supply-Chain Management
 :::
 ::: {.item}
 [2016 – 2020]{.when}
 
-#### B.F.A. Graphic Design · Iowa State University
+#### Bachelor's Degree in Graphic Design · Iowa State University
+Built a strong foundation in design research, creative strategy, information hierarchy, branding, digital media, typography, illustration, motion design, animation, and visual storytelling. Developed creative solutions for print, web, and social media.
 :::
 ::: {.item}
 [2014 – 2016]{.when}
 
-#### Art and Design Training Certificate · Art Forte
+#### Professional Fine Arts Training Certificate · Art Forte
+Completed intensive studio training in still-life drawing, canvas painting, sketching, watercolor, charcoal, and other traditional fine-art mediums.
 :::
 :::
 

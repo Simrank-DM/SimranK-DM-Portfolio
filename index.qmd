@@ -47,10 +47,10 @@ image: images/social-card.png
   <section class="b-card s6">
     <h3>Education</h3>
     <div class="feed">
-      <div class="row"><span class="ico"><i class="bi bi-mortarboard"></i></span><div><b>M.S. Digital Marketing &amp; Analytics</b><small>Cal Poly Pomona · capstone with TBFI</small></div><span class="tag">Now</span></div>
-      <div class="row"><span class="ico"><i class="bi bi-bag-heart"></i></span><div><b>Graduate study, International Apparel Management</b><small>Cal Poly Pomona</small></div><span class="tag">Fashion</span></div>
-      <div class="row"><span class="ico"><i class="bi bi-palette"></i></span><div><b>B.F.A. Graphic Design</b><small>Iowa State University</small></div><span class="tag">2016–20</span></div>
-      <div class="row"><span class="ico"><i class="bi bi-brush"></i></span><div><b>Fine Arts Training Certificate</b><small>Art Forte</small></div><span class="tag">2014–16</span></div>
+      <div class="row"><span class="ico"><i class="bi bi-mortarboard"></i></span><div><b>M.S. in Digital Marketing &amp; Analytics</b><small>Cal Poly Pomona · Customer Analytics, Market Forecasting, Database Marketing, Statistical Programming in R</small></div><span class="tag">In progress</span></div>
+      <div class="row"><span class="ico"><i class="bi bi-bag-heart"></i></span><div><b>M.S. in International Apparel Management</b><small>Cal Poly Pomona · consumer behavior, market research, brand development, supply chain (switched later)</small></div><span class="tag">Fashion</span></div>
+      <div class="row"><span class="ico"><i class="bi bi-palette"></i></span><div><b>Bachelor's Degree in Graphic Design</b><small>Iowa State University · branding, typography, illustration, motion design</small></div><span class="tag">2016–20</span></div>
+      <div class="row"><span class="ico"><i class="bi bi-brush"></i></span><div><b>Professional Fine Arts Training Certificate</b><small>Art Forte · drawing, painting, watercolor, charcoal</small></div><span class="tag">2014–16</span></div>
     </div>
   </section>
 
