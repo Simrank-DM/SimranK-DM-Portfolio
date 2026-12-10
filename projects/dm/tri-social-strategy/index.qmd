@@ -1,20 +1,61 @@
 ---
 title: "Social Media Strategy for a Nonprofit"
-subtitle: "Marketing internship at the Trauma Resource Institute: channel audit, SWOT and a Giving Tuesday campaign"
-description: "A client social media strategy for the Trauma Resource Institute: performance audit across Instagram, Facebook and LinkedIn, SWOT, content calendar and a Giving Tuesday campaign dashboard."
+subtitle: "Digital marketing final report for the Trauma Resource Institute: audit, competitors, audiences, SWOT and a Giving Tuesday campaign"
+description: "A social media strategy for the Trauma Resource Institute: a 30-day audit of Facebook, Instagram and LinkedIn, competitor benchmarks, audience journeys, two SWOTs, a Giving Tuesday performance dashboard and recommendations."
 date: 2025-12-15
 categories: [Social media, Nonprofit, Campaign planning, Dashboards]
-image: ../../../images/thumbs/tri.png
-image-alt: "Social media strategy framework graphic"
-toc: true
-toc-location: left
-toc-title: "On this page"
+image: ../../../images/thumbs/tri.jpg
+image-alt: "Title slide: Digital Marketing Final Report, Trauma Resource Institute"
 ---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="TRI final report deck slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/tri/01.jpg" alt="TRI final report deck, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/02.jpg" alt="TRI final report deck, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/03.jpg" alt="TRI final report deck, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/04.jpg" alt="TRI final report deck, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/05.jpg" alt="TRI final report deck, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/06.jpg" alt="TRI final report deck, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/07.jpg" alt="TRI final report deck, slide 7" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/08.jpg" alt="TRI final report deck, slide 8" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/09.jpg" alt="TRI final report deck, slide 9" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/10.jpg" alt="TRI final report deck, slide 10" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/11.jpg" alt="TRI final report deck, slide 11" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/12.jpg" alt="TRI final report deck, slide 12" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/13.jpg" alt="TRI final report deck, slide 13" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/14.jpg" alt="TRI final report deck, slide 14" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/15.jpg" alt="TRI final report deck, slide 15" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/16.jpg" alt="TRI final report deck, slide 16" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/17.jpg" alt="TRI final report deck, slide 17" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/18.jpg" alt="TRI final report deck, slide 18" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/19.jpg" alt="TRI final report deck, slide 19" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/tri/20.jpg" alt="TRI final report deck, slide 20" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 20</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
 
 ::: {.facts}
 ::: {.fact}
 ##### Role
-Marketing intern
+Marketing intern, team project
 :::
 ::: {.fact}
 ##### Timeline
@@ -26,71 +67,44 @@ Instagram · Facebook · LinkedIn
 :::
 ::: {.fact}
 ##### Deliverables
-Dashboards · SWOT · campaign plan
+Audit · SWOT · dashboards · campaign
 :::
 :::
 
 ## The challenge
 
-The Trauma Resource Institute (TRI) teaches trauma-informed resiliency skills. Like many nonprofits, it posts across several platforms with a small team, and it needed to know which content actually builds engagement and how to turn that into support during Giving Tuesday, the biggest giving day of the year.
+The Trauma Resource Institute (TRI) is a Claremont nonprofit, founded in 2006, that teaches biological, neuroscience-based trauma and resiliency models (TRM and CRM) with partners like the WHO and the United Nations. Its work is extraordinary, but its digital voice didn't match the size of its impact. Content leaned on updates and event announcements, there was no consistent schedule per platform, and approvals slowed posting. The goal for the season was $20,000 in donations by December 31, with $4,000 coming from social, centered on Giving Tuesday.
 
-## What I did
+## Where TRI started (last 30 days)
 
-::: {.flow}
-::: {.step}
-**Audit**
-Pulled post-level data from Instagram, Facebook and LinkedIn
-:::
-::: {.step}
-**Analyze**
-Engagement by format, topic, timing and platform
-:::
-::: {.step}
-**SWOT**
-Strengths, gaps and opportunities in the current strategy
-:::
-::: {.step}
-**Plan**
-Content calendar and Giving Tuesday campaign
-:::
-::: {.step .out}
-**Track**
-Campaign performance dashboard
-:::
-:::
+| | Facebook | Instagram | LinkedIn |
+|---|---|---|---|
+| Followers | 6,743 | 3,353 | 1,738 |
+| Impressions / views | 1,685 | 7,806 | 1,210 |
+| Engagement | 36 (−28%) | 229 (30.1%) | 19 (−84.2%) |
+| Posts | 24 | 15 | 6 |
 
-::: {.grid-2}
-::: {.card-soft}
-#### Performance dashboards
-Social performance dashboards that compare platforms side by side, so the team can see which formats and topics earn engagement on each one instead of posting the same thing everywhere.
-:::
-::: {.card-soft}
-#### SWOT of the digital strategy
-A SWOT that tied the numbers back to strategy: what TRI already does well, where content and cadence fall short, and where audience interest is going unused.
-:::
-::: {.card-soft}
-#### Content calendar
-A data-informed calendar that sets a consistent posting cadence per channel and matches each content type to the platform where it performs best.
-:::
-::: {.card-soft}
-#### Giving Tuesday campaign
-A campaign plan with a countdown content sequence, platform-specific creative and a dashboard to track engagement and donations through the day.
-:::
-:::
+Facebook had the biggest audience and got the least out of it. Instagram did the most with fewer posts, so it became the focus of the audit.
 
-## The full scope
+## What we found
 
-Beyond the audit, the team built customer personas and journey maps, ran competitor, channel and campaign analyses, and set content pillars: educational, community-focused, promotional, testimonial and fundraising. We produced campaign content for a **Scholarship Fund**, **Giving Tuesday** and a **stress-management** series, with recommendations on branding, storytelling, platform strategy, scheduling, approvals and analytics.
+- **Competitors win with stories, not volume.** Somatic Experiencing International (553K followers), IFS (128K) and the Trauma Research Foundation (64.3K) all get more engagement from emotional, human-centered stories. None of them use Reels consistently, which leaves room for TRI to lead on short video.
+- **High frequency, low engagement.** TRI posted daily, but 63% of posts were workshop announcements, comments were close to zero, and the Giving Tuesday post on December 3 got 4 likes.
+- **Carousels and testimonials work.** The top three Instagram posts were carousels with warm, high-contrast colors and hashtags (31–35 engagements each). The bottom three were lighter images with no hashtags (4–7).
+- **The dashboard told the same story.** From October 6 to December 3: 30 posts, 471 likes, 41 comments and 150+ shares. Giving Tuesday content on Instagram reached 2,147 views across 6 pieces and raised $25.
 
-[Project presentation (Canva)](https://canva.link/3u2arx3yh99ifwk)
+## Audiences and messages
 
-## How I approached the analysis
+Four groups, each with its own voice: clinicians and helping professionals (professional, calm, science-based), community and nonprofit staff (warm, practical), school partners and students (encouraging, friendly), and donors and funders (grateful, trustworthy, impact-focused). Participants move from *see TRI → learn → consider → register → use and share*; donors from *see a story → learn → decide → donate → stay engaged*, and they trust simple impact numbers like how many people were trained.
 
-- **Compare like with like.** Engagement rate per post, not raw likes, so a small LinkedIn audience and a larger Instagram audience can be compared fairly.
-- **Tag every post** by format (carousel, reel, static, link), topic and timing, so patterns show up by type rather than by individual post.
-- **Platform roles, not platform copies.** Each channel gets a job: LinkedIn for professional training audiences, Instagram for community and awareness, Facebook for supporters and event reach.
-- **Design for a small team.** Every recommendation had to be something two or three people could keep up week after week.
+## Recommendations
+
+1. **Lead with educational carousels and Reels:** grounding tips, instructor insights and event clips, in bold warm colors with high text contrast and 5–10 relevant hashtags per post.
+2. **Tell more stories:** student journeys, practitioner quotes and impact numbers instead of flyers.
+3. **Ask for a response:** CTAs like "Save this" and "Share with someone who needs this", answer every comment, and use Stories polls and quizzes.
+4. **Fix the workflow:** unified templates, batch creation, a shared calendar, a shorter approval path, and scheduling around mid-week late mornings when engagement peaks.
+5. **Measure what works:** track top posts, audience behavior and peak times, and A/B test formats and captions in the next content cycle.
 
 ## What I took away
 
-Nonprofit marketing has the same analytics questions as e-commerce, with tighter resources and a mission that has to come through in every post. The most useful output wasn't a chart. It was a calendar and a dashboard the team could keep using after the project ended.
+Nonprofit marketing has the same analytics questions as e-commerce, with tighter resources and a mission that has to come through in every post. The most useful output wasn't one chart. It was a calendar, a dashboard and a short list of habits a two- or three-person team could keep up.
