@@ -27,6 +27,36 @@ b <- coef(m)
 ```
 
 ```{=html}
+<style>
+@font-face { font-family: "AntonCover"; src: url("../../../presentation/fonts/anton-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+body:has(.report-cover) #title-block-header { display: none; }
+.report-cover { position: relative; border-radius: 28px; overflow: hidden; margin: 0 0 1.6rem; padding: clamp(1.6rem, 4vw, 3.2rem); background: #F7EEF6 url("../../../presentation/assets/holo.jpg") center / cover; box-shadow: 0 14px 36px #1E0A381f; display: flex; flex-direction: column-reverse; gap: 1.2rem; }
+.report-cover .kicker { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #7A1F4E; margin-bottom: .8rem; }
+.report-cover .rc-title { font-family: "AntonCover", Impact, sans-serif; font-size: clamp(2.1rem, 4vw, 3.4rem); line-height: .98; color: #141014; text-transform: uppercase; letter-spacing: .005em; margin: 0; }
+.report-cover .rc-pill { display: inline-block; margin-top: 1rem; background: #7A1F4E; color: #fff; border-radius: 999px; padding: .45rem 1rem; font-size: .92rem; font-weight: 600; }
+.report-cover .rc-sub { margin: 1rem 0 0; color: #2b2330; font-size: 1rem; max-width: 60ch; }
+.report-cover .rc-meta { margin-top: 1.1rem; font-size: .88rem; color: #2b2330; }
+.report-cover .rc-meta b { font-weight: 700; }
+.report-cover .rc-tags { margin-top: .8rem; display: flex; flex-wrap: wrap; gap: .4rem; }
+.report-cover .rc-tags span { background: #ffffffb3; border: 1px solid #ffffff; border-radius: 999px; padding: .2rem .7rem; font-size: .78rem; font-weight: 600; color: #4b2a4a; }
+.report-cover .rc-art { width: min(100%, 560px); align-self: flex-end; }
+.report-cover .rc-art img { width: 100%; display: block; box-shadow: none !important; padding: 0 !important; border-radius: 0 !important; background: transparent !important; }
+@media (max-width: 860px) { .report-cover .rc-art { align-self: center; } }
+</style>
+<header class="report-cover">
+  <div>
+    <span class="kicker">Marketing Analytics</span>
+    <div class="rc-title" role="heading" aria-level="1">What drives review volume at Sephora?</div>
+    <span class="rc-pill">An econometric look at 8,770 beauty products</span>
+    <p class="rc-sub">How rating, price, category and launch flags relate to the number of customer reviews a product earns, with a full codebook and reproducible R code.</p>
+    <div class="rc-meta"><b>Simran Kaur</b> · MS Digital Marketing &amp; Analytics, Cal Poly Pomona · December 8, 2026</div>
+    <div class="rc-tags"><span>R</span><span>Econometrics</span><span>Beauty retail</span><span>Reproducible report</span></div>
+  </div>
+  <div class="rc-art"><img src="../../../presentation/assets/title-banner.png" alt="Sephora banner illustration with shoppers and beauty products"></div>
+</header>
+```
+
+```{=html}
 <div class="deck-intro" style="display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin:0 0 .6rem">
   <span style="font-weight:700;color:#340963">The slide deck for this study</span>
   <span><a class="btn-berry" href="../../../presentation/sephora-deck.html" target="_blank" rel="noopener">Open slides full screen ↗</a></span>
