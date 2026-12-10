@@ -559,3 +559,11 @@ body:has(.cat-banner) #title-block-header { display: none; }
 .edu-item p { margin: 4px 0 0; font-size: .8rem; line-height: 1.45; color: #5a5068; }
 .edu-item p.edu-deg { font-weight: 700; color: $purple; font-size: .86rem; margin-top: 8px; }
 .edu-head .tag { flex: none; background: $deep; color: #fff; font-size: .7rem; font-weight: 700; border-radius: 999px; padding: 4px 10px; }
+
+/* Skill panels on category pages */
+.skills-panel { background: #ffffffe6; border-radius: 22px; box-shadow: $card-shadow; padding: 1.1rem 1.25rem 1.2rem; margin: 1.2rem 0 1.6rem; }
+.skills-panel h3 { font-size: 1.05rem; margin: 0 0 .7rem; color: $deep; }
+.sp-group + .sp-group { margin-top: .8rem; }
+.sp-lab { display: block; font-size: .72rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: $berry; margin-bottom: .4rem; }
+.sp-lab:empty { display: none; }
+.tools.wide { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); }
