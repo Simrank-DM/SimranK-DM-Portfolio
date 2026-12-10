@@ -26,6 +26,15 @@ m <- lm(log_reviews ~ rating + I(rating^2) + log_price + online_only + exclusive
 b <- coef(m)
 ```
 
+```{=html}
+<div class="deck-intro" style="display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin:0 0 .6rem">
+  <span style="font-weight:700;color:#340963">The slide deck for this study</span>
+  <span><a class="btn-berry" href="../../../presentation/sephora-deck.html" target="_blank" rel="noopener">Open slides full screen ↗</a></span>
+</div>
+<div class="deck-frame"><iframe src="../../../presentation/sephora-deck.html" title="Sephora review drivers slide deck" loading="lazy" allowfullscreen></iframe></div>
+<p class="figure-caption" style="margin:.6rem 0 1.6rem">Click into the deck and use the arrow keys. The full report, codebook and R code are below.</p>
+```
+
 ::: {.facts}
 ::: {.fact}
 ##### Role
