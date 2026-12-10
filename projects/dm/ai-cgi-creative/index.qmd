@@ -22,7 +22,7 @@ ChatGPT · Claude · Higgsfield · Adobe CC
 :::
 ::: {.fact}
 ##### Client
-Just Herbs, via GetSeamless.ai
+Just Herbs
 :::
 ::: {.fact}
 ##### Output
