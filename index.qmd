@@ -105,7 +105,7 @@ image: images/social-card.png
   <section class="b-card s8">
     <h3>Featured work <a href="marketing.html">All projects →</a></h3>
     <div class="proj-row">
-      <a class="proj" href="projects/ma/sephora-reviews/index.html"><img src="images/thumbs/sephora.png" alt="Chart from the Sephora review model"><b>What drives review volume at Sephora?</b><span>R · Econometrics</span></a>
+      <a class="proj" href="projects/ma/sephora-reviews/index.html"><img src="images/thumbs/sephora-cover.jpg" alt="Sephora review study cover"><b>What drives review volume at Sephora?</b><span>R · Econometrics</span></a>
       <a class="proj" href="projects/ma/meridian-tableau/index.html"><img src="images/thumbs/meridian.png" alt="Meridian pipeline dashboard summary"><b>Where the pipeline leaks</b><span>Tableau · Budget allocation</span></a>
       <a class="proj" href="projects/dm/ai-cgi-creative/index.html"><img src="images/thumbs/ai-cgi.png" alt="Fragrance launch film storyboard"><b>AI &amp; CGI launch films for a beauty brand</b><span>Creative direction</span></a>
     </div>

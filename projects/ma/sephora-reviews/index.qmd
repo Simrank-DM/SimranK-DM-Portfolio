@@ -4,8 +4,8 @@ subtitle: "An econometric look at 8,770 beauty products, with a full codebook an
 description: "Log-linear regression on public Sephora product data: how rating, price, category and launch flags relate to the number of customer reviews a product earns."
 date: 2026-12-08
 categories: [R, Econometrics, Beauty retail, Reproducible report]
-image: ../../../images/thumbs/sephora.png
-image-alt: "Coefficient chart from the Sephora review-volume model"
+image: ../../../images/thumbs/sephora-cover.jpg
+image-alt: "Cover: Why do some beauty products get all the reviews? Sephora review-volume study"
 toc: true
 toc-location: left
 toc-title: "On this page"

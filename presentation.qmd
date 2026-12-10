@@ -2,7 +2,7 @@
 title: "Why Do Some Beauty Products Get All the Reviews?"
 subtitle: "A 12-slide Reveal.js deck for beauty brand marketing and merchandising managers"
 description: "Interactive Reveal.js presentation by Simran Kaur on what drives review volume across 8,770 Sephora products, built in Quarto with live R charts and a custom SCSS theme."
-image: images/thumbs/sephora.png
+image: images/thumbs/sephora-cover.jpg
 ---
 
 ```{=html}
