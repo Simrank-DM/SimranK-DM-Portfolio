@@ -1,0 +1,55 @@
+---
+title: "3D Glass Series"
+subtitle: "Twelve 3D compositions in one glass, chrome and pastel visual system"
+description: "A 3D art direction series by Simran Kaur: twelve glass and chrome compositions in blush, lavender, powder blue, sage and deep violet."
+categories: [3D, Art direction, Visual system]
+image: ../../../images/design/pink-diamond-powder-blue-arcs-sm.jpg
+image-alt: "Pink Diamond within Powder Blue Arcs, a 3D glass composition"
+---
+
+A set of twelve 3D compositions built around one visual system: translucent glass, chrome accents, thin orbit lines and a palette of blush, lavender, powder blue, sage and deep violet. The four-point star from this site's logo runs through several of them. Click any piece to view it full size.
+
+```{=html}
+<div class="art-grid">
+  <a class="art" href="../../../images/design/pink-diamond-powder-blue-arcs.jpg"><img src="../../../images/design/pink-diamond-powder-blue-arcs-sm.jpg" alt="Pink Diamond within Powder Blue Arcs, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Pink Diamond within Powder Blue Arcs</span></a>
+  <a class="art" href="../../../images/design/royal-chrome-star-blush-torus.jpg"><img src="../../../images/design/royal-chrome-star-blush-torus-sm.jpg" alt="Royal Chrome Star over Blush Torus, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Royal Chrome Star over Blush Torus</span></a>
+  <a class="art" href="../../../images/design/translucent-petal-mobile.jpg"><img src="../../../images/design/translucent-petal-mobile-sm.jpg" alt="Translucent Petal Mobile in Blue, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Translucent Petal Mobile in Blue</span></a>
+  <a class="art" href="../../../images/design/blush-bloom-glass-loops.jpg"><img src="../../../images/design/blush-bloom-glass-loops-sm.jpg" alt="Blush Bloom over Interlocked Glass Loops, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Blush Bloom over Interlocked Glass Loops</span></a>
+  <a class="art" href="../../../images/design/prismatic-split-sphere.jpg"><img src="../../../images/design/prismatic-split-sphere-sm.jpg" alt="Prismatic Split Sphere in Deep Blue, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Prismatic Split Sphere in Deep Blue</span></a>
+  <a class="art" href="../../../images/design/lavender-chrome-helix.jpg"><img src="../../../images/design/lavender-chrome-helix-sm.jpg" alt="Ascending Lavender Chrome Helix, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Ascending Lavender Chrome Helix</span></a>
+  <a class="art" href="../../../images/design/blue-glass-frame-pink-star.jpg"><img src="../../../images/design/blue-glass-frame-pink-star-sm.jpg" alt="Sculptural Blue Glass Frame and Pink Star, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Sculptural Blue Glass Frame and Pink Star</span></a>
+  <a class="art" href="../../../images/design/pastel-glass-ribbon.jpg"><img src="../../../images/design/pastel-glass-ribbon-sm.jpg" alt="Interlocking Pastel Glass Ribbon, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Interlocking Pastel Glass Ribbon</span></a>
+  <a class="art" href="../../../images/design/pastel-glass-totem.jpg"><img src="../../../images/design/pastel-glass-totem-sm.jpg" alt="Pastel Glass Geometric Totem, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Pastel Glass Geometric Totem</span></a>
+  <a class="art" href="../../../images/design/lavender-clover.jpg"><img src="../../../images/design/lavender-clover-sm.jpg" alt="Lavender Clover with Royal Blue Glass, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Lavender Clover with Royal Blue Glass</span></a>
+  <a class="art" href="../../../images/design/frosted-lavender-arch.jpg"><img src="../../../images/design/frosted-lavender-arch-sm.jpg" alt="Frosted Lavender Arch and Blue Sphere, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Frosted Lavender Arch and Blue Sphere</span></a>
+  <a class="art" href="../../../images/design/pastel-disk-stacks.jpg"><img src="../../../images/design/pastel-disk-stacks-sm.jpg" alt="Pastel-topped Blue Disk Stacks, a 3D glass composition in pink, lavender, blue and sage" loading="lazy"><span>Pastel-topped Blue Disk Stacks</span></a>
+</div>
+<div class="lb" id="lb" hidden><button aria-label="Close">×</button><img alt=""><p></p></div>
+<script>
+{
+  const lb = document.getElementById('lb'), im = lb.querySelector('img'), cap = lb.querySelector('p');
+  const close = () => { lb.hidden = true; im.src = ''; };
+  for (const a of document.querySelectorAll('.art')) a.addEventListener('click', e => {
+    e.preventDefault(); im.src = a.getAttribute('href'); im.alt = a.querySelector('img').alt;
+    cap.textContent = a.querySelector('span').textContent; lb.hidden = false; });
+  lb.addEventListener('click', e => { if (e.target !== im) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+}
+</script>
+```
+
+::: {.grid-3}
+::: {.card-soft}
+#### One system, many shapes
+Every piece shares the same materials, light and palette, so the series reads as one body of work: the same discipline a brand needs across products and channels.
+:::
+::: {.card-soft}
+#### Built for screens
+Square compositions with a clear center, sized for social posts, cover art and campaign tiles.
+:::
+::: {.card-soft}
+#### Where it shows up
+The palette and the ✦ star carry through this site, its slide deck and its charts.
+:::
+:::
+
