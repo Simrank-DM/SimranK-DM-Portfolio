@@ -266,11 +266,11 @@
     "text": "Limitations\n\nTime on shelf is missing. Reviews pile up over time, and online-only and limited items are often newer or shorter-lived. Part of their gap may be exposure, not appeal.\nRating and review count affect each other. Few reviews produce extreme averages, so the rating terms describe a pattern, not a causal effect.\nOne snapshot from 2020. Prices and assortment have changed since then, and the scrape has no sales data.\nR² is 0.3. Brand awareness, advertising and launch date explain much of what’s left."
   },
   {
-    "objectID": "projects/ma/sephora-reviews/index.html#the-original-course-deck",
-    "href": "projects/ma/sephora-reviews/index.html#the-original-course-deck",
+    "objectID": "projects/ma/sephora-reviews/index.html#the-original-course-study",
+    "href": "projects/ma/sephora-reviews/index.html#the-original-course-study",
     "title": "What Drives Review Volume at Sephora?",
-    "section": "The original course deck",
-    "text": "The original course deck\nThis page extends my IBM 6510 econometrics final. The original version modeled ln(reviews) on rating, log price, brand tier and size category for 8,216 products, and found rating the strongest predictor. Here is the deck I presented.\n\n  \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n  ←1 / 25→"
+    "section": "The original course study",
+    "text": "The original course study\nThis report extends my IBM 6510 final. See the original study and its full slide deck."
   },
   {
     "objectID": "projects/ma/sephora-reviews/index.html#reproducibility",
