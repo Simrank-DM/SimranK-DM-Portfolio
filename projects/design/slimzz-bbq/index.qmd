@@ -1,0 +1,108 @@
+---
+title: "Slimzz BBQ"
+subtitle: "Mascot logo and brand identity for a BBQ brand"
+description: "Freelance logo design by Simran Kaur for Slimzz BBQ: a cartoon pig mascot in a red badge, a red and charcoal palette, logo usage rules, brand voice, and concept boards for social, takeaway packaging, a food-hall kiosk and a festival booth."
+date: 2026-12-10
+categories: [Logo design, Brand identity, Mascot, Packaging]
+image: ../../../images/thumbs/slimzz-bbq.jpg
+image-alt: "Slimzz BBQ pig mascot logo on a cast-iron grill pan"
+---
+
+```{=html}
+<div class="ss" data-ss>
+  <div class="ss-track" tabindex="0" aria-label="Slimzz BBQ brand boards slideshow">
+    <figure class="ss-slide"><img src="../../../images/slides/slimzz-bbq/01.jpg" alt="Slimzz BBQ brand boards, slide 1" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/slimzz-bbq/02.jpg" alt="Slimzz BBQ brand boards, slide 2" loading="eager"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/slimzz-bbq/03.jpg" alt="Slimzz BBQ brand boards, slide 3" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/slimzz-bbq/04.jpg" alt="Slimzz BBQ brand boards, slide 4" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/slimzz-bbq/05.jpg" alt="Slimzz BBQ brand boards, slide 5" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/slimzz-bbq/06.jpg" alt="Slimzz BBQ brand boards, slide 6" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/slimzz-bbq/07.jpg" alt="Slimzz BBQ brand boards, slide 7" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/slimzz-bbq/08.jpg" alt="Slimzz BBQ brand boards, slide 8" loading="lazy"></figure>
+    <figure class="ss-slide"><img src="../../../images/slides/slimzz-bbq/09.jpg" alt="Slimzz BBQ brand boards, slide 9" loading="lazy"></figure>
+  </div>
+  <button class="ss-btn ss-prev" aria-label="Previous slide">‹</button>
+  <button class="ss-btn ss-next" aria-label="Next slide">›</button>
+  <div class="ss-bar"><span class="ss-count">1 / 9</span><button class="ss-full" aria-label="View full screen"><i class="bi bi-arrows-fullscreen"></i> Full screen</button></div>
+</div>
+<script>
+{
+  for (const ss of document.querySelectorAll('[data-ss]')) {
+    const tr = ss.querySelector('.ss-track'), sl = [...tr.children], cnt = ss.querySelector('.ss-count');
+    const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+    const go = i => tr.scrollTo({ left: Math.max(0, Math.min(sl.length - 1, i)) * tr.clientWidth, behavior: 'smooth' });
+    ss.querySelector('.ss-prev').onclick = () => go(idx() - 1);
+    ss.querySelector('.ss-next').onclick = () => go(idx() + 1);
+    tr.addEventListener('scroll', () => { cnt.textContent = (idx() + 1) + ' / ' + sl.length; }, { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    ss.querySelector('.ss-full').onclick = () => { try { (ss.requestFullscreen || ss.webkitRequestFullscreen).call(ss); } catch (e) {} };
+  }
+}
+</script>
+```
+
+::: {.facts}
+::: {.fact}
+##### Project
+Freelance · logo design
+:::
+::: {.fact}
+##### Scope
+Mascot logo · palette · brand voice
+:::
+::: {.fact}
+##### Deliverables
+Logo · usage guide · concept boards
+:::
+::: {.fact}
+##### Sign-off line
+"Bring your appetite."
+:::
+:::
+
+## The brief
+
+BBQ is loud food. Smoke, fire, sauce on your fingers. Slimzz needed a logo with the same energy, something that could sit on a grease-proof wrapper, a sauce lid and a big wall sign and still look like it had attitude.
+
+## The mark
+
+A pig in a black jacket, arms crossed, grinning like he knows the ribs are good. He sits in a red circle with a heavy black outline, so the whole badge reads as one shape even when it's tiny. Under him, "SLIMZZ" is set in chunky rounded letters with a thick outline that pushes them off any background, and "BBQ" drops below like a stamp. I kept the line work bold and cartoon-simple on purpose. Fine detail dies on a napkin print.
+
+## Palette
+
+| Swatch | RGB |
+|---|---|
+| Fire red | 201 · 31 · 37 |
+| Charcoal | 74 · 75 · 78 |
+| Smoke black | 47 · 47 · 47 |
+
+Red for heat and appetite, two greys pulled from cast iron and charcoal. The food does the rest: charred peppers, corn and flame bring in the yellows and oranges without them living in the logo.
+
+## Logo usage
+
+The badge is tested on three backgrounds: flat charcoal, solid black and a grill-pan texture. Two rules ride along with it. Keep the proportions, and leave clear space around the mark.
+
+## Brand voice
+
+Three words set the tone for everything that isn't the logo:
+
+- **Confident:** short headlines with plenty of attitude.
+- **Playful:** cheeky, but still welcoming.
+- **Appetizing:** let the grill, the texture and the color do the talking.
+
+The boards all use the same kit: slanted red banners with heavy italic type, thin red rules, and cast iron or fire behind everything.
+
+## Concept boards
+
+I mocked the identity into the places a BBQ brand actually lives:
+
+- **Social:** a "Fire up your feed" food post with the badge in the corner, and a "Meet Slimzz" brand intro.
+- **Takeaway packaging:** black boxes with a red belly band, branded wrap paper, cups, sauce pots, napkins and a cutlery sleeve.
+- **Food-hall kiosk:** the badge as a wall sign, the wordmark on a ribbed counter, red underglow and order/pickup signage.
+- **Festival booth:** a red canopy with the wordmark, the badge on the counter and an A-frame menu board.
+
+These are concept mockups to show how the system scales, not photos of a finished build.
+
+## What I'd take into marketing work
+
+A mascot is a shortcut to memory. Once people know the pig, a corner badge on a food photo is enough to say who posted it. That's the same thinking as building a recognizable creative system for paid social: own one shape, one color and one voice, then repeat them everywhere.
