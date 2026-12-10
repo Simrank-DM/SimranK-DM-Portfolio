@@ -544,3 +544,9 @@ body:has(.cat-banner) #title-block-header { display: none; }
 @media (max-width: 520px) { .mk-tabs { width: 100%; } .mk-tabs button { flex: 1; justify-content: center; padding: .75rem .6rem; font-size: .9rem; } }
 @media (max-width: 520px) { .mk-tabs button i { display: none; } .mk-tabs button { font-size: .86rem; padding: .7rem .4rem; } }
 #quarto-sidebar, #quarto-margin-sidebar, .sidebar.toc-left, #quarto-sidebar-glass { background: transparent !important; }
+
+/* Explore: 10 image tiles, 5 across */
+.tiles10 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.tiles10 .tile { aspect-ratio: 1; }
+@media (max-width: 1199px) { .tiles10 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 680px) { .tiles10 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

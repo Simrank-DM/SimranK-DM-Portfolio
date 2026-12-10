@@ -75,13 +75,17 @@ image: images/social-card.png
 
   <section class="b-card s12 explore">
     <h3>Explore my work</h3>
-    <div class="tiles6">
-      <a class="tile" href="marketing.html#marketing-analytics"><img src="images/design/prismatic-split-sphere-sm.jpg" alt=""><span><b>Marketing Analytics</b><small>8 projects · R, SQL, Tableau</small></span></a>
-      <a class="tile" href="marketing.html#digital-marketing"><img src="images/design/royal-chrome-star-blush-torus-sm.jpg" alt=""><span><b>Digital Marketing</b><small>GA4 strategy · creative · social</small></span></a>
-      <a class="tile" href="design.html"><img src="images/design/pink-diamond-powder-blue-arcs-sm.jpg" alt=""><span><b>Design</b><small>3D series · brand work</small></span></a>
-      <a class="tile" href="apparel.html"><img src="images/design/pastel-glass-totem-sm.jpg" alt=""><span><b>Apparel</b><small>Textiles · tech packs · research</small></span></a>
-      <a class="tile" href="illustration.html"><img src="images/illustration/twilight-violet-sm.jpg" alt="" style="background:#fff;object-fit:contain"><span><b>Illustration</b><small>SymK! series · merch · invites</small></span></a>
-      <a class="tile" href="writing.html"><img src="images/design/lavender-chrome-helix-sm.jpg" alt=""><span><b>Writing &amp; Blog</b><small>Research papers · blog</small></span></a>
+    <div class="tiles6 tiles10">
+      <a class="tile" href="marketing.html#marketing-analytics"><img src="images/explore/orb-network.jpg" alt="" loading="lazy"><span><b>Marketing Analytics</b><small>8 projects · R, SQL, Tableau</small></span></a>
+      <a class="tile" href="marketing.html#digital-marketing"><img src="images/explore/megaphone.jpg" alt="" loading="lazy"><span><b>Digital Marketing</b><small>Strategy · social · creative</small></span></a>
+      <a class="tile" href="projects/ma/cep-personalization/index.html"><img src="images/explore/clover.jpg" alt="" loading="lazy"><span><b>Capstone (CEP)</b><small>AI-assisted meta-analysis</small></span></a>
+      <a class="tile" href="design.html"><img src="images/explore/helix.jpg" alt="" loading="lazy"><span><b>Design</b><small>3D series · brand work</small></span></a>
+      <a class="tile" href="apparel.html"><img src="images/explore/torso.jpg" alt="" loading="lazy"><span><b>Apparel</b><small>Textiles · tech packs · research</small></span></a>
+      <a class="tile" href="illustration.html"><img src="images/explore/brush-flower.jpg" alt="" loading="lazy"><span><b>Illustration</b><small>SymK! series · merch · invites</small></span></a>
+      <a class="tile" href="writing.html"><img src="images/explore/book-pen.jpg" alt="" loading="lazy"><span><b>Writing &amp; Blog</b><small>Research papers · blog</small></span></a>
+      <a class="tile" href="resume.html"><img src="images/explore/resume.jpg" alt="" loading="lazy"><span><b>Resume</b><small>Experience · education · PDF</small></span></a>
+      <a class="tile" href="traffic/traffic-report.html"><img src="images/explore/columns.jpg" alt="" loading="lazy"><span><b>Traffic Report</b><small>A year of real site data</small></span></a>
+      <a class="tile" href="traffic/search-seo.html"><img src="images/explore/lens.jpg" alt="" loading="lazy"><span><b>Search &amp; SEO</b><small>How this site gets found</small></span></a>
     </div>
   </section>
 
