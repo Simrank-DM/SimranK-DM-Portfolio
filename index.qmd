@@ -83,7 +83,7 @@ image: images/social-card.png
   </section>
 
   <section class="b-card s12 certline">
-    <p><b>Certified:</b> Google Analytics &amp; GA4<span style="color:#C8B6EA;margin:0 .45rem">|</span>Google Ads AI-Powered Performance Ads<span style="color:#C8B6EA;margin:0 .45rem">|</span>HubSpot Inbound, Digital Advertising &amp; Email<span style="color:#C8B6EA;margin:0 .45rem">|</span>DataCamp SQL &amp; BigQuery<span style="color:#C8B6EA;margin:0 .45rem">|</span>LinkedIn Learning R &amp; Excel <a href="resume.html">Full resume →</a></p>
+    <p style="color:#1E0A38"><b>Certified:</b> Google Analytics &amp; GA4<span style="color:#C8B6EA;margin:0 .45rem">|</span>Google Ads AI-Powered Performance Ads<span style="color:#C8B6EA;margin:0 .45rem">|</span>HubSpot Inbound, Digital Advertising &amp; Email<span style="color:#C8B6EA;margin:0 .45rem">|</span>DataCamp SQL &amp; BigQuery<span style="color:#C8B6EA;margin:0 .45rem">|</span>LinkedIn Learning R &amp; Excel <a href="resume.html">Full resume →</a></p>
   </section>
 
   <section class="b-card s12 explore">
