@@ -509,3 +509,26 @@ div.sourceCode { border: 0; border-left: 0; border-radius: 18px; box-shadow: $ca
   main h2 { margin-top: .8rem !important; padding-bottom: .2rem; margin-bottom: .5rem; }
   .table td, .table th { padding: .25rem .5rem !important; }
 }
+
+/* ---- Category pages v2 (sketch): title inside banner, image-only tiles ---- */
+body:has(.cat-banner) #title-block-header { display: none; }
+.cat-banner { position: relative; aspect-ratio: 16/6; }
+.cat-over { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 2.2rem 2.6rem; background: linear-gradient(180deg, #1E0A3800 35%, #1E0A38d9 100%); color: #fff; }
+.cat-title { font-family: "Inter Tight", Inter, sans-serif; font-weight: 700; font-size: clamp(2rem, 4.4vw, 3.6rem); line-height: 1.02; letter-spacing: -.02em; color: #fff; }
+.cat-over p { margin: .45rem 0 0; font-size: 1.05rem; color: #F6CDE5; max-width: 46ch; }
+.pgrid.g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pcard { display: block; position: relative; min-height: 0; aspect-ratio: 16/10; }
+.pgrid.g3 .pcard { aspect-ratio: 4/3; }
+.pcard .pimg { position: absolute; inset: 0; }
+.pcard .pbody { position: absolute; inset: auto 0 0 0; padding: 1rem 1.1rem; background: linear-gradient(180deg, #1E0A3800, #1E0A38e6); opacity: 0; transform: translateY(8px); transition: opacity .2s ease, transform .2s ease; gap: .3rem; }
+.pcard .pbody p { display: none; }
+.pcard .pbody b { color: #fff; font-size: 1rem; }
+.pcard .ptag { background: #ffffff26; color: #fff; backdrop-filter: blur(6px); }
+.pcard:hover .pbody, .pcard:focus-visible .pbody { opacity: 1; transform: none; }
+.pcard:hover .pimg img { transform: scale(1.04); }
+.pcard .pimg img { transition: transform .35s ease; }
+@media (hover: none) { .pcard .pbody { opacity: 1; transform: none; } .pcard .ptag { display: none; } }
+@media (max-width: 900px) { .pgrid.g3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .pgrid, .pgrid.g3 { grid-template-columns: 1fr; } .cat-banner { aspect-ratio: 4/3; } .cat-over { padding: 1.3rem; } .pimg { aspect-ratio: auto; } }
+.pcard .pimg { background: #fff; }
+.pcard .pimg img[src*="thumbs/"][src$=".png"] { object-fit: contain; padding: 14px !important; }

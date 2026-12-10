@@ -6,7 +6,7 @@ page-layout: full
 ---
 
 ```{=html}
-<div class="cat-banner"><img src="images/banner-dm.jpg" alt=""></div>
+<div class="cat-banner"><img src="images/banner-dm.jpg" alt=""><div class="cat-over"><div class="cat-title" role="heading" aria-level="1">Digital Marketing</div><p>Channel strategy, creative direction and social campaigns</p></div></div>
 ```
 
 I work where creative meets performance: picking channels with data, directing creative that can be tested, and planning campaigns a small team can actually run.
@@ -15,8 +15,8 @@ I work where creative meets performance: picking channels with data, directing c
 
 ```{=html}
 <div class="pgrid">
-  <a class="pcard" href="projects/dm/ga4-channel-strategy/index.html"><div class="pimg"><img src="images/thumbs/ga4-channels.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">GA4 · Channel strategy</span><b>Where should the holiday budget go?</b><p>Paid search converted at less than half the rate of organic; partner referrals did best.</p></div></a>
-  <a class="pcard" href="projects/dm/tri-social-strategy/index.html"><div class="pimg"><img src="images/thumbs/tri.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Social · Campaign</span><b>Social media strategy for a nonprofit</b><p>Channel audit, SWOT, content pillars and a Giving Tuesday campaign for TRI.</p></div></a>
+  <a class="pcard" href="projects/dm/ga4-channel-strategy/index.html"><div class="pimg"><img src="images/thumbs/ga4-channels.png" alt="Where should the holiday budget go?" loading="lazy"></div><div class="pbody"><span class="ptag">GA4 · Channel strategy</span><b>Where should the holiday budget go?</b><p>Paid search converted at less than half the rate of organic; partner referrals did best.</p></div></a>
+  <a class="pcard" href="projects/dm/tri-social-strategy/index.html"><div class="pimg"><img src="images/thumbs/tri.png" alt="Social media strategy for a nonprofit" loading="lazy"></div><div class="pbody"><span class="ptag">Social · Campaign</span><b>Social media strategy for a nonprofit</b><p>Channel audit, SWOT, content pillars and a Giving Tuesday campaign for TRI.</p></div></a>
 </div>
 ```
 
@@ -24,8 +24,8 @@ I work where creative meets performance: picking channels with data, directing c
 
 ```{=html}
 <div class="pgrid">
-  <a class="pcard" href="projects/dm/ai-cgi-creative/index.html"><div class="pimg"><img src="images/thumbs/ai-cgi.png" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Creative direction · AI video</span><b>AI & CGI creative for a D2C beauty brand</b><p>Directing the Diva fragrance launch films and performance ad hooks for Just Herbs.</p></div></a>
-  <a class="pcard" href="design.html"><div class="pimg"><img src="images/design/pink-diamond-powder-blue-arcs-sm.jpg" alt="" loading="lazy"></div><div class="pbody"><span class="ptag">Design</span><b>3D glass series</b><p>Twelve compositions in one visual system, built for social and campaign tiles.</p></div></a>
+  <a class="pcard" href="projects/dm/ai-cgi-creative/index.html"><div class="pimg"><img src="images/thumbs/ai-cgi.png" alt="AI & CGI creative for a D2C beauty brand" loading="lazy"></div><div class="pbody"><span class="ptag">Creative direction · AI video</span><b>AI & CGI creative for a D2C beauty brand</b><p>Directing the Diva fragrance launch films and performance ad hooks for Just Herbs.</p></div></a>
+  <a class="pcard" href="design.html"><div class="pimg"><img src="images/design/pink-diamond-powder-blue-arcs-sm.jpg" alt="3D glass series" loading="lazy"></div><div class="pbody"><span class="ptag">Design</span><b>3D glass series</b><p>Twelve compositions in one visual system, built for social and campaign tiles.</p></div></a>
 </div>
 ```
 
