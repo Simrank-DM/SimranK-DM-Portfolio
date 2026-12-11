@@ -29,7 +29,7 @@ website:
   twitter-card:
     card-style: summary_large_image
   # GA4: paste your Measurement ID here, re-render, and push.
-  # google-analytics: "G-XXXXXXXXXX"
+  google-analytics: "G-DEXQQ0KDGY"
   page-navigation: true
   back-to-top-navigation: true
   search:
